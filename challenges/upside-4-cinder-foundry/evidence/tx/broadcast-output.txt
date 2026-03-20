@@ -1,0 +1,964 @@
+Compiling 2 files with Solc 0.8.24
+Solc 0.8.24 finished in 5.94s
+Compiler run successful!
+Traces:
+  [11128188] Solve::run()
+    ├─ [0] VM::envUint("PRIVATE_KEY") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envAddress("CONTRACT_ADDRESS") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::startBroadcast(<pk>)
+    │   └─ ← [Return]
+    ├─ [2858310] → new SolveExploit@0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6
+    │   └─ ← [Return] 14274 bytes of code
+    ├─ [8227856] SolveExploit::execute()
+    │   ├─ [2659] ::isRegistered(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   │   └─ ← [Return] false
+    │   ├─ [6632039] ::register()
+    │   │   ├─ [20460] ::registerLearner()
+    │   │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6
+    │   │   ├─ [6588419] ::initializeLearner()
+    │   │   │   ├─ [6450482] ::deploy(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa)
+    │   │   │   │   ├─ [1319287] ::create(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa)
+    │   │   │   │   │   ├─ [1285143] → new CinderEnvelope@0x081125575acd02D4376d1ef87337122A8B32a612
+    │   │   │   │   │   │   └─ ← [Return] 6414 bytes of code
+    │   │   │   │   │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612]
+    │   │   │   │   ├─ [1376175] ::create(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa)
+    │   │   │   │   │   ├─ [1341960] → new CinderProgram@0x0347c1290802aF26688efd7597accB58F1321939
+    │   │   │   │   │   │   └─ ← [Return] 6698 bytes of code
+    │   │   │   │   │   └─ ← [Return] CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939]
+    │   │   │   │   ├─ [1459162] ::create(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa)
+    │   │   │   │   │   ├─ [1424831] → new CinderReservation@0x80BB547bC745030214B0A2E80f665CBF5915fF11
+    │   │   │   │   │   │   └─ ← [Return] 7112 bytes of code
+    │   │   │   │   │   └─ ← [Return] CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11]
+    │   │   │   │   ├─ [45286] CinderEnvelope::bindPeers(CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939], CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11])
+    │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   ├─ [45280] CinderProgram::bindPeers(CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612], CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11])
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   ├─ [45390] CinderReservation::bindPeers(CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612], CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939])
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   ├─ [2113777] → new CinderBundle@0x01745807428065bdBfD8092A83432B2F7c0f7F12
+    │   │   │   │   │   └─ ← [Return] 10552 bytes of code
+    │   │   │   │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612], CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939], CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11], CinderBundle: [0x01745807428065bdBfD8092A83432B2F7c0f7F12]
+    │   │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa
+    │   │   └─ ← [Stop]
+    │   ├─ [726] ::isInitialized(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [701] ::envelopeByLearner(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612]
+    │   ├─ [434] ::programByLearner(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   │   └─ ← [Return] CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939]
+    │   ├─ [385] ::reservationByLearner(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   │   └─ ← [Return] CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11]
+    │   ├─ [67809] CinderEnvelope::surveyArtifact(0xaa7d1c328e67047f5e6ff4a4f3d9a5aebfa6d87e89dd7ed642f64da4a9d6dbbc)
+    │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   ├─ [68183] CinderProgram::surveyProgram(0xde8d527a0b932e9d343e3842c204f5ae8c61065fa88ff594c5a7a42515e4b982)
+    │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   ├─ [68139] CinderReservation::surveyManifest(0x2687c415a471beb66d952e8a383c06899ab40d356b70fd664444be3048c8d26d)
+    │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   ├─ [465] CinderReservation::primaryProbe() [staticcall]
+    │   │   └─ ← [Return] 0xaf9e1e0ba2505bb0cfaa4637853d235ae14f4cd24c1ae016e21a2fe5216bc7e2
+    │   ├─ [707] CinderReservation::secondaryProbe() [staticcall]
+    │   │   └─ ← [Return] 0x2cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42
+    │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   ├─ [2788] CinderReservation::nonce() [staticcall]
+    │   │   └─ ← [Return] 0
+    │   ├─ [443] CinderReservation::seed() [staticcall]
+    │   │   └─ ← [Return] 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa
+    │   ├─ [96234] CinderReservation::stageReservation(0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00, ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f], 0x602a5d6bf3f82822d227c9eda134b4d3957332d6e8920f866652a14d05ae92ee, 0x3c3ae983059ceb764ca5743eeca6e6d16775c9e05c3526db28b273fc0b0e97c2, 0x4e39f90f3291c4a5926ef9ef596109cc37d8cd4b47e05409695df300e4ab174d)
+    │   │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   │   └─ ← [Stop]
+    │   ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x5bef49e02bca4cd4b83c29af91ace72bfc661a16201ca53e21345feef7a01424
+    │   ├─ [26150] CinderReservation::confirmPrediction(0xe5a3c404a6d62c6ddda1a2d8a9c89e4977db7f46d405758d42dc60a0daf51ebe)
+    │   │   └─ ← [Stop]
+    │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   ├─ [240039] CinderReservation::deployReserved(0x6101003461009957601f61030138819003918201601f19168301916001600160401b0383118484101761009d578084926060946040528339810103126100995780519060406020820151910151916080528060a0528160c0521860e05260405161024f90816100b28239608051818181603f0152818160d9015261015e015260a05181600d015260c0518160a7015260e051816101340152f35b5f80fd5b634e487b7160e01b5f52604160045260245ffdfe6080604052346101bc575f357f000000000000000000000000000000000000000000000000000000000000000081036100a55760408051602081019283527f00000000000000000000000000000000000000000000000000000000000000009181019190915230606090811b6001600160601b03191690820152601160f81b607482015261009a81607581015b03601f1981018352826101f7565b5190205b5f5260205ff35b7f000000000000000000000000000000000000000000000000000000000000000081036101325760408051602081019283527f00000000000000000000000000000000000000000000000000000000000000009181019190915230606090811b6001600160601b03191690820152601160f91b607482015261012a816075810161008c565b51902061009e565b7f000000000000000000000000000000000000000000000000000000000000000081036101b35760a0527f000000000000000000000000000000000000000000000000000000000000000060c0526001600160601b03193060601b1660e052603360f81b60f45260556080526101a860756101c0565b60805160a02061009e565b5061beef61009e565b5f80fd5b601f80199101166080016080811067ffffffffffffffff8211176101e357604052565b634e487b7160e01b5f52604160045260245ffd5b90601f8019910116810190811067ffffffffffffffff8211176101e35760405256fea264697066735822122008bd1a6502eff5c22180d8b403863e281445401c31bdc8f2f6802f0f59bbe80064736f6c63430008180033be430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96caf9e1e0ba2505bb0cfaa4637853d235ae14f4cd24c1ae016e21a2fe5216bc7e22cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42, 0x08ccdbc9a162b1cd03d7ab93ef6b7403d99014e1487af9bfbc725c0679244fc7)
+    │   │   ├─ [118712] → new ReservedRuntime@0x2FeCdA59b41182633083afB9578bFfB47d3E542f
+    │   │   │   └─ ← [Return] 591 bytes of code
+    │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   ├─ [2656] CinderProgram::nonce() [staticcall]
+    │   │   └─ ← [Return] 0
+    │   ├─ [49700] CinderProgram::stageRuntime(0x5ab260bf2c143d41d095fbab380324c3981711d114e16ba32a827a18c96b3847, 0x0744b542f43e42e474240465e06f6fb3014dce618c16dc0c7241a8ae6a9550c4, 0x5110df67e74e6c700cc12de75ffa4ec5f7343dfc432c1262cc4811d7a59c3f26)
+    │   │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   │   └─ ← [Stop]
+    │   ├─ [480] CinderProgram::stateAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x16092992c63fcc3fa4bfa77226a4571621484ce3c95e494e82bf5771b16c8f19
+    │   ├─ [116168] CinderProgram::deployRuntime(0x7feb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf326000351860005260206000f3, 0x8786be0a184e4f389f4e2f9e5f1ad80a00c3866db1c044a9ee153ddf4d9076d7)
+    │   │   ├─ [9030] → new @0x088d7110DEDb2F82B0d4342E3DD4999143a52953
+    │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   ├─ [663] CinderEnvelope::primarySigil() [staticcall]
+    │   │   └─ ← [Return] 0x70b9c81ac0272479910120470bb7f0155333a04faab0e4283723c44a44c187ff
+    │   ├─ [223] CinderEnvelope::secondarySigil() [staticcall]
+    │   │   └─ ← [Return] 0x7dd5fb0613150a848e7364c319e43bde5904b35623b2133c71987eba084d6cb9
+    │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   ├─ [2722] CinderEnvelope::nonce() [staticcall]
+    │   │   └─ ← [Return] 0
+    │   ├─ [399] CinderEnvelope::seed() [staticcall]
+    │   │   └─ ← [Return] 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa
+    │   ├─ [49686] CinderEnvelope::stageCreation(0x4aa55977fc643e36887a5ac71bfcb45ac10e97a3a459149769af1562835e700e, 0x85559d6c353f1e865681c8135a7a821dc0d11fe49a6de71795c9428e54a886c4, 0xb1aac4ed3697371095931cdff11168d10d6a185114639572a99ea2b1febc4538)
+    │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   └─ ← [Stop]
+    │   ├─ [480] CinderEnvelope::stateAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x6eb4b2a5a15af53f9c513104d142b071d5fe477f2f28c6fb14b9c1fcb772d564
+    │   ├─ [208010] CinderEnvelope::deployArtifact(0x6101003461009957601f6102c838819003918201601f19168301916001600160401b0383118484101761009d578084926060946040528339810103126100995780519060406020820151910151916080528060a0528160c0521860e05260405161021690816100b28239608051818181603f0152818160c50152610136015260a05181600d015260c051816093015260e0518161010c0152f35b5f80fd5b634e487b7160e01b5f52604160045260245ffdfe608060405234610183575f357f000000000000000000000000000000000000000000000000000000000000000081036100915760408051602081019283527f000000000000000000000000000000000000000000000000000000000000000091810191909152601160f81b606082015261008681606181015b03601f1981018352826101be565b5190205b5f5260205ff35b7f0000000000000000000000000000000000000000000000000000000000000000810361010a5760408051602081019283527f000000000000000000000000000000000000000000000000000000000000000091810191909152601160f91b60608201526101028160618101610078565b51902061008a565b7f0000000000000000000000000000000000000000000000000000000000000000810361017a5760a0527f000000000000000000000000000000000000000000000000000000000000000060c052603360f81b60e052604160805261016f6061610187565b60805160a02061008a565b5061dead61008a565b5f80fd5b601f80199101166080016080811067ffffffffffffffff8211176101aa57604052565b634e487b7160e01b5f52604160045260245ffd5b90601f8019910116810190811067ffffffffffffffff8211176101aa5760405256fea264697066735822122020c870c6ebe6f66af6f7aed106d08a6085bb4b1912b4bb6e11562f08b8e6448f64736f6c63430008180033ea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e670b9c81ac0272479910120470bb7f0155333a04faab0e4283723c44a44c187ff7dd5fb0613150a848e7364c319e43bde5904b35623b2133c71987eba084d6cb9, 0x5e4d0b9458f78c674130ecc908d19837e0d98de3438138f1f3fb0b107440f80f)
+    │   │   ├─ [107300] → new EnvelopeArtifact@0xF28F8CfE07F72d24f38a8c92827894fe731324e9
+    │   │   │   └─ ← [Return] 534 bytes of code
+    │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   ├─ [832] CinderProgram::runtimeCodehash() [staticcall]
+    │   │   └─ ← [Return] 0x5ab260bf2c143d41d095fbab380324c3981711d114e16ba32a827a18c96b3847
+    │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   ├─ [656] CinderProgram::nonce() [staticcall]
+    │   │   └─ ← [Return] 2
+    │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   ├─ [50504] CinderProgram::openObservation(0x51e5dafa08e02776ab0ba3d1a3ed731e0d5e561109a1437e4b1337da963f26c9, 0x8767863c695deafa75a49e70633359cb3c88845d9836e22d44223c483f4a0a31)
+    │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   ├─ [27] ::718a055a(9aae7342522ad4ae3d6cfad4a5ece77edd15fc89d86a5d9b8db5ba1d) [staticcall]
+    │   │   │   └─ ← [Return] 0x9a0599b9b566c04d0a587a8ce8b8c6dbb873b1a66420026ea0704396737e052f
+    │   │   └─ ← [Stop]
+    │   ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x7286cbd4338f17cffe640145ac56bf6534fc4b78bd9b822941ffde1a3eff1ae9
+    │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   ├─ [51285] CinderReservation::reviewPrimary(0x1e30faa309b47e97e54bbb264fd82767d7e1b1c1e14e4dd519f02686124210b2)
+    │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   ├─ [390] ReservedRuntime::fallback(0xaf9e1e0ba2505bb0cfaa4637853d235ae14f4cd24c1ae016e21a2fe5216bc7e2) [staticcall]
+    │   │   │   └─ ← [Return] 0x95baeb199181619a276e0b03b851e889e443b692e1d16e6a89a2c0bbf7d1c3cc
+    │   │   └─ ← [Stop]
+    │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   ├─ [392] CinderEnvelope::artifactCodehash() [staticcall]
+    │   │   └─ ← [Return] 0x1c9e6db4c2a1b87d0211ca5a4d906bf584b2d734b9ed2f1635c1d458628215c1
+    │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   ├─ [722] CinderEnvelope::nonce() [staticcall]
+    │   │   └─ ← [Return] 2
+    │   ├─ [399] CinderEnvelope::seed() [staticcall]
+    │   │   └─ ← [Return] 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa
+    │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   ├─ [27908] CinderEnvelope::armReview(0x5db46f388611717b8e508ab463880fc4700e093810969b970910038660f6c10b, 0x37f40ca8702e7305c997423315d6b0405145e2c10eb960d466409c09332fbf0f)
+    │   │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   │   └─ ← [Stop]
+    │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   ├─ [663] CinderEnvelope::primarySigil() [staticcall]
+    │   │   └─ ← [Return] 0x70b9c81ac0272479910120470bb7f0155333a04faab0e4283723c44a44c187ff
+    │   ├─ [25853] CinderEnvelope::samplePrimary(0xe82a7c8fea3875559b4c4c4b9b466b5f1528504882e227dd282e7a11327b17b8)
+    │   │   ├─ [340] EnvelopeArtifact::fallback(0x70b9c81ac0272479910120470bb7f0155333a04faab0e4283723c44a44c187ff) [staticcall]
+    │   │   │   └─ ← [Return] 0xba9362b7c238d65a06745fdf9c610ae1b8ee97e654ff177bb91948958ba4c68b
+    │   │   └─ ← [Stop]
+    │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   ├─ [707] CinderReservation::secondaryProbe() [staticcall]
+    │   │   └─ ← [Return] 0x2cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42
+    │   ├─ [26504] CinderReservation::reviewMirror(0x2cd8e7375c39d4a72b192c996ddbec2c7ae9cca5f533cbb23c743445d0fe1d0d)
+    │   │   ├─ [435] ReservedRuntime::fallback(0x2cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42) [staticcall]
+    │   │   │   └─ ← [Return] 0x6fb151ec67cba4b3ab6c87680264dfc0bc98a37b1dc1f27712dda42f33c58756
+    │   │   └─ ← [Stop]
+    │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   ├─ [223] CinderEnvelope::secondarySigil() [staticcall]
+    │   │   └─ ← [Return] 0x7dd5fb0613150a848e7364c319e43bde5904b35623b2133c71987eba084d6cb9
+    │   ├─ [26261] CinderEnvelope::sampleMirror(0xf7dc34aa8e324fdce808d23331249e5c3a724dbe1e4da39d3d68e7ce0ee5daf2)
+    │   │   ├─ [385] EnvelopeArtifact::fallback(0x7dd5fb0613150a848e7364c319e43bde5904b35623b2133c71987eba084d6cb9) [staticcall]
+    │   │   │   └─ ← [Return] 0x2d6db16e76b45c64ad35e0e7f932614ef9a46f19ec2ac81446e2109444243558
+    │   │   └─ ← [Stop]
+    │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   ├─ [678] CinderProgram::observedMask() [staticcall]
+    │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   ├─ [25956] CinderProgram::captureMirror(0x46163030b137c340ded71500b451bf566010b90ff4db39ce48d8281eb1879892)
+    │   │   ├─ [27] ::c81f2972(d7d4c49cc2fc4fea50d4f4845b61267e095c9664549464a56cc1600f) [staticcall]
+    │   │   │   └─ ← [Return] 0x2390b591f81c77939a8ee1c88500c88b46fe70a6b06968832c8e7aa8920adf3d
+    │   │   └─ ← [Stop]
+    │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   ├─ [53402] CinderReservation::finalizeReservation(0x0fe740f13297074ea9aab6772001ca58f9c42673cb749399560e97216d9f1222)
+    │   │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   │   ├─ [368] ReservedRuntime::fallback(0x83654ad9d1c9d03c3fd52f418141c08be39ca9c0ef6ebb7da50f5b7374ccf9a0) [staticcall]
+    │   │   │   └─ ← [Return] 0xd09e3ac767dbd96e8526d65c788d7076b9449ef01eb8e125a11b8c5ea7dbf756
+    │   │   └─ ← [Stop]
+    │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   ├─ [53080] CinderEnvelope::consolidateEnvelope(0x6703ff812a5b668ec7090c2a3034c9fe2d9be928b636a5e61bb911289f010b07)
+    │   │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   │   ├─ [330] EnvelopeArtifact::fallback(0x0d6c331cd3322efd1f7244841253cbcb0a3713198902f71446bbbaf04c8ceb46) [staticcall]
+    │   │   │   └─ ← [Return] 0xd2757d9f05d5ff2711cd293dca8c4d89dfaed216a42d31dfd0031e63f4d0f1a1
+    │   │   └─ ← [Stop]
+    │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   ├─ [51824] CinderProgram::finalizeProgram(0x87c345fb161c337e38bae64b1fb8c0438f04627141ab19931dfc34426ebb4151)
+    │   │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   │   ├─ [27] ::b9952c28(4d7ab7de90d69b446db80e50fe8dc100d4496aed8cfe393ee174da12) [staticcall]
+    │   │   │   └─ ← [Return] 0x521ab0cb62b204d1c8a43566b86c325fe31297d86d7c940af4e427331fbf6520
+    │   │   └─ ← [Stop]
+    │   ├─ [119490] ::solve()
+    │   │   ├─ [94406] CinderBundle::routeAnchor(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   │   │   ├─ [437] CinderEnvelope::operator() [staticcall]
+    │   │   │   │   └─ ← [Return] SolveExploit: [0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6]
+    │   │   │   ├─ [596] CinderEnvelope::learner() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6
+    │   │   │   ├─ [530] CinderProgram::learner() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6
+    │   │   │   ├─ [640] CinderReservation::learner() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6
+    │   │   │   ├─ [437] CinderEnvelope::operator() [staticcall]
+    │   │   │   │   └─ ← [Return] SolveExploit: [0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6]
+    │   │   │   ├─ [437] CinderProgram::operator() [staticcall]
+    │   │   │   │   └─ ← [Return] SolveExploit: [0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6]
+    │   │   │   ├─ [437] CinderReservation::operator() [staticcall]
+    │   │   │   │   └─ ← [Return] SolveExploit: [0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6]
+    │   │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   │   ├─ [392] CinderEnvelope::artifactCodehash() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x1c9e6db4c2a1b87d0211ca5a4d906bf584b2d734b9ed2f1635c1d458628215c1
+    │   │   │   ├─ [863] CinderEnvelope::sizedOk() [staticcall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   │   │   ├─ [832] CinderEnvelope::primaryEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xba9362b7c238d65a06745fdf9c610ae1b8ee97e654ff177bb91948958ba4c68b
+    │   │   │   ├─ [348] CinderEnvelope::mirrorEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x2d6db16e76b45c64ad35e0e7f932614ef9a46f19ec2ac81446e2109444243558
+    │   │   │   ├─ [612] CinderEnvelope::joinedEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xd2757d9f05d5ff2711cd293dca8c4d89dfaed216a42d31dfd0031e63f4d0f1a1
+    │   │   │   ├─ [602] CinderEnvelope::settled() [staticcall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   │   │   ├─ [480] CinderEnvelope::stateAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xe108bf0f5ee4e9c0de4d1ca5aa81fa0667c65aa102c1311f36e8bcbf0a506892
+    │   │   │   ├─ [392] CinderEnvelope::artifactCodehash() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x1c9e6db4c2a1b87d0211ca5a4d906bf584b2d734b9ed2f1635c1d458628215c1
+    │   │   │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   │   │   ├─ [832] CinderEnvelope::primaryEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xba9362b7c238d65a06745fdf9c610ae1b8ee97e654ff177bb91948958ba4c68b
+    │   │   │   ├─ [348] CinderEnvelope::mirrorEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x2d6db16e76b45c64ad35e0e7f932614ef9a46f19ec2ac81446e2109444243558
+    │   │   │   ├─ [612] CinderEnvelope::joinedEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xd2757d9f05d5ff2711cd293dca8c4d89dfaed216a42d31dfd0031e63f4d0f1a1
+    │   │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   │   ├─ [832] CinderProgram::runtimeCodehash() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x5ab260bf2c143d41d095fbab380324c3981711d114e16ba32a827a18c96b3847
+    │   │   │   ├─ [756] CinderProgram::runtimeWhitelistOk() [staticcall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   │   │   ├─ [678] CinderProgram::observedMask() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   │   ├─ [678] CinderProgram::observedMask() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   │   ├─ [370] CinderProgram::mirrorEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x2390b591f81c77939a8ee1c88500c88b46fe70a6b06968832c8e7aa8920adf3d
+    │   │   │   ├─ [568] CinderProgram::joinedEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x521ab0cb62b204d1c8a43566b86c325fe31297d86d7c940af4e427331fbf6520
+    │   │   │   ├─ [536] CinderProgram::programProbeOk() [staticcall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ [564] CinderProgram::settled() [staticcall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   │   ├─ [480] CinderProgram::stateAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xde894edbd5f28d098965fd8b502b25fb2833ebb1489552998cdb9f0202e50cb8
+    │   │   │   ├─ [832] CinderProgram::runtimeCodehash() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x5ab260bf2c143d41d095fbab380324c3981711d114e16ba32a827a18c96b3847
+    │   │   │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   │   │   ├─ [678] CinderProgram::observedMask() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   │   ├─ [370] CinderProgram::mirrorEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x2390b591f81c77939a8ee1c88500c88b46fe70a6b06968832c8e7aa8920adf3d
+    │   │   │   ├─ [568] CinderProgram::joinedEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x521ab0cb62b204d1c8a43566b86c325fe31297d86d7c940af4e427331fbf6520
+    │   │   │   ├─ [179] CinderProgram::anchorA() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x718a055a9aae7342522ad4ae3d6cfad4a5ece77edd15fc89d86a5d9b8db5ba1d
+    │   │   │   ├─ [531] CinderProgram::anchorB() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xc81f2972d7d4c49cc2fc4fea50d4f4845b61267e095c9664549464a56cc1600f
+    │   │   │   ├─ [548] CinderReservation::stagedPredicted() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [370] CinderReservation::deployedSalt() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   │   ├─ [294] CinderReservation::create2Matched() [staticcall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   │   │   ├─ [392] CinderReservation::mirrorEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x6fb151ec67cba4b3ab6c87680264dfc0bc98a37b1dc1f27712dda42f33c58756
+    │   │   │   ├─ [656] CinderReservation::joinedEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xd09e3ac767dbd96e8526d65c788d7076b9449ef01eb8e125a11b8c5ea7dbf756
+    │   │   │   ├─ [951] CinderReservation::runtimeCheckOk() [staticcall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ [652] CinderReservation::settled() [staticcall]
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   │   │   ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xd89416a8d7fb607eb8b38391c6c49e97fc8c7a9b86156c57dd461da2b670e56f
+    │   │   │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   │   │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   │   │   ├─ [548] CinderReservation::stagedPredicted() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [370] CinderReservation::deployedSalt() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   │   ├─ [392] CinderReservation::mirrorEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x6fb151ec67cba4b3ab6c87680264dfc0bc98a37b1dc1f27712dda42f33c58756
+    │   │   │   ├─ [656] CinderReservation::joinedEcho() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xd09e3ac767dbd96e8526d65c788d7076b9449ef01eb8e125a11b8c5ea7dbf756
+    │   │   │   ├─ [465] CinderReservation::primaryProbe() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xaf9e1e0ba2505bb0cfaa4637853d235ae14f4cd24c1ae016e21a2fe5216bc7e2
+    │   │   │   ├─ [707] CinderReservation::secondaryProbe() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x2cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42
+    │   │   │   ├─ [658] CinderEnvelope::programModule() [staticcall]
+    │   │   │   │   └─ ← [Return] CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939]
+    │   │   │   ├─ [680] CinderEnvelope::reservationModule() [staticcall]
+    │   │   │   │   └─ ← [Return] CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11]
+    │   │   │   ├─ [482] CinderProgram::envelopeModule() [staticcall]
+    │   │   │   │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612]
+    │   │   │   ├─ [614] CinderProgram::reservationModule() [staticcall]
+    │   │   │   │   └─ ← [Return] CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11]
+    │   │   │   ├─ [504] CinderReservation::envelopeModule() [staticcall]
+    │   │   │   │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612]
+    │   │   │   ├─ [702] CinderReservation::programModule() [staticcall]
+    │   │   │   │   └─ ← [Return] CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939]
+    │   │   │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   │   │   ├─ [480] CinderEnvelope::stateAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xe108bf0f5ee4e9c0de4d1ca5aa81fa0667c65aa102c1311f36e8bcbf0a506892
+    │   │   │   ├─ [480] CinderProgram::stateAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xde894edbd5f28d098965fd8b502b25fb2833ebb1489552998cdb9f0202e50cb8
+    │   │   │   ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xd89416a8d7fb607eb8b38391c6c49e97fc8c7a9b86156c57dd461da2b670e56f
+    │   │   │   ├─ [548] CinderReservation::stagedPredicted() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [832] CinderReservation::stagedSalt() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   │   ├─ [370] CinderReservation::deployedSalt() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   │   │   ├─ [480] CinderEnvelope::stateAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xe108bf0f5ee4e9c0de4d1ca5aa81fa0667c65aa102c1311f36e8bcbf0a506892
+    │   │   │   ├─ [480] CinderProgram::stateAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xde894edbd5f28d098965fd8b502b25fb2833ebb1489552998cdb9f0202e50cb8
+    │   │   │   ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xd89416a8d7fb607eb8b38391c6c49e97fc8c7a9b86156c57dd461da2b670e56f
+    │   │   │   ├─ [548] CinderReservation::stagedPredicted() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   │   ├─ [370] CinderReservation::deployedSalt() [staticcall]
+    │   │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   │   └─ ← [Return] 0x5888d71b77853e181042b2e74dad71c6f2b83b9d0bf4f987b12c775b491fa841
+    │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, true, 0x5f217f0772748e09997bce2f1edf9a492f3ba2bf90da2897f2e0da2954fd7f69
+    │   ├─ [660] ::isSolved() [staticcall]
+    │   │   └─ ← [Return] true
+    │   └─ ← [Return]
+    ├─ [0] VM::stopBroadcast()
+    │   └─ ← [Return]
+    ├─ [660] ::isSolved() [staticcall]
+    │   └─ ← [Return] true
+    └─ ← [Return]
+
+
+Script ran successfully.
+
+## Setting up 1 EVM.
+==========================
+Simulated On-chain Traces:
+
+  [2858310] → new SolveExploit@0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6
+    └─ ← [Return] 14274 bytes of code
+
+  [8227856] SolveExploit::execute()
+    ├─ [2659] ::isRegistered(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   └─ ← [Return] false
+    ├─ [6632039] ::register()
+    │   ├─ [20460] ::registerLearner()
+    │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6
+    │   ├─ [6588419] ::initializeLearner()
+    │   │   ├─ [6450482] ::deploy(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa)
+    │   │   │   ├─ [1319287] ::create(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa)
+    │   │   │   │   ├─ [1285143] → new CinderEnvelope@0x081125575acd02D4376d1ef87337122A8B32a612
+    │   │   │   │   │   └─ ← [Return] 6414 bytes of code
+    │   │   │   │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612]
+    │   │   │   ├─ [1376175] ::create(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa)
+    │   │   │   │   ├─ [1341960] → new CinderProgram@0x0347c1290802aF26688efd7597accB58F1321939
+    │   │   │   │   │   └─ ← [Return] 6698 bytes of code
+    │   │   │   │   └─ ← [Return] CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939]
+    │   │   │   ├─ [1459162] ::create(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa)
+    │   │   │   │   ├─ [1424831] → new CinderReservation@0x80BB547bC745030214B0A2E80f665CBF5915fF11
+    │   │   │   │   │   └─ ← [Return] 7112 bytes of code
+    │   │   │   │   └─ ← [Return] CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11]
+    │   │   │   ├─ [45286] CinderEnvelope::bindPeers(CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939], CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11])
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   ├─ [45280] CinderProgram::bindPeers(CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612], CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11])
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [45390] CinderReservation::bindPeers(CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612], CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939])
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [2113777] → new CinderBundle@0x01745807428065bdBfD8092A83432B2F7c0f7F12
+    │   │   │   │   └─ ← [Return] 10552 bytes of code
+    │   │   │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612], CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939], CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11], CinderBundle: [0x01745807428065bdBfD8092A83432B2F7c0f7F12]
+    │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa
+    │   └─ ← [Stop]
+    ├─ [726] ::isInitialized(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   └─ ← [Return] true
+    ├─ [701] ::envelopeByLearner(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612]
+    ├─ [434] ::programByLearner(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   └─ ← [Return] CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939]
+    ├─ [385] ::reservationByLearner(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   └─ ← [Return] CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11]
+    ├─ [67809] CinderEnvelope::surveyArtifact(0xaa7d1c328e67047f5e6ff4a4f3d9a5aebfa6d87e89dd7ed642f64da4a9d6dbbc)
+    │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    ├─ [68183] CinderProgram::surveyProgram(0xde8d527a0b932e9d343e3842c204f5ae8c61065fa88ff594c5a7a42515e4b982)
+    │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    ├─ [68139] CinderReservation::surveyManifest(0x2687c415a471beb66d952e8a383c06899ab40d356b70fd664444be3048c8d26d)
+    │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    ├─ [465] CinderReservation::primaryProbe() [staticcall]
+    │   └─ ← [Return] 0xaf9e1e0ba2505bb0cfaa4637853d235ae14f4cd24c1ae016e21a2fe5216bc7e2
+    ├─ [707] CinderReservation::secondaryProbe() [staticcall]
+    │   └─ ← [Return] 0x2cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42
+    ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    ├─ [2788] CinderReservation::nonce() [staticcall]
+    │   └─ ← [Return] 0
+    ├─ [443] CinderReservation::seed() [staticcall]
+    │   └─ ← [Return] 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa
+    ├─ [96234] CinderReservation::stageReservation(0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00, ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f], 0x602a5d6bf3f82822d227c9eda134b4d3957332d6e8920f866652a14d05ae92ee, 0x3c3ae983059ceb764ca5743eeca6e6d16775c9e05c3526db28b273fc0b0e97c2, 0x4e39f90f3291c4a5926ef9ef596109cc37d8cd4b47e05409695df300e4ab174d)
+    │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   └─ ← [Stop]
+    ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   └─ ← [Return] 0x5bef49e02bca4cd4b83c29af91ace72bfc661a16201ca53e21345feef7a01424
+    ├─ [26150] CinderReservation::confirmPrediction(0xe5a3c404a6d62c6ddda1a2d8a9c89e4977db7f46d405758d42dc60a0daf51ebe)
+    │   └─ ← [Stop]
+    ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    ├─ [240039] CinderReservation::deployReserved(0x6101003461009957601f61030138819003918201601f19168301916001600160401b0383118484101761009d578084926060946040528339810103126100995780519060406020820151910151916080528060a0528160c0521860e05260405161024f90816100b28239608051818181603f0152818160d9015261015e015260a05181600d015260c0518160a7015260e051816101340152f35b5f80fd5b634e487b7160e01b5f52604160045260245ffdfe6080604052346101bc575f357f000000000000000000000000000000000000000000000000000000000000000081036100a55760408051602081019283527f00000000000000000000000000000000000000000000000000000000000000009181019190915230606090811b6001600160601b03191690820152601160f81b607482015261009a81607581015b03601f1981018352826101f7565b5190205b5f5260205ff35b7f000000000000000000000000000000000000000000000000000000000000000081036101325760408051602081019283527f00000000000000000000000000000000000000000000000000000000000000009181019190915230606090811b6001600160601b03191690820152601160f91b607482015261012a816075810161008c565b51902061009e565b7f000000000000000000000000000000000000000000000000000000000000000081036101b35760a0527f000000000000000000000000000000000000000000000000000000000000000060c0526001600160601b03193060601b1660e052603360f81b60f45260556080526101a860756101c0565b60805160a02061009e565b5061beef61009e565b5f80fd5b601f80199101166080016080811067ffffffffffffffff8211176101e357604052565b634e487b7160e01b5f52604160045260245ffd5b90601f8019910116810190811067ffffffffffffffff8211176101e35760405256fea264697066735822122008bd1a6502eff5c22180d8b403863e281445401c31bdc8f2f6802f0f59bbe80064736f6c63430008180033be430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96caf9e1e0ba2505bb0cfaa4637853d235ae14f4cd24c1ae016e21a2fe5216bc7e22cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42, 0x08ccdbc9a162b1cd03d7ab93ef6b7403d99014e1487af9bfbc725c0679244fc7)
+    │   ├─ [118712] → new ReservedRuntime@0x2FeCdA59b41182633083afB9578bFfB47d3E542f
+    │   │   └─ ← [Return] 591 bytes of code
+    │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    ├─ [2656] CinderProgram::nonce() [staticcall]
+    │   └─ ← [Return] 0
+    ├─ [49700] CinderProgram::stageRuntime(0x5ab260bf2c143d41d095fbab380324c3981711d114e16ba32a827a18c96b3847, 0x0744b542f43e42e474240465e06f6fb3014dce618c16dc0c7241a8ae6a9550c4, 0x5110df67e74e6c700cc12de75ffa4ec5f7343dfc432c1262cc4811d7a59c3f26)
+    │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   └─ ← [Stop]
+    ├─ [480] CinderProgram::stateAnchor() [staticcall]
+    │   └─ ← [Return] 0x16092992c63fcc3fa4bfa77226a4571621484ce3c95e494e82bf5771b16c8f19
+    ├─ [116168] CinderProgram::deployRuntime(0x7feb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf326000351860005260206000f3, 0x8786be0a184e4f389f4e2f9e5f1ad80a00c3866db1c044a9ee153ddf4d9076d7)
+    │   ├─ [9030] → new @0x088d7110DEDb2F82B0d4342E3DD4999143a52953
+    │   │   └─ ← [Return] 45 bytes of code
+    │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    ├─ [663] CinderEnvelope::primarySigil() [staticcall]
+    │   └─ ← [Return] 0x70b9c81ac0272479910120470bb7f0155333a04faab0e4283723c44a44c187ff
+    ├─ [223] CinderEnvelope::secondarySigil() [staticcall]
+    │   └─ ← [Return] 0x7dd5fb0613150a848e7364c319e43bde5904b35623b2133c71987eba084d6cb9
+    ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    ├─ [2722] CinderEnvelope::nonce() [staticcall]
+    │   └─ ← [Return] 0
+    ├─ [399] CinderEnvelope::seed() [staticcall]
+    │   └─ ← [Return] 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa
+    ├─ [49686] CinderEnvelope::stageCreation(0x4aa55977fc643e36887a5ac71bfcb45ac10e97a3a459149769af1562835e700e, 0x85559d6c353f1e865681c8135a7a821dc0d11fe49a6de71795c9428e54a886c4, 0xb1aac4ed3697371095931cdff11168d10d6a185114639572a99ea2b1febc4538)
+    │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   └─ ← [Stop]
+    ├─ [480] CinderEnvelope::stateAnchor() [staticcall]
+    │   └─ ← [Return] 0x6eb4b2a5a15af53f9c513104d142b071d5fe477f2f28c6fb14b9c1fcb772d564
+    ├─ [208010] CinderEnvelope::deployArtifact(0x6101003461009957601f6102c838819003918201601f19168301916001600160401b0383118484101761009d578084926060946040528339810103126100995780519060406020820151910151916080528060a0528160c0521860e05260405161021690816100b28239608051818181603f0152818160c50152610136015260a05181600d015260c051816093015260e0518161010c0152f35b5f80fd5b634e487b7160e01b5f52604160045260245ffdfe608060405234610183575f357f000000000000000000000000000000000000000000000000000000000000000081036100915760408051602081019283527f000000000000000000000000000000000000000000000000000000000000000091810191909152601160f81b606082015261008681606181015b03601f1981018352826101be565b5190205b5f5260205ff35b7f0000000000000000000000000000000000000000000000000000000000000000810361010a5760408051602081019283527f000000000000000000000000000000000000000000000000000000000000000091810191909152601160f91b60608201526101028160618101610078565b51902061008a565b7f0000000000000000000000000000000000000000000000000000000000000000810361017a5760a0527f000000000000000000000000000000000000000000000000000000000000000060c052603360f81b60e052604160805261016f6061610187565b60805160a02061008a565b5061dead61008a565b5f80fd5b601f80199101166080016080811067ffffffffffffffff8211176101aa57604052565b634e487b7160e01b5f52604160045260245ffd5b90601f8019910116810190811067ffffffffffffffff8211176101aa5760405256fea264697066735822122020c870c6ebe6f66af6f7aed106d08a6085bb4b1912b4bb6e11562f08b8e6448f64736f6c63430008180033ea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e670b9c81ac0272479910120470bb7f0155333a04faab0e4283723c44a44c187ff7dd5fb0613150a848e7364c319e43bde5904b35623b2133c71987eba084d6cb9, 0x5e4d0b9458f78c674130ecc908d19837e0d98de3438138f1f3fb0b107440f80f)
+    │   ├─ [107300] → new EnvelopeArtifact@0xF28F8CfE07F72d24f38a8c92827894fe731324e9
+    │   │   └─ ← [Return] 534 bytes of code
+    │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    ├─ [832] CinderProgram::runtimeCodehash() [staticcall]
+    │   └─ ← [Return] 0x5ab260bf2c143d41d095fbab380324c3981711d114e16ba32a827a18c96b3847
+    ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    ├─ [656] CinderProgram::nonce() [staticcall]
+    │   └─ ← [Return] 2
+    ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    ├─ [50504] CinderProgram::openObservation(0x51e5dafa08e02776ab0ba3d1a3ed731e0d5e561109a1437e4b1337da963f26c9, 0x8767863c695deafa75a49e70633359cb3c88845d9836e22d44223c483f4a0a31)
+    │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   ├─ [27] ::718a055a(9aae7342522ad4ae3d6cfad4a5ece77edd15fc89d86a5d9b8db5ba1d) [staticcall]
+    │   │   └─ ← [Return] 0x9a0599b9b566c04d0a587a8ce8b8c6dbb873b1a66420026ea0704396737e052f
+    │   └─ ← [Stop]
+    ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   └─ ← [Return] 0x7286cbd4338f17cffe640145ac56bf6534fc4b78bd9b822941ffde1a3eff1ae9
+    ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    ├─ [51285] CinderReservation::reviewPrimary(0x1e30faa309b47e97e54bbb264fd82767d7e1b1c1e14e4dd519f02686124210b2)
+    │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   ├─ [390] ReservedRuntime::fallback(0xaf9e1e0ba2505bb0cfaa4637853d235ae14f4cd24c1ae016e21a2fe5216bc7e2) [staticcall]
+    │   │   └─ ← [Return] 0x95baeb199181619a276e0b03b851e889e443b692e1d16e6a89a2c0bbf7d1c3cc
+    │   └─ ← [Stop]
+    ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    ├─ [392] CinderEnvelope::artifactCodehash() [staticcall]
+    │   └─ ← [Return] 0x1c9e6db4c2a1b87d0211ca5a4d906bf584b2d734b9ed2f1635c1d458628215c1
+    ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    ├─ [722] CinderEnvelope::nonce() [staticcall]
+    │   └─ ← [Return] 2
+    ├─ [399] CinderEnvelope::seed() [staticcall]
+    │   └─ ← [Return] 0x07f170e90f517bde06dfd5a82f8337cec9ef9f4b4494ddbf8e1a049a4b0bfffa
+    ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    ├─ [27908] CinderEnvelope::armReview(0x5db46f388611717b8e508ab463880fc4700e093810969b970910038660f6c10b, 0x37f40ca8702e7305c997423315d6b0405145e2c10eb960d466409c09332fbf0f)
+    │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   └─ ← [Stop]
+    ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    ├─ [663] CinderEnvelope::primarySigil() [staticcall]
+    │   └─ ← [Return] 0x70b9c81ac0272479910120470bb7f0155333a04faab0e4283723c44a44c187ff
+    ├─ [25853] CinderEnvelope::samplePrimary(0xe82a7c8fea3875559b4c4c4b9b466b5f1528504882e227dd282e7a11327b17b8)
+    │   ├─ [340] EnvelopeArtifact::fallback(0x70b9c81ac0272479910120470bb7f0155333a04faab0e4283723c44a44c187ff) [staticcall]
+    │   │   └─ ← [Return] 0xba9362b7c238d65a06745fdf9c610ae1b8ee97e654ff177bb91948958ba4c68b
+    │   └─ ← [Stop]
+    ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    ├─ [707] CinderReservation::secondaryProbe() [staticcall]
+    │   └─ ← [Return] 0x2cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42
+    ├─ [26504] CinderReservation::reviewMirror(0x2cd8e7375c39d4a72b192c996ddbec2c7ae9cca5f533cbb23c743445d0fe1d0d)
+    │   ├─ [435] ReservedRuntime::fallback(0x2cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42) [staticcall]
+    │   │   └─ ← [Return] 0x6fb151ec67cba4b3ab6c87680264dfc0bc98a37b1dc1f27712dda42f33c58756
+    │   └─ ← [Stop]
+    ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    ├─ [223] CinderEnvelope::secondarySigil() [staticcall]
+    │   └─ ← [Return] 0x7dd5fb0613150a848e7364c319e43bde5904b35623b2133c71987eba084d6cb9
+    ├─ [26261] CinderEnvelope::sampleMirror(0xf7dc34aa8e324fdce808d23331249e5c3a724dbe1e4da39d3d68e7ce0ee5daf2)
+    │   ├─ [385] EnvelopeArtifact::fallback(0x7dd5fb0613150a848e7364c319e43bde5904b35623b2133c71987eba084d6cb9) [staticcall]
+    │   │   └─ ← [Return] 0x2d6db16e76b45c64ad35e0e7f932614ef9a46f19ec2ac81446e2109444243558
+    │   └─ ← [Stop]
+    ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    ├─ [678] CinderProgram::observedMask() [staticcall]
+    │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    ├─ [25956] CinderProgram::captureMirror(0x46163030b137c340ded71500b451bf566010b90ff4db39ce48d8281eb1879892)
+    │   ├─ [27] ::c81f2972(d7d4c49cc2fc4fea50d4f4845b61267e095c9664549464a56cc1600f) [staticcall]
+    │   │   └─ ← [Return] 0x2390b591f81c77939a8ee1c88500c88b46fe70a6b06968832c8e7aa8920adf3d
+    │   └─ ← [Stop]
+    ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    ├─ [53402] CinderReservation::finalizeReservation(0x0fe740f13297074ea9aab6772001ca58f9c42673cb749399560e97216d9f1222)
+    │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   ├─ [368] ReservedRuntime::fallback(0x83654ad9d1c9d03c3fd52f418141c08be39ca9c0ef6ebb7da50f5b7374ccf9a0) [staticcall]
+    │   │   └─ ← [Return] 0xd09e3ac767dbd96e8526d65c788d7076b9449ef01eb8e125a11b8c5ea7dbf756
+    │   └─ ← [Stop]
+    ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    ├─ [53080] CinderEnvelope::consolidateEnvelope(0x6703ff812a5b668ec7090c2a3034c9fe2d9be928b636a5e61bb911289f010b07)
+    │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   ├─ [330] EnvelopeArtifact::fallback(0x0d6c331cd3322efd1f7244841253cbcb0a3713198902f71446bbbaf04c8ceb46) [staticcall]
+    │   │   └─ ← [Return] 0xd2757d9f05d5ff2711cd293dca8c4d89dfaed216a42d31dfd0031e63f4d0f1a1
+    │   └─ ← [Stop]
+    ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    ├─ [51824] CinderProgram::finalizeProgram(0x87c345fb161c337e38bae64b1fb8c0438f04627141ab19931dfc34426ebb4151)
+    │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   ├─ [27] ::b9952c28(4d7ab7de90d69b446db80e50fe8dc100d4496aed8cfe393ee174da12) [staticcall]
+    │   │   └─ ← [Return] 0x521ab0cb62b204d1c8a43566b86c325fe31297d86d7c940af4e427331fbf6520
+    │   └─ ← [Stop]
+    ├─ [119490] ::solve()
+    │   ├─ [94406] CinderBundle::routeAnchor(0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6) [staticcall]
+    │   │   ├─ [437] CinderEnvelope::operator() [staticcall]
+    │   │   │   └─ ← [Return] SolveExploit: [0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6]
+    │   │   ├─ [596] CinderEnvelope::learner() [staticcall]
+    │   │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6
+    │   │   ├─ [530] CinderProgram::learner() [staticcall]
+    │   │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6
+    │   │   ├─ [640] CinderReservation::learner() [staticcall]
+    │   │   │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6
+    │   │   ├─ [437] CinderEnvelope::operator() [staticcall]
+    │   │   │   └─ ← [Return] SolveExploit: [0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6]
+    │   │   ├─ [437] CinderProgram::operator() [staticcall]
+    │   │   │   └─ ← [Return] SolveExploit: [0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6]
+    │   │   ├─ [437] CinderReservation::operator() [staticcall]
+    │   │   │   └─ ← [Return] SolveExploit: [0xb77b981D7945779d33ef2b7eB62049D4f85AC2a6]
+    │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   ├─ [392] CinderEnvelope::artifactCodehash() [staticcall]
+    │   │   │   └─ ← [Return] 0x1c9e6db4c2a1b87d0211ca5a4d906bf584b2d734b9ed2f1635c1d458628215c1
+    │   │   ├─ [863] CinderEnvelope::sizedOk() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   │   ├─ [832] CinderEnvelope::primaryEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0xba9362b7c238d65a06745fdf9c610ae1b8ee97e654ff177bb91948958ba4c68b
+    │   │   ├─ [348] CinderEnvelope::mirrorEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0x2d6db16e76b45c64ad35e0e7f932614ef9a46f19ec2ac81446e2109444243558
+    │   │   ├─ [612] CinderEnvelope::joinedEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0xd2757d9f05d5ff2711cd293dca8c4d89dfaed216a42d31dfd0031e63f4d0f1a1
+    │   │   ├─ [602] CinderEnvelope::settled() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   │   ├─ [480] CinderEnvelope::stateAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xe108bf0f5ee4e9c0de4d1ca5aa81fa0667c65aa102c1311f36e8bcbf0a506892
+    │   │   ├─ [392] CinderEnvelope::artifactCodehash() [staticcall]
+    │   │   │   └─ ← [Return] 0x1c9e6db4c2a1b87d0211ca5a4d906bf584b2d734b9ed2f1635c1d458628215c1
+    │   │   ├─ [524] CinderEnvelope::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xf9a439518ea3c597bb501fc49984ff878601761e267bee5a9968f41251f8f280
+    │   │   ├─ [832] CinderEnvelope::primaryEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0xba9362b7c238d65a06745fdf9c610ae1b8ee97e654ff177bb91948958ba4c68b
+    │   │   ├─ [348] CinderEnvelope::mirrorEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0x2d6db16e76b45c64ad35e0e7f932614ef9a46f19ec2ac81446e2109444243558
+    │   │   ├─ [612] CinderEnvelope::joinedEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0xd2757d9f05d5ff2711cd293dca8c4d89dfaed216a42d31dfd0031e63f4d0f1a1
+    │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   ├─ [832] CinderProgram::runtimeCodehash() [staticcall]
+    │   │   │   └─ ← [Return] 0x5ab260bf2c143d41d095fbab380324c3981711d114e16ba32a827a18c96b3847
+    │   │   ├─ [756] CinderProgram::runtimeWhitelistOk() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   │   ├─ [678] CinderProgram::observedMask() [staticcall]
+    │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   ├─ [678] CinderProgram::observedMask() [staticcall]
+    │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   ├─ [370] CinderProgram::mirrorEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0x2390b591f81c77939a8ee1c88500c88b46fe70a6b06968832c8e7aa8920adf3d
+    │   │   ├─ [568] CinderProgram::joinedEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0x521ab0cb62b204d1c8a43566b86c325fe31297d86d7c940af4e427331fbf6520
+    │   │   ├─ [536] CinderProgram::programProbeOk() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [564] CinderProgram::settled() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   ├─ [480] CinderProgram::stateAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xde894edbd5f28d098965fd8b502b25fb2833ebb1489552998cdb9f0202e50cb8
+    │   │   ├─ [832] CinderProgram::runtimeCodehash() [staticcall]
+    │   │   │   └─ ← [Return] 0x5ab260bf2c143d41d095fbab380324c3981711d114e16ba32a827a18c96b3847
+    │   │   ├─ [436] CinderProgram::observeAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x9ba09a7cb978fb331da18173f625645029d64866bc3c9b3db0660e53eb653e43
+    │   │   ├─ [678] CinderProgram::observedMask() [staticcall]
+    │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   ├─ [370] CinderProgram::mirrorEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0x2390b591f81c77939a8ee1c88500c88b46fe70a6b06968832c8e7aa8920adf3d
+    │   │   ├─ [568] CinderProgram::joinedEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0x521ab0cb62b204d1c8a43566b86c325fe31297d86d7c940af4e427331fbf6520
+    │   │   ├─ [179] CinderProgram::anchorA() [staticcall]
+    │   │   │   └─ ← [Return] 0x718a055a9aae7342522ad4ae3d6cfad4a5ece77edd15fc89d86a5d9b8db5ba1d
+    │   │   ├─ [531] CinderProgram::anchorB() [staticcall]
+    │   │   │   └─ ← [Return] 0xc81f2972d7d4c49cc2fc4fea50d4f4845b61267e095c9664549464a56cc1600f
+    │   │   ├─ [548] CinderReservation::stagedPredicted() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [370] CinderReservation::deployedSalt() [staticcall]
+    │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   ├─ [294] CinderReservation::create2Matched() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   │   ├─ [392] CinderReservation::mirrorEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0x6fb151ec67cba4b3ab6c87680264dfc0bc98a37b1dc1f27712dda42f33c58756
+    │   │   ├─ [656] CinderReservation::joinedEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0xd09e3ac767dbd96e8526d65c788d7076b9449ef01eb8e125a11b8c5ea7dbf756
+    │   │   ├─ [951] CinderReservation::runtimeCheckOk() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [652] CinderReservation::settled() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   │   ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xd89416a8d7fb607eb8b38391c6c49e97fc8c7a9b86156c57dd461da2b670e56f
+    │   │   ├─ [348] CinderReservation::predictionAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0x7e4d05d8e0333abbf464306f566d407c6fed1707eba864fe9d679b0f37c3c015
+    │   │   ├─ [612] CinderReservation::reviewAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xa61c3fd8dcc0c580c61c457dfe2986c55e27cfebb532a4971b8641e92f0318e2
+    │   │   ├─ [548] CinderReservation::stagedPredicted() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [370] CinderReservation::deployedSalt() [staticcall]
+    │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   ├─ [392] CinderReservation::mirrorEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0x6fb151ec67cba4b3ab6c87680264dfc0bc98a37b1dc1f27712dda42f33c58756
+    │   │   ├─ [656] CinderReservation::joinedEcho() [staticcall]
+    │   │   │   └─ ← [Return] 0xd09e3ac767dbd96e8526d65c788d7076b9449ef01eb8e125a11b8c5ea7dbf756
+    │   │   ├─ [465] CinderReservation::primaryProbe() [staticcall]
+    │   │   │   └─ ← [Return] 0xaf9e1e0ba2505bb0cfaa4637853d235ae14f4cd24c1ae016e21a2fe5216bc7e2
+    │   │   ├─ [707] CinderReservation::secondaryProbe() [staticcall]
+    │   │   │   └─ ← [Return] 0x2cfb54d273998b8cf07f6976047ce3d102d3e512a3745b6b4715749655a73e42
+    │   │   ├─ [658] CinderEnvelope::programModule() [staticcall]
+    │   │   │   └─ ← [Return] CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939]
+    │   │   ├─ [680] CinderEnvelope::reservationModule() [staticcall]
+    │   │   │   └─ ← [Return] CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11]
+    │   │   ├─ [482] CinderProgram::envelopeModule() [staticcall]
+    │   │   │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612]
+    │   │   ├─ [614] CinderProgram::reservationModule() [staticcall]
+    │   │   │   └─ ← [Return] CinderReservation: [0x80BB547bC745030214B0A2E80f665CBF5915fF11]
+    │   │   ├─ [504] CinderReservation::envelopeModule() [staticcall]
+    │   │   │   └─ ← [Return] CinderEnvelope: [0x081125575acd02D4376d1ef87337122A8B32a612]
+    │   │   ├─ [702] CinderReservation::programModule() [staticcall]
+    │   │   │   └─ ← [Return] CinderProgram: [0x0347c1290802aF26688efd7597accB58F1321939]
+    │   │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   │   ├─ [480] CinderEnvelope::stateAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xe108bf0f5ee4e9c0de4d1ca5aa81fa0667c65aa102c1311f36e8bcbf0a506892
+    │   │   ├─ [480] CinderProgram::stateAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xde894edbd5f28d098965fd8b502b25fb2833ebb1489552998cdb9f0202e50cb8
+    │   │   ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xd89416a8d7fb607eb8b38391c6c49e97fc8c7a9b86156c57dd461da2b670e56f
+    │   │   ├─ [548] CinderReservation::stagedPredicted() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [832] CinderReservation::stagedSalt() [staticcall]
+    │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   ├─ [370] CinderReservation::deployedSalt() [staticcall]
+    │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   ├─ [328] CinderProgram::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] : [0x088d7110DEDb2F82B0d4342E3DD4999143a52953]
+    │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [272] CinderEnvelope::deployedArtifact() [staticcall]
+    │   │   │   └─ ← [Return] EnvelopeArtifact: [0xF28F8CfE07F72d24f38a8c92827894fe731324e9]
+    │   │   ├─ [744] CinderEnvelope::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xea333196ff93b721a3e9780d9e9be878cd8b55c17e733c5b8c3dd86bf52f63e6
+    │   │   ├─ [700] CinderProgram::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xeb8f9ce32fc8b30f5872ae22d5d43c0f1d9f56d8b935fee7781a1e0dfecbbf32
+    │   │   ├─ [854] CinderReservation::surveyNote() [staticcall]
+    │   │   │   └─ ← [Return] 0xbe430cdaf5b7683119625975452153960a3aacc1283cbeaa03c63aff63d4d96c
+    │   │   ├─ [480] CinderEnvelope::stateAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xe108bf0f5ee4e9c0de4d1ca5aa81fa0667c65aa102c1311f36e8bcbf0a506892
+    │   │   ├─ [480] CinderProgram::stateAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xde894edbd5f28d098965fd8b502b25fb2833ebb1489552998cdb9f0202e50cb8
+    │   │   ├─ [502] CinderReservation::stateAnchor() [staticcall]
+    │   │   │   └─ ← [Return] 0xd89416a8d7fb607eb8b38391c6c49e97fc8c7a9b86156c57dd461da2b670e56f
+    │   │   ├─ [548] CinderReservation::stagedPredicted() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [350] CinderReservation::deployedRuntime() [staticcall]
+    │   │   │   └─ ← [Return] ReservedRuntime: [0x2FeCdA59b41182633083afB9578bFfB47d3E542f]
+    │   │   ├─ [370] CinderReservation::deployedSalt() [staticcall]
+    │   │   │   └─ ← [Return] 0x6087c4009b8c14432dbb8e51c2fe27eaa3be94a1744d4781a52b25e88b531a00
+    │   │   └─ ← [Return] 0x5888d71b77853e181042b2e74dad71c6f2b83b9d0bf4f987b12c775b491fa841
+    │   └─ ← [Return] 0x89D1Ab0aC209b3fbE66d65C24C24340F425062A6, true, 0x5f217f0772748e09997bce2f1edf9a492f3ba2bf90da2897f2e0da2954fd7f69
+    ├─ [660] ::isSolved() [staticcall]
+    │   └─ ← [Return] true
+    └─ ← [Return]
+
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 3 gwei
+
+Estimated total gas used for script: 15457045
+
+Estimated amount required: 0.046371135 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /mnt/c/Users/thesk/Desktop/UPA/upside_Assignment8/challenges/upside-4-cinder-foundry/poc/broadcast/Solve.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /mnt/c/Users/thesk/Desktop/UPA/upside_Assignment8/challenges/upside-4-cinder-foundry/poc/cache/Solve.s.sol/31337/run-latest.json
+

@@ -1,0 +1,5 @@
+# challenges 결과 파일들
+challenges/**/.env
+challenges/**/challenge_info.json
+challenges/**/run-*.json
+challenges/**/run-latest.json

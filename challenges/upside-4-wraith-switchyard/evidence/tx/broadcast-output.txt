@@ -1,0 +1,1788 @@
+Compiling 2 files with Solc 0.8.33
+Solc 0.8.33 finished in 2.81s
+Compiler run successful!
+Traces:
+  [6959047] Solve::run()
+    ├─ [0] VM::envUint("PRIVATE_KEY") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envAddress("CONTRACT_ADDRESS") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::startBroadcast(<pk>)
+    │   └─ ← [Return]
+    ├─ [2665705] → new WraithExploit@0x51A0dfcA352E75099e39110d64ed85f82f60F4D3
+    │   └─ ← [Return] 13314 bytes of code
+    ├─ [4251625] WraithExploit::execute(: [0x01ea95D4920Cf96F651b90036b5ff279C18581De])
+    │   ├─ [2769142] ::register()
+    │   │   ├─ [22460] ::62b18a9f()
+    │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   ├─ [2723548] ::e3f0a107()
+    │   │   │   ├─ [2518920] ::deploy(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, 918984 [9.189e5])
+    │   │   │   │   ├─ [9031] → new @0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef
+    │   │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   │   ├─ [233801] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47)
+    │   │   │   │   │   ├─ [231126] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47) [delegatecall]
+    │   │   │   │   │   │   ├─ [109365] → new @0xAD552d4BEf55deA23Cb1D06720E3e9c291e6D304
+    │   │   │   │   │   │   │   └─ ← [Return] 546 bytes of code
+    │   │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   ├─ [9031] → new @0x982c14FA11e97acaf11345706EBC986876A8Eb6E
+    │   │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   │   ├─ [230579] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef])
+    │   │   │   │   │   ├─ [227898] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef]) [delegatecall]
+    │   │   │   │   │   │   ├─ [36693] → new @0xFb1096e9DaA146887000BDCB607EcD2aFE22b156
+    │   │   │   │   │   │   │   └─ ← [Return] 183 bytes of code
+    │   │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   ├─ [9031] → new @0xB76dC6865341C5893A29f6982960a0bA86b9092b
+    │   │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   │   ├─ [136209] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], 918984 [9.189e5])
+    │   │   │   │   │   ├─ [133522] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], 918984 [9.189e5]) [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   ├─ [9031] → new @0xBd64F2501028409b8A742Ec73764d7C2Ec408c97
+    │   │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   │   ├─ [136580] ::initialize(: [0xB76dC6865341C5893A29f6982960a0bA86b9092b], 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], 918984 [9.189e5])
+    │   │   │   │   │   ├─ [133887] ::initialize(: [0xB76dC6865341C5893A29f6982960a0bA86b9092b], 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], 918984 [9.189e5]) [delegatecall]
+    │   │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   ├─ [9031] → new @0xaf70beF9CB9829084fF38AEdb36524900d501d69
+    │   │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   │   ├─ [91809] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], : [0xBd64F2501028409b8A742Ec73764d7C2Ec408c97])
+    │   │   │   │   │   ├─ [89122] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], : [0xBd64F2501028409b8A742Ec73764d7C2Ec408c97]) [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   ├─ [89618] ::1a4b41fe(000000000000000000000000982c14fa11e97acaf11345706ebc986876a8eb6e000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b000000000000000000000000bd64f2501028409b8a742ec73764d7c2ec408c97000000000000000000000000af70bef9cb9829084ff38aedb36524900d501d69)
+    │   │   │   │   │   ├─ [89431] ::1a4b41fe(000000000000000000000000982c14fa11e97acaf11345706ebc986876a8eb6e000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b000000000000000000000000bd64f2501028409b8a742ec73764d7c2ec408c97000000000000000000000000af70bef9cb9829084ff38aedb36524900d501d69) [delegatecall]
+    │   │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   ├─ [1356519] → new @0xf044d8E1AE3cAa430017F89C7Bde2407283Fd6A0
+    │   │   │   │   │   └─ ← [Return] 6770 bytes of code
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000008a5d8a30538f451193b14e9fafa408c49ff443ef000000000000000000000000982c14fa11e97acaf11345706ebc986876a8eb6e000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b000000000000000000000000bd64f2501028409b8a742ec73764d7c2ec408c97000000000000000000000000af70bef9cb9829084ff38aedb36524900d501d69000000000000000000000000f044d8e1ae3caa430017f89c7bde2407283fd6a0
+    │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734ea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    │   │   └─ ← [Stop]
+    │   ├─ [1435] ::components() [staticcall]
+    │   │   └─ ← [Return] : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], : [0xB76dC6865341C5893A29f6982960a0bA86b9092b], : [0xBd64F2501028409b8A742Ec73764d7C2Ec408c97], : [0xaf70beF9CB9829084fF38AEdb36524900d501d69]
+    │   ├─ [712] ::seed() [staticcall]
+    │   │   ├─ [546] ::seed() [delegatecall]
+    │   │   │   └─ ← [Return] 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    │   │   └─ ← [Return] 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    │   ├─ [670] ::helper() [staticcall]
+    │   │   ├─ [504] ::helper() [delegatecall]
+    │   │   │   └─ ← [Return] : [0xAD552d4BEf55deA23Cb1D06720E3e9c291e6D304]
+    │   │   └─ ← [Return] : [0xAD552d4BEf55deA23Cb1D06720E3e9c291e6D304]
+    │   ├─ [93266] ::auditCall(0xa1e67b0a540f2d40351b89f8ea9a87abae2a6d6ef64fe0a2a748fd0efe6ff2b6, 0x55357b650eb07467cfa930ce7bdaca33f204b82e5497716d8dd87a54b1f8679b)
+    │   │   ├─ [93088] ::auditCall(0xa1e67b0a540f2d40351b89f8ea9a87abae2a6d6ef64fe0a2a748fd0efe6ff2b6, 0x55357b650eb07467cfa930ce7bdaca33f204b82e5497716d8dd87a54b1f8679b) [delegatecall]
+    │   │   │   ├─ [22477] ::78ef8120(a1e67b0a540f2d40351b89f8ea9a87abae2a6d6ef64fe0a2a748fd0efe6ff2b6)
+    │   │   │   │   └─ ← [Return] 0xf5a2f329931ee63e3f9e7c2a0b8e714229a5f04885619be210df8836a2e33833
+    │   │   │   ├─ [310] ::shadow() [staticcall]
+    │   │   │   │   └─ ← [Return] 0xa1e67b0a540f2d40351b89f8ea9a87abae2a6d6ef64fe0a2a748fd0efe6ff2b6
+    │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   ├─ [26738] ::guardStatic(0xc1e38c583969fc20713aadaf6657ed801f7e7ff67584e1e24f4fb967cca3c360)
+    │   │   ├─ [26566] ::guardStatic(0xc1e38c583969fc20713aadaf6657ed801f7e7ff67584e1e24f4fb967cca3c360) [delegatecall]
+    │   │   │   ├─ [549] ::c8fcacaa(482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b010000000000000000000000000000000000000000000000000000000000000021) [staticcall]
+    │   │   │   │   └─ ← [Return] 0x3c3e6d55c089775c367768bff3a74a0375725045ad37914734d4a6bfe34d1c7f
+    │   │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   ├─ [580] ::staticDigest() [staticcall]
+    │   │   ├─ [414] ::staticDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   ├─ [50003] ::pulseDelegate(0x98b102b4066d21d50e372309b1df0b7c4b128b68638eee4102b7b7c1590207c2)
+    │   │   ├─ [49831] ::pulseDelegate(0x98b102b4066d21d50e372309b1df0b7c4b128b68638eee4102b7b7c1590207c2) [delegatecall]
+    │   │   │   ├─ [592] ::9f749690(058df629ccb20ac7ff8439c7999a4b0bf27484e2354a346d1b54d3bae1a17b1a0b097455302f058679a8ae27a6663838ac71b253be583dfe39e33e2145abdebd) [delegatecall]
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [119545] ::survey(0)
+    │   │   ├─ [119358] ::survey(0) [delegatecall]
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   ├─ [288] ::settle(0xc957d93a36e819d386a84801379b0596a6b02ced5cfbc6ec6e0c7c42ceb15339)
+    │   │   │   │   └─ ← [Return] 0xc3fba7a5e24bda484850aac8a33fe35b795b8c1ead3cff7974ff1ae5ebefe063
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xacc554fe876ce9ded1b3b68e8d79005a29ebc0bc8bfacf73ed27c1604de50706, 0xc3fba7a5e24bda484850aac8a33fe35b795b8c1ead3cff7974ff1ae5ebefe063
+    │   │   └─ ← [Return] 0xacc554fe876ce9ded1b3b68e8d79005a29ebc0bc8bfacf73ed27c1604de50706, 0xc3fba7a5e24bda484850aac8a33fe35b795b8c1ead3cff7974ff1ae5ebefe063
+    │   ├─ [47860] ::survey(1)
+    │   │   ├─ [47679] ::survey(1) [delegatecall]
+    │   │   │   ├─ [0] ::fallback()
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return] 0xaaf547f3d3bacb3b9f8fa8094eca6098b800ee3b77ecdbed6b2348b2006f6249, 0x
+    │   │   └─ ← [Return] 0xaaf547f3d3bacb3b9f8fa8094eca6098b800ee3b77ecdbed6b2348b2006f6249, 0x
+    │   ├─ [49402] ::survey(2)
+    │   │   ├─ [49215] ::survey(2) [delegatecall]
+    │   │   │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   ├─ [18] PRECOMPILES::identity(0xea4c62ac88100d9adfc68a7c7afb0dc2fc8f0529ff4f5f71482bc2f5a38fd5f2)
+    │   │   │   │   └─ ← [Return] 0xea4c62ac88100d9adfc68a7c7afb0dc2fc8f0529ff4f5f71482bc2f5a38fd5f2
+    │   │   │   └─ ← [Return] 0x0eb4039631645f045db455034c38160583e67a3f3da16480a4a5f666f72de319, 0xea4c62ac88100d9adfc68a7c7afb0dc2fc8f0529ff4f5f71482bc2f5a38fd5f2
+    │   │   └─ ← [Return] 0x0eb4039631645f045db455034c38160583e67a3f3da16480a4a5f666f72de319, 0xea4c62ac88100d9adfc68a7c7afb0dc2fc8f0529ff4f5f71482bc2f5a38fd5f2
+    │   ├─ [679] ::surveyTrace() [staticcall]
+    │   │   ├─ [513] ::surveyTrace() [delegatecall]
+    │   │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [46652] ::sealSurvey(0x81620bb3b2d0b5748cbb53fe995ea4e838470e9bcfd4d0a4a15ea529a076d736)
+    │   │   ├─ [46480] ::sealSurvey(0x81620bb3b2d0b5748cbb53fe995ea4e838470e9bcfd4d0a4a15ea529a076d736) [delegatecall]
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [933] ::dispatchMask() [staticcall]
+    │   │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   │   └─ ← [Return] 0
+    │   │   └─ ← [Return] 0
+    │   ├─ [25637] ::stageSilent(0xe35b360506e3bc0ea4ec277baf0de1cec26fdd0d4c01520a064dcedcaa1df146)
+    │   │   ├─ [25468] ::stageSilent(0xe35b360506e3bc0ea4ec277baf0de1cec26fdd0d4c01520a064dcedcaa1df146) [delegatecall]
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [933] ::dispatchMask() [staticcall]
+    │   │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   │   └─ ← [Return] 0
+    │   │   └─ ← [Return] 0
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [4828] ::commitSilent(0x58525b8add0aa4079f7b473c6b342afe0cdd75a45d1cb54537cc8fe340d2ebbb)
+    │   │   ├─ [4653] ::commitSilent(0x58525b8add0aa4079f7b473c6b342afe0cdd75a45d1cb54537cc8fe340d2ebbb) [delegatecall]
+    │   │   │   ├─ [0] ::fallback()
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return] 0x
+    │   │   └─ ← [Return] 0x
+    │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    │   │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    │   ├─ [933] ::dispatchMask() [staticcall]
+    │   │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   │   └─ ← [Return] 1
+    │   │   └─ ← [Return] 1
+    │   ├─ [23545] ::stagePrecompile(0x2be60f9200536b2a2d15f76397f6155a2ba6d9eea37c74a8dc49f4a72286d1d6)
+    │   │   ├─ [23376] ::stagePrecompile(0x2be60f9200536b2a2d15f76397f6155a2ba6d9eea37c74a8dc49f4a72286d1d6) [delegatecall]
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    │   │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    │   ├─ [933] ::dispatchMask() [staticcall]
+    │   │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   │   └─ ← [Return] 1
+    │   │   └─ ← [Return] 1
+    │   ├─ [657] ::seed() [staticcall]
+    │   │   ├─ [491] ::seed() [delegatecall]
+    │   │   │   └─ ← [Return] 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    │   │   └─ ← [Return] 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    │   ├─ [679] ::surveyTrace() [staticcall]
+    │   │   ├─ [513] ::surveyTrace() [delegatecall]
+    │   │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    │   │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [6615] ::commitPrecompile(0xa4b8918138298a76a5f7882548f24dd6830346ffa18e81aeac0e80c810f0d0f6)
+    │   │   ├─ [6434] ::commitPrecompile(0xa4b8918138298a76a5f7882548f24dd6830346ffa18e81aeac0e80c810f0d0f6) [delegatecall]
+    │   │   │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   ├─ [18] PRECOMPILES::identity(0xea4c62ac88100d9aa148c757eeadf1ab39dcf3effa976026482bc2f5a38fd5f2)
+    │   │   │   │   └─ ← [Return] 0xea4c62ac88100d9aa148c757eeadf1ab39dcf3effa976026482bc2f5a38fd5f2
+    │   │   │   └─ ← [Return] 0xea4c62ac88100d9aa148c757eeadf1ab39dcf3effa976026482bc2f5a38fd5f2
+    │   │   └─ ← [Return] 0xea4c62ac88100d9aa148c757eeadf1ab39dcf3effa976026482bc2f5a38fd5f2
+    │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    │   │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    │   ├─ [933] ::dispatchMask() [staticcall]
+    │   │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   │   └─ ← [Return] 3
+    │   │   └─ ← [Return] 3
+    │   ├─ [23655] ::stageLive(0xa31d8e1acd37f6dfebb089afe64616dbbed7064aa31d9528e10c58a6b28a4bb6)
+    │   │   ├─ [23486] ::stageLive(0xa31d8e1acd37f6dfebb089afe64616dbbed7064aa31d9528e10c58a6b28a4bb6) [delegatecall]
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    │   │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    │   ├─ [933] ::dispatchMask() [staticcall]
+    │   │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   │   └─ ← [Return] 3
+    │   │   └─ ← [Return] 3
+    │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [765] ::learner() [staticcall]
+    │   │   ├─ [599] ::learner() [delegatecall]
+    │   │   │   └─ ← [Return] 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734
+    │   │   └─ ← [Return] 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    │   │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [8550] ::commitLive(0x3ae8b74cec02921e1eeda5118e115617807387f5eb9f9314b2da830d24b37702)
+    │   │   ├─ [8369] ::commitLive(0x3ae8b74cec02921e1eeda5118e115617807387f5eb9f9314b2da830d24b37702) [delegatecall]
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   ├─ [288] ::settle(0x02fa954ac5e3a808059dba182452f6801bc003dcc39d065a9c1af80f762e60aa)
+    │   │   │   │   └─ ← [Return] 0x6712d11c36f850e7c9929fb62534cbd301594df44493148d7330784acf841310
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0x6712d11c36f850e7c9929fb62534cbd301594df44493148d7330784acf841310
+    │   │   └─ ← [Return] 0x6712d11c36f850e7c9929fb62534cbd301594df44493148d7330784acf841310
+    │   ├─ [80416] ::stageContext(0xfb59ab348c9b985b58c338de98118b538ac0cdc9cce2ca7e05e581e6ccfda190)
+    │   │   ├─ [80247] ::stageContext(0xfb59ab348c9b985b58c338de98118b538ac0cdc9cce2ca7e05e581e6ccfda190) [delegatecall]
+    │   │   │   ├─ [928] ::e57617c4() [staticcall]
+    │   │   │   │   ├─ [762] ::e57617c4() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [480] ::armedDigest() [staticcall]
+    │   │   ├─ [314] ::armedDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x30f863140f2b2225a11ab522c28f5f1a84fd516622d64b4adfb2753e42a30777
+    │   │   └─ ← [Return] 0x30f863140f2b2225a11ab522c28f5f1a84fd516622d64b4adfb2753e42a30777
+    │   ├─ [854] ::stageTicket() [staticcall]
+    │   │   ├─ [688] ::stageTicket() [delegatecall]
+    │   │   │   └─ ← [Return] 0x549bbb431fa056ca586aa39854f6e1bfad66872edab95eb3fe14e1381b1d857d
+    │   │   └─ ← [Return] 0x549bbb431fa056ca586aa39854f6e1bfad66872edab95eb3fe14e1381b1d857d
+    │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [22994] ::bindContext(0xc7695cf56f81a2b23326882136ac8e078eaba6b219139189d8586f9a9e0fb2a3)
+    │   │   ├─ [22825] ::bindContext(0xc7695cf56f81a2b23326882136ac8e078eaba6b219139189d8586f9a9e0fb2a3) [delegatecall]
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   ├─ [3705] ::armContext(0x18d56d205e3f59735f5f31670a7073b70d143d7b949724ad0612c7411c0fe665)
+    │   │   ├─ [3536] ::armContext(0x18d56d205e3f59735f5f31670a7073b70d143d7b949724ad0612c7411c0fe665) [delegatecall]
+    │   │   │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [920] ::choiceWindow() [staticcall]
+    │   │   ├─ [754] ::choiceWindow() [delegatecall]
+    │   │   │   └─ ← [Return] 0
+    │   │   └─ ← [Return] 0
+    │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [133984] ::writeContext(2, 0x667d42e20737dd42c2b512d046584e2c8a2d98d502249d91eaf5e608ffa3c6e7)
+    │   │   ├─ [133809] ::writeContext(2, 0x667d42e20737dd42c2b512d046584e2c8a2d98d502249d91eaf5e608ffa3c6e7) [delegatecall]
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Return]
+    │   ├─ [82057] ::mirrorStage(0xc7ddcf4441a1bb01353b38db832023115117943d28ad05b882de4ad99e94b8fc)
+    │   │   ├─ [81888] ::mirrorStage(0xc7ddcf4441a1bb01353b38db832023115117943d28ad05b882de4ad99e94b8fc) [delegatecall]
+    │   │   │   ├─ [80404] ::stageContext(0xc7ddcf4441a1bb01353b38db832023115117943d28ad05b882de4ad99e94b8fc) [delegatecall]
+    │   │   │   │   ├─ [80235] ::stageContext(0xc7ddcf4441a1bb01353b38db832023115117943d28ad05b882de4ad99e94b8fc) [delegatecall]
+    │   │   │   │   │   ├─ [928] ::e57617c4() [staticcall]
+    │   │   │   │   │   │   ├─ [762] ::e57617c4() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [470] ::armedDigest() [staticcall]
+    │   │   ├─ [304] ::armedDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x5f22b8e620661aadf7ad201d203f2939be2031afa6faec8bc80739f0dfa422d9
+    │   │   └─ ← [Return] 0x5f22b8e620661aadf7ad201d203f2939be2031afa6faec8bc80739f0dfa422d9
+    │   ├─ [844] ::stageTicket() [staticcall]
+    │   │   ├─ [678] ::stageTicket() [delegatecall]
+    │   │   │   └─ ← [Return] 0xb9cc8a0abbf4e7dac1a0c8619f1e119b7b67bb663559e92d49e40e0050c409e2
+    │   │   └─ ← [Return] 0xb9cc8a0abbf4e7dac1a0c8619f1e119b7b67bb663559e92d49e40e0050c409e2
+    │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [24371] ::mirrorBind(0xf29eb87c6218a58b8ad20cda3434eca918de829e3292ce1a823997ef5f4d741b)
+    │   │   ├─ [24202] ::mirrorBind(0xf29eb87c6218a58b8ad20cda3434eca918de829e3292ce1a823997ef5f4d741b) [delegatecall]
+    │   │   │   ├─ [22982] ::bindContext(0xf29eb87c6218a58b8ad20cda3434eca918de829e3292ce1a823997ef5f4d741b) [delegatecall]
+    │   │   │   │   ├─ [22813] ::bindContext(0xf29eb87c6218a58b8ad20cda3434eca918de829e3292ce1a823997ef5f4d741b) [delegatecall]
+    │   │   │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [6591] ::mirrorArm(0x70149a7d149251d7de973d374c93720bc8df1ff8aafe4d05ed8eb06cafc544e7)
+    │   │   ├─ [6422] ::mirrorArm(0x70149a7d149251d7de973d374c93720bc8df1ff8aafe4d05ed8eb06cafc544e7) [delegatecall]
+    │   │   │   ├─ [5026] ::armContext(0x70149a7d149251d7de973d374c93720bc8df1ff8aafe4d05ed8eb06cafc544e7) [delegatecall]
+    │   │   │   │   ├─ [4857] ::armContext(0x70149a7d149251d7de973d374c93720bc8df1ff8aafe4d05ed8eb06cafc544e7) [delegatecall]
+    │   │   │   │   │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   │   │   │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   │   │   ├─ [587] ::66c9f2a9() [staticcall]
+    │   │   │   │   │   │   ├─ [421] ::66c9f2a9() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   ├─ [910] ::choiceWindow() [staticcall]
+    │   │   ├─ [744] ::choiceWindow() [delegatecall]
+    │   │   │   └─ ← [Return] 0
+    │   │   └─ ← [Return] 0
+    │   ├─ [140383] ::mirrorWrite(0, 0x20c4fb94308b377dc340aa6b45ad61869625402d435577271c40fe240adb3a28)
+    │   │   ├─ [140208] ::mirrorWrite(0, 0x20c4fb94308b377dc340aa6b45ad61869625402d435577271c40fe240adb3a28) [delegatecall]
+    │   │   │   ├─ [139010] ::writeContext(0, 0x20c4fb94308b377dc340aa6b45ad61869625402d435577271c40fe240adb3a28) [delegatecall]
+    │   │   │   │   ├─ [138835] ::writeContext(0, 0x20c4fb94308b377dc340aa6b45ad61869625402d435577271c40fe240adb3a28) [delegatecall]
+    │   │   │   │   │   ├─ [587] ::66c9f2a9() [staticcall]
+    │   │   │   │   │   │   ├─ [421] ::66c9f2a9() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   ├─ [602] ::42280e1c() [staticcall]
+    │   │   │   │   │   │   ├─ [436] ::42280e1c() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   │   │   │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [84833] ::openWindow(0xbf9afc2352f070c5c327653484d8b2ca1c71f5f2364f96c7e654449391d73828)
+    │   │   ├─ [84658] ::openWindow(0xbf9afc2352f070c5c327653484d8b2ca1c71f5f2364f96c7e654449391d73828) [delegatecall]
+    │   │   │   ├─ [1027] ::eddb8c2c() [staticcall]
+    │   │   │   │   ├─ [861] ::eddb8c2c() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [730] ::7f9d4541() [staticcall]
+    │   │   │   │   ├─ [564] ::7f9d4541() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   ├─ [801] ::284330f2(00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000)
+    │   │   │   │   ├─ [624] ::284330f2(00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000) [delegatecall]
+    │   │   │   │   │   └─ ← [Revert] custom error 0x869362b9
+    │   │   │   │   └─ ← [Revert] custom error 0x869362b9
+    │   │   │   └─ ← [Return] 0xe0cad7972b0e921eaa3908c55013354ae240578285e3de2d7df6b4a49db7ded5, 0x2d7520e24015f30632a8cef2fbbb61dfde1bb4aa8af2a2814b241960328e29ef
+    │   │   └─ ← [Return] 0xe0cad7972b0e921eaa3908c55013354ae240578285e3de2d7df6b4a49db7ded5, 0x2d7520e24015f30632a8cef2fbbb61dfde1bb4aa8af2a2814b241960328e29ef
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   ├─ [47335] ::bindCourier(WraithCourier: [0xcb46775C992f64923A5c9d389e6F50137FC5Ff50], 0x1fe1b6fb2fff9300a432eb4a9a1e5818d7a190c932877a53946edbe8c14d768d)
+    │   │   ├─ [47160] ::bindCourier(WraithCourier: [0xcb46775C992f64923A5c9d389e6F50137FC5Ff50], 0x1fe1b6fb2fff9300a432eb4a9a1e5818d7a190c932877a53946edbe8c14d768d) [delegatecall]
+    │   │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [24822] ::stageCursor(0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845, 0x86f7f4603dbc027fcdf8e69c147a7efd094e2e2e879471a5a33abcf626241e58)
+    │   │   ├─ [24647] ::stageCursor(0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845, 0x86f7f4603dbc027fcdf8e69c147a7efd094e2e2e879471a5a33abcf626241e58) [delegatecall]
+    │   │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [15421] → new WraithCourier@0xcb46775C992f64923A5c9d389e6F50137FC5Ff50
+    │   │   ├─ [3061] ::284330f2(0a9770ad76ab3f3abd209d2e828e90a3cdf170af9d5bec5c0d80736b3147d62b463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845)
+    │   │   │   ├─ [2886] ::284330f2(0a9770ad76ab3f3abd209d2e828e90a3cdf170af9d5bec5c0d80736b3147d62b463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845) [delegatecall]
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Return] 57 bytes of code
+    │   ├─ [880] ::stagedCursor() [staticcall]
+    │   │   ├─ [714] ::stagedCursor() [delegatecall]
+    │   │   │   └─ ← [Return] 0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845
+    │   │   └─ ← [Return] 0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   ├─ [25369] ::sealWindow(0xd387cb8d3a5af16e63e8d792441f9ebeb651400dd339fa33a73f453fffd57726)
+    │   │   ├─ [25197] ::sealWindow(0xd387cb8d3a5af16e63e8d792441f9ebeb651400dd339fa33a73f453fffd57726) [delegatecall]
+    │   │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   ├─ [748] ::windowDigest() [staticcall]
+    │   │   ├─ [582] ::windowDigest() [delegatecall]
+    │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   ├─ [568] ::stateKey() [staticcall]
+    │   │   ├─ [402] ::stateKey() [delegatecall]
+    │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   ├─ [41434] ::settleKernel(0x452da71e3b6bb782514a1da559d8cb316c8e661f7edbbb721a9ecbab45a4e097)
+    │   │   ├─ [41262] ::settleKernel(0x452da71e3b6bb782514a1da559d8cb316c8e661f7edbbb721a9ecbab45a4e097) [delegatecall]
+    │   │   │   ├─ [1027] ::eddb8c2c() [staticcall]
+    │   │   │   │   ├─ [861] ::eddb8c2c() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [678] ::898b0df7() [staticcall]
+    │   │   │   │   ├─ [512] ::898b0df7() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [602] ::42280e1c() [staticcall]
+    │   │   │   │   ├─ [436] ::42280e1c() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [730] ::7f9d4541() [staticcall]
+    │   │   │   │   ├─ [564] ::7f9d4541() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   ├─ [748] ::windowDigest() [staticcall]
+    │   │   │   │   ├─ [582] ::windowDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   ├─ [748] ::windowDigest() [staticcall]
+    │   │   │   │   ├─ [582] ::windowDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   │   └─ ← [Return] 0x22e254df8b92e81371f39b460dfa1c24457602d6d287c85383bb6d183f4f6840
+    │   │   └─ ← [Return] 0x22e254df8b92e81371f39b460dfa1c24457602d6d287c85383bb6d183f4f6840
+    │   ├─ [88416] ::solve()
+    │   │   ├─ [62878] ::84283cc7(00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734) [staticcall]
+    │   │   │   ├─ [626] ::operator() [staticcall]
+    │   │   │   │   ├─ [460] ::operator() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   │   ├─ [510] ::27e69947() [staticcall]
+    │   │   │   │   ├─ [344] ::27e69947() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [432] ::0c859886() [staticcall]
+    │   │   │   │   ├─ [266] ::0c859886() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [928] ::e57617c4() [staticcall]
+    │   │   │   │   ├─ [762] ::e57617c4() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [818] ::settled() [staticcall]
+    │   │   │   │   ├─ [652] ::settled() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [568] ::stateKey() [staticcall]
+    │   │   │   │   ├─ [402] ::stateKey() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   │   ├─ [470] ::1fe4bb1e() [staticcall]
+    │   │   │   │   ├─ [304] ::1fe4bb1e() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   ├─ [580] ::staticDigest() [staticcall]
+    │   │   │   │   ├─ [414] ::staticDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   │   │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   ├─ [932] ::e770f5f0() [staticcall]
+    │   │   │   │   ├─ [766] ::e770f5f0() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x22e254df8b92e81371f39b460dfa1c24457602d6d287c85383bb6d183f4f6840
+    │   │   │   │   └─ ← [Return] 0x22e254df8b92e81371f39b460dfa1c24457602d6d287c85383bb6d183f4f6840
+    │   │   │   ├─ [568] ::stateKey() [staticcall]
+    │   │   │   │   ├─ [402] ::stateKey() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   │   ├─ [587] ::66c9f2a9() [staticcall]
+    │   │   │   │   ├─ [421] ::66c9f2a9() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [785] ::a6ac5a02() [staticcall]
+    │   │   │   │   ├─ [619] ::a6ac5a02() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [543] ::4fff2bef() [staticcall]
+    │   │   │   │   ├─ [377] ::4fff2bef() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [631] ::6f52824e() [staticcall]
+    │   │   │   │   ├─ [465] ::6f52824e() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [1027] ::eddb8c2c() [staticcall]
+    │   │   │   │   ├─ [861] ::eddb8c2c() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   ├─ [679] ::surveyTrace() [staticcall]
+    │   │   │   │   ├─ [513] ::surveyTrace() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   │   │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   ├─ [933] ::dispatchMask() [staticcall]
+    │   │   │   │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 7
+    │   │   │   │   └─ ← [Return] 7
+    │   │   │   ├─ [441] ::1b688e28() [staticcall]
+    │   │   │   │   ├─ [275] ::1b688e28() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x000000000000000000000000fb1096e9daa146887000bdcb607ecd2afe22b156
+    │   │   │   │   └─ ← [Return] 0x000000000000000000000000fb1096e9daa146887000bdcb607ecd2afe22b156
+    │   │   │   ├─ [809] ::owner() [staticcall]
+    │   │   │   │   ├─ [643] ::owner() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   ├─ [802] ::owner() [staticcall]
+    │   │   │   │   ├─ [636] ::owner() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   ├─ [634] ::implementation() [staticcall]
+    │   │   │   │   ├─ [468] ::implementation() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b
+    │   │   │   │   └─ ← [Return] 0x000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b
+    │   │   │   ├─ [602] ::42280e1c() [staticcall]
+    │   │   │   │   ├─ [436] ::42280e1c() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [730] ::7f9d4541() [staticcall]
+    │   │   │   │   ├─ [564] ::7f9d4541() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [546] ::value() [staticcall]
+    │   │   │   │   ├─ [380] ::value() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000ebb27
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000ebb27
+    │   │   │   ├─ [514] ::value() [staticcall]
+    │   │   │   │   ├─ [348] ::value() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000e05c8
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000e05c8
+    │   │   │   ├─ [787] ::8d9b97ef() [staticcall]
+    │   │   │   │   ├─ [621] ::8d9b97ef() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   │   ├─ [780] ::8d9b97ef() [staticcall]
+    │   │   │   │   ├─ [614] ::8d9b97ef() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   │   ├─ [831] ::97186543() [staticcall]
+    │   │   │   │   ├─ [665] ::97186543() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   ├─ [824] ::97186543() [staticcall]
+    │   │   │   │   ├─ [658] ::97186543() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   ├─ [678] ::6630ae51() [staticcall]
+    │   │   │   │   ├─ [512] ::6630ae51() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [646] ::6630ae51() [staticcall]
+    │   │   │   │   ├─ [480] ::6630ae51() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [832] ::9f19a660() [staticcall]
+    │   │   │   │   ├─ [666] ::9f19a660() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x1901bf43a93d8cd84b64f992b4f6bf62036e93c0dbb6b813c14f15569ec34111
+    │   │   │   │   └─ ← [Return] 0x1901bf43a93d8cd84b64f992b4f6bf62036e93c0dbb6b813c14f15569ec34111
+    │   │   │   ├─ [822] ::9f19a660() [staticcall]
+    │   │   │   │   ├─ [656] ::9f19a660() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xf8114477173b5dfc2ba9b2f3a749db8fc5f47a9c29b1f8d736a85a7bbddc70f9
+    │   │   │   │   └─ ← [Return] 0xf8114477173b5dfc2ba9b2f3a749db8fc5f47a9c29b1f8d736a85a7bbddc70f9
+    │   │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   ├─ [854] ::stageTicket() [staticcall]
+    │   │   │   │   ├─ [688] ::stageTicket() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   ├─ [844] ::stageTicket() [staticcall]
+    │   │   │   │   ├─ [678] ::stageTicket() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   ├─ [480] ::armedDigest() [staticcall]
+    │   │   │   │   ├─ [314] ::armedDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   ├─ [470] ::armedDigest() [staticcall]
+    │   │   │   │   ├─ [304] ::armedDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   ├─ [571] ::courier() [staticcall]
+    │   │   │   │   ├─ [405] ::courier() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x000000000000000000000000cb46775c992f64923a5c9d389e6f50137fc5ff50
+    │   │   │   │   └─ ← [Return] 0x000000000000000000000000cb46775c992f64923a5c9d389e6f50137fc5ff50
+    │   │   │   ├─ [788] ::b814b2ab() [staticcall]
+    │   │   │   │   ├─ [622] ::b814b2ab() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [810] ::bound() [staticcall]
+    │   │   │   │   ├─ [644] ::bound() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [480] ::0ee5abbd() [staticcall]
+    │   │   │   │   ├─ [314] ::0ee5abbd() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [678] ::898b0df7() [staticcall]
+    │   │   │   │   ├─ [512] ::898b0df7() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   ├─ [682] ::8d7c04e7() [staticcall]
+    │   │   │   │   ├─ [516] ::8d7c04e7() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   ├─ [571] ::openDigest() [staticcall]
+    │   │   │   │   ├─ [405] ::openDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0xe0cad7972b0e921eaa3908c55013354ae240578285e3de2d7df6b4a49db7ded5
+    │   │   │   │   └─ ← [Return] 0xe0cad7972b0e921eaa3908c55013354ae240578285e3de2d7df6b4a49db7ded5
+    │   │   │   ├─ [748] ::windowDigest() [staticcall]
+    │   │   │   │   ├─ [582] ::windowDigest() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   │   ├─ [426] ::windowMarker() [staticcall]
+    │   │   │   │   ├─ [260] ::windowMarker() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x2d7520e24015f30632a8cef2fbbb61dfde1bb4aa8af2a2814b241960328e29ef
+    │   │   │   │   └─ ← [Return] 0x2d7520e24015f30632a8cef2fbbb61dfde1bb4aa8af2a2814b241960328e29ef
+    │   │   │   ├─ [880] ::stagedCursor() [staticcall]
+    │   │   │   │   ├─ [714] ::stagedCursor() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845
+    │   │   │   │   └─ ← [Return] 0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845
+    │   │   │   ├─ [682] ::8d7c04e7() [staticcall]
+    │   │   │   │   ├─ [516] ::8d7c04e7() [delegatecall]
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   └─ ← [Return] 0x5c28cb6af4ae3adab9987101d142c929271447481d9c021c21e06dede0eeeeee
+    │   │   └─ ← [Return] 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, true, 0xec49d0b0cc8a787198d84e5586890b45863f30ef68422a7234c0a3614231b135
+    │   ├─ [660] ::isSolved() [staticcall]
+    │   │   └─ ← [Return] true
+    │   └─ ← [Return]
+    ├─ [0] VM::stopBroadcast()
+    │   └─ ← [Return]
+    ├─ [660] ::isSolved() [staticcall]
+    │   └─ ← [Return] true
+    └─ ← [Return]
+
+
+Script ran successfully.
+
+## Setting up 1 EVM.
+==========================
+Simulated On-chain Traces:
+
+  [2665705] → new WraithExploit@0x51A0dfcA352E75099e39110d64ed85f82f60F4D3
+    └─ ← [Return] 13314 bytes of code
+
+  [4251625] WraithExploit::execute(: [0x01ea95D4920Cf96F651b90036b5ff279C18581De])
+    ├─ [2769142] ::register()
+    │   ├─ [22460] ::62b18a9f()
+    │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   ├─ [2723548] ::e3f0a107()
+    │   │   ├─ [2518920] ::deploy(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, 918984 [9.189e5])
+    │   │   │   ├─ [9031] → new @0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef
+    │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   ├─ [233801] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47)
+    │   │   │   │   ├─ [231126] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47) [delegatecall]
+    │   │   │   │   │   ├─ [109365] → new @0xAD552d4BEf55deA23Cb1D06720E3e9c291e6D304
+    │   │   │   │   │   │   └─ ← [Return] 546 bytes of code
+    │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [9031] → new @0x982c14FA11e97acaf11345706EBC986876A8Eb6E
+    │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   ├─ [230579] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef])
+    │   │   │   │   ├─ [227898] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef]) [delegatecall]
+    │   │   │   │   │   ├─ [36693] → new @0xFb1096e9DaA146887000BDCB607EcD2aFE22b156
+    │   │   │   │   │   │   └─ ← [Return] 183 bytes of code
+    │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [9031] → new @0xB76dC6865341C5893A29f6982960a0bA86b9092b
+    │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   ├─ [136209] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], 918984 [9.189e5])
+    │   │   │   │   ├─ [133522] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], 918984 [9.189e5]) [delegatecall]
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [9031] → new @0xBd64F2501028409b8A742Ec73764d7C2Ec408c97
+    │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   ├─ [136580] ::initialize(: [0xB76dC6865341C5893A29f6982960a0bA86b9092b], 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], 918984 [9.189e5])
+    │   │   │   │   ├─ [133887] ::initialize(: [0xB76dC6865341C5893A29f6982960a0bA86b9092b], 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], 918984 [9.189e5]) [delegatecall]
+    │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [9031] → new @0xaf70beF9CB9829084fF38AEdb36524900d501d69
+    │   │   │   │   └─ ← [Return] 45 bytes of code
+    │   │   │   ├─ [91809] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], : [0xBd64F2501028409b8A742Ec73764d7C2Ec408c97])
+    │   │   │   │   ├─ [89122] ::initialize(0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47, : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], : [0xBd64F2501028409b8A742Ec73764d7C2Ec408c97]) [delegatecall]
+    │   │   │   │   │   └─ ← [Return]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [89618] ::1a4b41fe(000000000000000000000000982c14fa11e97acaf11345706ebc986876a8eb6e000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b000000000000000000000000bd64f2501028409b8a742ec73764d7c2ec408c97000000000000000000000000af70bef9cb9829084ff38aedb36524900d501d69)
+    │   │   │   │   ├─ [89431] ::1a4b41fe(000000000000000000000000982c14fa11e97acaf11345706ebc986876a8eb6e000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b000000000000000000000000bd64f2501028409b8a742ec73764d7c2ec408c97000000000000000000000000af70bef9cb9829084ff38aedb36524900d501d69) [delegatecall]
+    │   │   │   │   │   └─ ← [Stop]
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [1356519] → new @0xf044d8E1AE3cAa430017F89C7Bde2407283Fd6A0
+    │   │   │   │   └─ ← [Return] 6770 bytes of code
+    │   │   │   └─ ← [Return] 0x0000000000000000000000008a5d8a30538f451193b14e9fafa408c49ff443ef000000000000000000000000982c14fa11e97acaf11345706ebc986876a8eb6e000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b000000000000000000000000bd64f2501028409b8a742ec73764d7c2ec408c97000000000000000000000000af70bef9cb9829084ff38aedb36524900d501d69000000000000000000000000f044d8e1ae3caa430017f89c7bde2407283fd6a0
+    │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734ea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    │   └─ ← [Stop]
+    ├─ [1435] ::components() [staticcall]
+    │   └─ ← [Return] : [0x8a5d8a30538F451193B14e9FAfa408C49ff443Ef], : [0x982c14FA11e97acaf11345706EBC986876A8Eb6E], : [0xB76dC6865341C5893A29f6982960a0bA86b9092b], : [0xBd64F2501028409b8A742Ec73764d7C2Ec408c97], : [0xaf70beF9CB9829084fF38AEdb36524900d501d69]
+    ├─ [712] ::seed() [staticcall]
+    │   ├─ [546] ::seed() [delegatecall]
+    │   │   └─ ← [Return] 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    │   └─ ← [Return] 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    ├─ [670] ::helper() [staticcall]
+    │   ├─ [504] ::helper() [delegatecall]
+    │   │   └─ ← [Return] : [0xAD552d4BEf55deA23Cb1D06720E3e9c291e6D304]
+    │   └─ ← [Return] : [0xAD552d4BEf55deA23Cb1D06720E3e9c291e6D304]
+    ├─ [93266] ::auditCall(0xa1e67b0a540f2d40351b89f8ea9a87abae2a6d6ef64fe0a2a748fd0efe6ff2b6, 0x55357b650eb07467cfa930ce7bdaca33f204b82e5497716d8dd87a54b1f8679b)
+    │   ├─ [93088] ::auditCall(0xa1e67b0a540f2d40351b89f8ea9a87abae2a6d6ef64fe0a2a748fd0efe6ff2b6, 0x55357b650eb07467cfa930ce7bdaca33f204b82e5497716d8dd87a54b1f8679b) [delegatecall]
+    │   │   ├─ [22477] ::78ef8120(a1e67b0a540f2d40351b89f8ea9a87abae2a6d6ef64fe0a2a748fd0efe6ff2b6)
+    │   │   │   └─ ← [Return] 0xf5a2f329931ee63e3f9e7c2a0b8e714229a5f04885619be210df8836a2e33833
+    │   │   ├─ [310] ::shadow() [staticcall]
+    │   │   │   └─ ← [Return] 0xa1e67b0a540f2d40351b89f8ea9a87abae2a6d6ef64fe0a2a748fd0efe6ff2b6
+    │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    ├─ [624] ::auditDigest() [staticcall]
+    │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    ├─ [26738] ::guardStatic(0xc1e38c583969fc20713aadaf6657ed801f7e7ff67584e1e24f4fb967cca3c360)
+    │   ├─ [26566] ::guardStatic(0xc1e38c583969fc20713aadaf6657ed801f7e7ff67584e1e24f4fb967cca3c360) [delegatecall]
+    │   │   ├─ [549] ::c8fcacaa(482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b010000000000000000000000000000000000000000000000000000000000000021) [staticcall]
+    │   │   │   └─ ← [Return] 0x3c3e6d55c089775c367768bff3a74a0375725045ad37914734d4a6bfe34d1c7f
+    │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    ├─ [580] ::staticDigest() [staticcall]
+    │   ├─ [414] ::staticDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    ├─ [50003] ::pulseDelegate(0x98b102b4066d21d50e372309b1df0b7c4b128b68638eee4102b7b7c1590207c2)
+    │   ├─ [49831] ::pulseDelegate(0x98b102b4066d21d50e372309b1df0b7c4b128b68638eee4102b7b7c1590207c2) [delegatecall]
+    │   │   ├─ [592] ::9f749690(058df629ccb20ac7ff8439c7999a4b0bf27484e2354a346d1b54d3bae1a17b1a0b097455302f058679a8ae27a6663838ac71b253be583dfe39e33e2145abdebd) [delegatecall]
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [119545] ::survey(0)
+    │   ├─ [119358] ::survey(0) [delegatecall]
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   ├─ [288] ::settle(0xc957d93a36e819d386a84801379b0596a6b02ced5cfbc6ec6e0c7c42ceb15339)
+    │   │   │   └─ ← [Return] 0xc3fba7a5e24bda484850aac8a33fe35b795b8c1ead3cff7974ff1ae5ebefe063
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xacc554fe876ce9ded1b3b68e8d79005a29ebc0bc8bfacf73ed27c1604de50706, 0xc3fba7a5e24bda484850aac8a33fe35b795b8c1ead3cff7974ff1ae5ebefe063
+    │   └─ ← [Return] 0xacc554fe876ce9ded1b3b68e8d79005a29ebc0bc8bfacf73ed27c1604de50706, 0xc3fba7a5e24bda484850aac8a33fe35b795b8c1ead3cff7974ff1ae5ebefe063
+    ├─ [47860] ::survey(1)
+    │   ├─ [47679] ::survey(1) [delegatecall]
+    │   │   ├─ [0] ::fallback()
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return] 0xaaf547f3d3bacb3b9f8fa8094eca6098b800ee3b77ecdbed6b2348b2006f6249, 0x
+    │   └─ ← [Return] 0xaaf547f3d3bacb3b9f8fa8094eca6098b800ee3b77ecdbed6b2348b2006f6249, 0x
+    ├─ [49402] ::survey(2)
+    │   ├─ [49215] ::survey(2) [delegatecall]
+    │   │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   ├─ [18] PRECOMPILES::identity(0xea4c62ac88100d9adfc68a7c7afb0dc2fc8f0529ff4f5f71482bc2f5a38fd5f2)
+    │   │   │   └─ ← [Return] 0xea4c62ac88100d9adfc68a7c7afb0dc2fc8f0529ff4f5f71482bc2f5a38fd5f2
+    │   │   └─ ← [Return] 0x0eb4039631645f045db455034c38160583e67a3f3da16480a4a5f666f72de319, 0xea4c62ac88100d9adfc68a7c7afb0dc2fc8f0529ff4f5f71482bc2f5a38fd5f2
+    │   └─ ← [Return] 0x0eb4039631645f045db455034c38160583e67a3f3da16480a4a5f666f72de319, 0xea4c62ac88100d9adfc68a7c7afb0dc2fc8f0529ff4f5f71482bc2f5a38fd5f2
+    ├─ [679] ::surveyTrace() [staticcall]
+    │   ├─ [513] ::surveyTrace() [delegatecall]
+    │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    ├─ [558] ::pulseDigest() [staticcall]
+    │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [46652] ::sealSurvey(0x81620bb3b2d0b5748cbb53fe995ea4e838470e9bcfd4d0a4a15ea529a076d736)
+    │   ├─ [46480] ::sealSurvey(0x81620bb3b2d0b5748cbb53fe995ea4e838470e9bcfd4d0a4a15ea529a076d736) [delegatecall]
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [811] ::surveyDigest() [staticcall]
+    │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [558] ::pulseDigest() [staticcall]
+    │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [933] ::dispatchMask() [staticcall]
+    │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   └─ ← [Return] 0
+    │   └─ ← [Return] 0
+    ├─ [25637] ::stageSilent(0xe35b360506e3bc0ea4ec277baf0de1cec26fdd0d4c01520a064dcedcaa1df146)
+    │   ├─ [25468] ::stageSilent(0xe35b360506e3bc0ea4ec277baf0de1cec26fdd0d4c01520a064dcedcaa1df146) [delegatecall]
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [933] ::dispatchMask() [staticcall]
+    │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   └─ ← [Return] 0
+    │   └─ ← [Return] 0
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [811] ::surveyDigest() [staticcall]
+    │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [4828] ::commitSilent(0x58525b8add0aa4079f7b473c6b342afe0cdd75a45d1cb54537cc8fe340d2ebbb)
+    │   ├─ [4653] ::commitSilent(0x58525b8add0aa4079f7b473c6b342afe0cdd75a45d1cb54537cc8fe340d2ebbb) [delegatecall]
+    │   │   ├─ [0] ::fallback()
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return] 0x
+    │   └─ ← [Return] 0x
+    ├─ [811] ::surveyDigest() [staticcall]
+    │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [558] ::pulseDigest() [staticcall]
+    │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    ├─ [933] ::dispatchMask() [staticcall]
+    │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   └─ ← [Return] 1
+    │   └─ ← [Return] 1
+    ├─ [23545] ::stagePrecompile(0x2be60f9200536b2a2d15f76397f6155a2ba6d9eea37c74a8dc49f4a72286d1d6)
+    │   ├─ [23376] ::stagePrecompile(0x2be60f9200536b2a2d15f76397f6155a2ba6d9eea37c74a8dc49f4a72286d1d6) [delegatecall]
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    ├─ [933] ::dispatchMask() [staticcall]
+    │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   └─ ← [Return] 1
+    │   └─ ← [Return] 1
+    ├─ [657] ::seed() [staticcall]
+    │   ├─ [491] ::seed() [delegatecall]
+    │   │   └─ ← [Return] 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    │   └─ ← [Return] 0xea4c62ac88100d9a2cf3ccde69f0706e2c1c6083ba758415b97c23a77c7ede47
+    ├─ [679] ::surveyTrace() [staticcall]
+    │   ├─ [513] ::surveyTrace() [delegatecall]
+    │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    ├─ [624] ::auditDigest() [staticcall]
+    │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    │   └─ ← [Return] 0x1e8d3d7fa95d9d15d40a9457cfdfcbd3212bd97e66dd94b2f3f64a205b7b3c5e
+    ├─ [811] ::surveyDigest() [staticcall]
+    │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [6615] ::commitPrecompile(0xa4b8918138298a76a5f7882548f24dd6830346ffa18e81aeac0e80c810f0d0f6)
+    │   ├─ [6434] ::commitPrecompile(0xa4b8918138298a76a5f7882548f24dd6830346ffa18e81aeac0e80c810f0d0f6) [delegatecall]
+    │   │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   ├─ [18] PRECOMPILES::identity(0xea4c62ac88100d9aa148c757eeadf1ab39dcf3effa976026482bc2f5a38fd5f2)
+    │   │   │   └─ ← [Return] 0xea4c62ac88100d9aa148c757eeadf1ab39dcf3effa976026482bc2f5a38fd5f2
+    │   │   └─ ← [Return] 0xea4c62ac88100d9aa148c757eeadf1ab39dcf3effa976026482bc2f5a38fd5f2
+    │   └─ ← [Return] 0xea4c62ac88100d9aa148c757eeadf1ab39dcf3effa976026482bc2f5a38fd5f2
+    ├─ [811] ::surveyDigest() [staticcall]
+    │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [558] ::pulseDigest() [staticcall]
+    │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    ├─ [933] ::dispatchMask() [staticcall]
+    │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   └─ ← [Return] 3
+    │   └─ ← [Return] 3
+    ├─ [23655] ::stageLive(0xa31d8e1acd37f6dfebb089afe64616dbbed7064aa31d9528e10c58a6b28a4bb6)
+    │   ├─ [23486] ::stageLive(0xa31d8e1acd37f6dfebb089afe64616dbbed7064aa31d9528e10c58a6b28a4bb6) [delegatecall]
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    ├─ [933] ::dispatchMask() [staticcall]
+    │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   └─ ← [Return] 3
+    │   └─ ← [Return] 3
+    ├─ [811] ::surveyDigest() [staticcall]
+    │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [558] ::pulseDigest() [staticcall]
+    │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [765] ::learner() [staticcall]
+    │   ├─ [599] ::learner() [delegatecall]
+    │   │   └─ ← [Return] 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734
+    │   └─ ← [Return] 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    │   └─ ← [Return] 0x02b6f8e296307106a77ae7e96e38f581b7464f19b6d23ee633c130f5e3636619
+    ├─ [811] ::surveyDigest() [staticcall]
+    │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [8550] ::commitLive(0x3ae8b74cec02921e1eeda5118e115617807387f5eb9f9314b2da830d24b37702)
+    │   ├─ [8369] ::commitLive(0x3ae8b74cec02921e1eeda5118e115617807387f5eb9f9314b2da830d24b37702) [delegatecall]
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   ├─ [288] ::settle(0x02fa954ac5e3a808059dba182452f6801bc003dcc39d065a9c1af80f762e60aa)
+    │   │   │   └─ ← [Return] 0x6712d11c36f850e7c9929fb62534cbd301594df44493148d7330784acf841310
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return] 0x6712d11c36f850e7c9929fb62534cbd301594df44493148d7330784acf841310
+    │   └─ ← [Return] 0x6712d11c36f850e7c9929fb62534cbd301594df44493148d7330784acf841310
+    ├─ [80416] ::stageContext(0xfb59ab348c9b985b58c338de98118b538ac0cdc9cce2ca7e05e581e6ccfda190)
+    │   ├─ [80247] ::stageContext(0xfb59ab348c9b985b58c338de98118b538ac0cdc9cce2ca7e05e581e6ccfda190) [delegatecall]
+    │   │   ├─ [928] ::e57617c4() [staticcall]
+    │   │   │   ├─ [762] ::e57617c4() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [480] ::armedDigest() [staticcall]
+    │   ├─ [314] ::armedDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x30f863140f2b2225a11ab522c28f5f1a84fd516622d64b4adfb2753e42a30777
+    │   └─ ← [Return] 0x30f863140f2b2225a11ab522c28f5f1a84fd516622d64b4adfb2753e42a30777
+    ├─ [854] ::stageTicket() [staticcall]
+    │   ├─ [688] ::stageTicket() [delegatecall]
+    │   │   └─ ← [Return] 0x549bbb431fa056ca586aa39854f6e1bfad66872edab95eb3fe14e1381b1d857d
+    │   └─ ← [Return] 0x549bbb431fa056ca586aa39854f6e1bfad66872edab95eb3fe14e1381b1d857d
+    ├─ [558] ::pulseDigest() [staticcall]
+    │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [22994] ::bindContext(0xc7695cf56f81a2b23326882136ac8e078eaba6b219139189d8586f9a9e0fb2a3)
+    │   ├─ [22825] ::bindContext(0xc7695cf56f81a2b23326882136ac8e078eaba6b219139189d8586f9a9e0fb2a3) [delegatecall]
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [624] ::auditDigest() [staticcall]
+    │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    ├─ [3705] ::armContext(0x18d56d205e3f59735f5f31670a7073b70d143d7b949724ad0612c7411c0fe665)
+    │   ├─ [3536] ::armContext(0x18d56d205e3f59735f5f31670a7073b70d143d7b949724ad0612c7411c0fe665) [delegatecall]
+    │   │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [920] ::choiceWindow() [staticcall]
+    │   ├─ [754] ::choiceWindow() [delegatecall]
+    │   │   └─ ← [Return] 0
+    │   └─ ← [Return] 0
+    ├─ [558] ::pulseDigest() [staticcall]
+    │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [133984] ::writeContext(2, 0x667d42e20737dd42c2b512d046584e2c8a2d98d502249d91eaf5e608ffa3c6e7)
+    │   ├─ [133809] ::writeContext(2, 0x667d42e20737dd42c2b512d046584e2c8a2d98d502249d91eaf5e608ffa3c6e7) [delegatecall]
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   └─ ← [Return]
+    │   └─ ← [Return]
+    ├─ [82057] ::mirrorStage(0xc7ddcf4441a1bb01353b38db832023115117943d28ad05b882de4ad99e94b8fc)
+    │   ├─ [81888] ::mirrorStage(0xc7ddcf4441a1bb01353b38db832023115117943d28ad05b882de4ad99e94b8fc) [delegatecall]
+    │   │   ├─ [80404] ::stageContext(0xc7ddcf4441a1bb01353b38db832023115117943d28ad05b882de4ad99e94b8fc) [delegatecall]
+    │   │   │   ├─ [80235] ::stageContext(0xc7ddcf4441a1bb01353b38db832023115117943d28ad05b882de4ad99e94b8fc) [delegatecall]
+    │   │   │   │   ├─ [928] ::e57617c4() [staticcall]
+    │   │   │   │   │   ├─ [762] ::e57617c4() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [470] ::armedDigest() [staticcall]
+    │   ├─ [304] ::armedDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x5f22b8e620661aadf7ad201d203f2939be2031afa6faec8bc80739f0dfa422d9
+    │   └─ ← [Return] 0x5f22b8e620661aadf7ad201d203f2939be2031afa6faec8bc80739f0dfa422d9
+    ├─ [844] ::stageTicket() [staticcall]
+    │   ├─ [678] ::stageTicket() [delegatecall]
+    │   │   └─ ← [Return] 0xb9cc8a0abbf4e7dac1a0c8619f1e119b7b67bb663559e92d49e40e0050c409e2
+    │   └─ ← [Return] 0xb9cc8a0abbf4e7dac1a0c8619f1e119b7b67bb663559e92d49e40e0050c409e2
+    ├─ [558] ::pulseDigest() [staticcall]
+    │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [24371] ::mirrorBind(0xf29eb87c6218a58b8ad20cda3434eca918de829e3292ce1a823997ef5f4d741b)
+    │   ├─ [24202] ::mirrorBind(0xf29eb87c6218a58b8ad20cda3434eca918de829e3292ce1a823997ef5f4d741b) [delegatecall]
+    │   │   ├─ [22982] ::bindContext(0xf29eb87c6218a58b8ad20cda3434eca918de829e3292ce1a823997ef5f4d741b) [delegatecall]
+    │   │   │   ├─ [22813] ::bindContext(0xf29eb87c6218a58b8ad20cda3434eca918de829e3292ce1a823997ef5f4d741b) [delegatecall]
+    │   │   │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [811] ::surveyDigest() [staticcall]
+    │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [6591] ::mirrorArm(0x70149a7d149251d7de973d374c93720bc8df1ff8aafe4d05ed8eb06cafc544e7)
+    │   ├─ [6422] ::mirrorArm(0x70149a7d149251d7de973d374c93720bc8df1ff8aafe4d05ed8eb06cafc544e7) [delegatecall]
+    │   │   ├─ [5026] ::armContext(0x70149a7d149251d7de973d374c93720bc8df1ff8aafe4d05ed8eb06cafc544e7) [delegatecall]
+    │   │   │   ├─ [4857] ::armContext(0x70149a7d149251d7de973d374c93720bc8df1ff8aafe4d05ed8eb06cafc544e7) [delegatecall]
+    │   │   │   │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   │   │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   │   ├─ [587] ::66c9f2a9() [staticcall]
+    │   │   │   │   │   ├─ [421] ::66c9f2a9() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [811] ::surveyDigest() [staticcall]
+    │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    ├─ [876] ::contextDigest() [staticcall]
+    │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    ├─ [910] ::choiceWindow() [staticcall]
+    │   ├─ [744] ::choiceWindow() [delegatecall]
+    │   │   └─ ← [Return] 0
+    │   └─ ← [Return] 0
+    ├─ [140383] ::mirrorWrite(0, 0x20c4fb94308b377dc340aa6b45ad61869625402d435577271c40fe240adb3a28)
+    │   ├─ [140208] ::mirrorWrite(0, 0x20c4fb94308b377dc340aa6b45ad61869625402d435577271c40fe240adb3a28) [delegatecall]
+    │   │   ├─ [139010] ::writeContext(0, 0x20c4fb94308b377dc340aa6b45ad61869625402d435577271c40fe240adb3a28) [delegatecall]
+    │   │   │   ├─ [138835] ::writeContext(0, 0x20c4fb94308b377dc340aa6b45ad61869625402d435577271c40fe240adb3a28) [delegatecall]
+    │   │   │   │   ├─ [587] ::66c9f2a9() [staticcall]
+    │   │   │   │   │   ├─ [421] ::66c9f2a9() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   ├─ [602] ::42280e1c() [staticcall]
+    │   │   │   │   │   ├─ [436] ::42280e1c() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   │   │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   │   └─ ← [Return]
+    │   │   │   └─ ← [Return]
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [84833] ::openWindow(0xbf9afc2352f070c5c327653484d8b2ca1c71f5f2364f96c7e654449391d73828)
+    │   ├─ [84658] ::openWindow(0xbf9afc2352f070c5c327653484d8b2ca1c71f5f2364f96c7e654449391d73828) [delegatecall]
+    │   │   ├─ [1027] ::eddb8c2c() [staticcall]
+    │   │   │   ├─ [861] ::eddb8c2c() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [730] ::7f9d4541() [staticcall]
+    │   │   │   ├─ [564] ::7f9d4541() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   ├─ [801] ::284330f2(00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000)
+    │   │   │   ├─ [624] ::284330f2(00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000) [delegatecall]
+    │   │   │   │   └─ ← [Revert] custom error 0x869362b9
+    │   │   │   └─ ← [Revert] custom error 0x869362b9
+    │   │   └─ ← [Return] 0xe0cad7972b0e921eaa3908c55013354ae240578285e3de2d7df6b4a49db7ded5, 0x2d7520e24015f30632a8cef2fbbb61dfde1bb4aa8af2a2814b241960328e29ef
+    │   └─ ← [Return] 0xe0cad7972b0e921eaa3908c55013354ae240578285e3de2d7df6b4a49db7ded5, 0x2d7520e24015f30632a8cef2fbbb61dfde1bb4aa8af2a2814b241960328e29ef
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    ├─ [888] ::contextDigest() [staticcall]
+    │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    ├─ [888] ::contextDigest() [staticcall]
+    │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    ├─ [47335] ::bindCourier(WraithCourier: [0xcb46775C992f64923A5c9d389e6F50137FC5Ff50], 0x1fe1b6fb2fff9300a432eb4a9a1e5818d7a190c932877a53946edbe8c14d768d)
+    │   ├─ [47160] ::bindCourier(WraithCourier: [0xcb46775C992f64923A5c9d389e6F50137FC5Ff50], 0x1fe1b6fb2fff9300a432eb4a9a1e5818d7a190c932877a53946edbe8c14d768d) [delegatecall]
+    │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [24822] ::stageCursor(0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845, 0x86f7f4603dbc027fcdf8e69c147a7efd094e2e2e879471a5a33abcf626241e58)
+    │   ├─ [24647] ::stageCursor(0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845, 0x86f7f4603dbc027fcdf8e69c147a7efd094e2e2e879471a5a33abcf626241e58) [delegatecall]
+    │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [15421] → new WraithCourier@0xcb46775C992f64923A5c9d389e6F50137FC5Ff50
+    │   ├─ [3061] ::284330f2(0a9770ad76ab3f3abd209d2e828e90a3cdf170af9d5bec5c0d80736b3147d62b463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845)
+    │   │   ├─ [2886] ::284330f2(0a9770ad76ab3f3abd209d2e828e90a3cdf170af9d5bec5c0d80736b3147d62b463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845) [delegatecall]
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   └─ ← [Return] 57 bytes of code
+    ├─ [880] ::stagedCursor() [staticcall]
+    │   ├─ [714] ::stagedCursor() [delegatecall]
+    │   │   └─ ← [Return] 0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845
+    │   └─ ← [Return] 0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    ├─ [888] ::contextDigest() [staticcall]
+    │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    ├─ [25369] ::sealWindow(0xd387cb8d3a5af16e63e8d792441f9ebeb651400dd339fa33a73f453fffd57726)
+    │   ├─ [25197] ::sealWindow(0xd387cb8d3a5af16e63e8d792441f9ebeb651400dd339fa33a73f453fffd57726) [delegatecall]
+    │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    ├─ [558] ::pulseDigest() [staticcall]
+    │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    ├─ [503] ::dispatchDigest() [staticcall]
+    │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    ├─ [876] ::contextDigest() [staticcall]
+    │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    ├─ [888] ::contextDigest() [staticcall]
+    │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    ├─ [748] ::windowDigest() [staticcall]
+    │   ├─ [582] ::windowDigest() [delegatecall]
+    │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    ├─ [568] ::stateKey() [staticcall]
+    │   ├─ [402] ::stateKey() [delegatecall]
+    │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    ├─ [41434] ::settleKernel(0x452da71e3b6bb782514a1da559d8cb316c8e661f7edbbb721a9ecbab45a4e097)
+    │   ├─ [41262] ::settleKernel(0x452da71e3b6bb782514a1da559d8cb316c8e661f7edbbb721a9ecbab45a4e097) [delegatecall]
+    │   │   ├─ [1027] ::eddb8c2c() [staticcall]
+    │   │   │   ├─ [861] ::eddb8c2c() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [678] ::898b0df7() [staticcall]
+    │   │   │   ├─ [512] ::898b0df7() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [602] ::42280e1c() [staticcall]
+    │   │   │   ├─ [436] ::42280e1c() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [730] ::7f9d4541() [staticcall]
+    │   │   │   ├─ [564] ::7f9d4541() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   ├─ [748] ::windowDigest() [staticcall]
+    │   │   │   ├─ [582] ::windowDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   ├─ [748] ::windowDigest() [staticcall]
+    │   │   │   ├─ [582] ::windowDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   └─ ← [Return] 0x22e254df8b92e81371f39b460dfa1c24457602d6d287c85383bb6d183f4f6840
+    │   └─ ← [Return] 0x22e254df8b92e81371f39b460dfa1c24457602d6d287c85383bb6d183f4f6840
+    ├─ [88416] ::solve()
+    │   ├─ [62878] ::84283cc7(00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734) [staticcall]
+    │   │   ├─ [626] ::operator() [staticcall]
+    │   │   │   ├─ [460] ::operator() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   ├─ [510] ::27e69947() [staticcall]
+    │   │   │   ├─ [344] ::27e69947() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [432] ::0c859886() [staticcall]
+    │   │   │   ├─ [266] ::0c859886() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [928] ::e57617c4() [staticcall]
+    │   │   │   ├─ [762] ::e57617c4() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [818] ::settled() [staticcall]
+    │   │   │   ├─ [652] ::settled() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [568] ::stateKey() [staticcall]
+    │   │   │   ├─ [402] ::stateKey() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   ├─ [470] ::1fe4bb1e() [staticcall]
+    │   │   │   ├─ [304] ::1fe4bb1e() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   ├─ [624] ::auditDigest() [staticcall]
+    │   │   │   ├─ [458] ::auditDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   │   └─ ← [Return] 0x482bc2f5a38fd5f29e28007dd645c39130525c5600a18969cb392ed331194b01
+    │   │   ├─ [580] ::staticDigest() [staticcall]
+    │   │   │   ├─ [414] ::staticDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   │   │   └─ ← [Return] 0xb8794e1adf3c7a06c007345560d1f8a329f449d89a67d8d13d3b8b7daa62c9f4
+    │   │   ├─ [558] ::pulseDigest() [staticcall]
+    │   │   │   ├─ [392] ::pulseDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   │   └─ ← [Return] 0xe5dd1b8edab51b1272411f92d5445757277fa8f3e04ca98537204db2ceedbc24
+    │   │   ├─ [932] ::e770f5f0() [staticcall]
+    │   │   │   ├─ [766] ::e770f5f0() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x22e254df8b92e81371f39b460dfa1c24457602d6d287c85383bb6d183f4f6840
+    │   │   │   └─ ← [Return] 0x22e254df8b92e81371f39b460dfa1c24457602d6d287c85383bb6d183f4f6840
+    │   │   ├─ [568] ::stateKey() [staticcall]
+    │   │   │   ├─ [402] ::stateKey() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   │   └─ ← [Return] 0x6f75f289e440f38dc79f131b94ab318c66a350b7b09e165e2603db628844562c
+    │   │   ├─ [587] ::66c9f2a9() [staticcall]
+    │   │   │   ├─ [421] ::66c9f2a9() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [785] ::a6ac5a02() [staticcall]
+    │   │   │   ├─ [619] ::a6ac5a02() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [543] ::4fff2bef() [staticcall]
+    │   │   │   ├─ [377] ::4fff2bef() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [631] ::6f52824e() [staticcall]
+    │   │   │   ├─ [465] ::6f52824e() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [1027] ::eddb8c2c() [staticcall]
+    │   │   │   ├─ [861] ::eddb8c2c() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [811] ::surveyDigest() [staticcall]
+    │   │   │   ├─ [645] ::surveyDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   │   └─ ← [Return] 0xbef50cb3116c9f107e547b2b37c162f57b916de9d85eb54a395b59f3f0b08a30
+    │   │   ├─ [679] ::surveyTrace() [staticcall]
+    │   │   │   ├─ [513] ::surveyTrace() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   │   │   └─ ← [Return] 0xa148c757eeadf1ab39dcf3effa976026501b5e439f79ae2886be902316b0e797
+    │   │   ├─ [503] ::dispatchDigest() [staticcall]
+    │   │   │   ├─ [337] ::dispatchDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   │   └─ ← [Return] 0xd3785d8b6e799b41205e3dab98d340b45ca32a9893d9358acaeedbe9a0db26dd
+    │   │   ├─ [933] ::dispatchMask() [staticcall]
+    │   │   │   ├─ [767] ::dispatchMask() [delegatecall]
+    │   │   │   │   └─ ← [Return] 7
+    │   │   │   └─ ← [Return] 7
+    │   │   ├─ [441] ::1b688e28() [staticcall]
+    │   │   │   ├─ [275] ::1b688e28() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x000000000000000000000000fb1096e9daa146887000bdcb607ecd2afe22b156
+    │   │   │   └─ ← [Return] 0x000000000000000000000000fb1096e9daa146887000bdcb607ecd2afe22b156
+    │   │   ├─ [809] ::owner() [staticcall]
+    │   │   │   ├─ [643] ::owner() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   ├─ [802] ::owner() [staticcall]
+    │   │   │   ├─ [636] ::owner() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   ├─ [634] ::implementation() [staticcall]
+    │   │   │   ├─ [468] ::implementation() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b
+    │   │   │   └─ ← [Return] 0x000000000000000000000000b76dc6865341c5893a29f6982960a0ba86b9092b
+    │   │   ├─ [602] ::42280e1c() [staticcall]
+    │   │   │   ├─ [436] ::42280e1c() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [730] ::7f9d4541() [staticcall]
+    │   │   │   ├─ [564] ::7f9d4541() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [546] ::value() [staticcall]
+    │   │   │   ├─ [380] ::value() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000ebb27
+    │   │   │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000ebb27
+    │   │   ├─ [514] ::value() [staticcall]
+    │   │   │   ├─ [348] ::value() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000e05c8
+    │   │   │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000e05c8
+    │   │   ├─ [787] ::8d9b97ef() [staticcall]
+    │   │   │   ├─ [621] ::8d9b97ef() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   ├─ [780] ::8d9b97ef() [staticcall]
+    │   │   │   ├─ [614] ::8d9b97ef() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   │   └─ ← [Return] 0x00000000000000000000000051a0dfca352e75099e39110d64ed85f82f60f4d3
+    │   │   ├─ [831] ::97186543() [staticcall]
+    │   │   │   ├─ [665] ::97186543() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   ├─ [824] ::97186543() [staticcall]
+    │   │   │   ├─ [658] ::97186543() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   │   └─ ← [Return] 0x00000000000000000000000037f53ed97fefb4c289b24b55323baea099fd9734
+    │   │   ├─ [678] ::6630ae51() [staticcall]
+    │   │   │   ├─ [512] ::6630ae51() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [646] ::6630ae51() [staticcall]
+    │   │   │   ├─ [480] ::6630ae51() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [832] ::9f19a660() [staticcall]
+    │   │   │   ├─ [666] ::9f19a660() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x1901bf43a93d8cd84b64f992b4f6bf62036e93c0dbb6b813c14f15569ec34111
+    │   │   │   └─ ← [Return] 0x1901bf43a93d8cd84b64f992b4f6bf62036e93c0dbb6b813c14f15569ec34111
+    │   │   ├─ [822] ::9f19a660() [staticcall]
+    │   │   │   ├─ [656] ::9f19a660() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xf8114477173b5dfc2ba9b2f3a749db8fc5f47a9c29b1f8d736a85a7bbddc70f9
+    │   │   │   └─ ← [Return] 0xf8114477173b5dfc2ba9b2f3a749db8fc5f47a9c29b1f8d736a85a7bbddc70f9
+    │   │   ├─ [876] ::contextDigest() [staticcall]
+    │   │   │   ├─ [710] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   │   └─ ← [Return] 0x4a5d82e9ccb56c52c89aef4d90366a387b3db79781cf49e1b9a0ea8c687d852f
+    │   │   ├─ [888] ::contextDigest() [staticcall]
+    │   │   │   ├─ [722] ::contextDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   │   └─ ← [Return] 0x5a662f21849d2c443479f4fde41c2654410f02143caa6e9ab3196a09d2c1853b
+    │   │   ├─ [854] ::stageTicket() [staticcall]
+    │   │   │   ├─ [688] ::stageTicket() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   ├─ [844] ::stageTicket() [staticcall]
+    │   │   │   ├─ [678] ::stageTicket() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   ├─ [480] ::armedDigest() [staticcall]
+    │   │   │   ├─ [314] ::armedDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   ├─ [470] ::armedDigest() [staticcall]
+    │   │   │   ├─ [304] ::armedDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   ├─ [571] ::courier() [staticcall]
+    │   │   │   ├─ [405] ::courier() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x000000000000000000000000cb46775c992f64923a5c9d389e6f50137fc5ff50
+    │   │   │   └─ ← [Return] 0x000000000000000000000000cb46775c992f64923a5c9d389e6f50137fc5ff50
+    │   │   ├─ [788] ::b814b2ab() [staticcall]
+    │   │   │   ├─ [622] ::b814b2ab() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [810] ::bound() [staticcall]
+    │   │   │   ├─ [644] ::bound() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [480] ::0ee5abbd() [staticcall]
+    │   │   │   ├─ [314] ::0ee5abbd() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [678] ::898b0df7() [staticcall]
+    │   │   │   ├─ [512] ::898b0df7() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000001
+    │   │   ├─ [682] ::8d7c04e7() [staticcall]
+    │   │   │   ├─ [516] ::8d7c04e7() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   ├─ [571] ::openDigest() [staticcall]
+    │   │   │   ├─ [405] ::openDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0xe0cad7972b0e921eaa3908c55013354ae240578285e3de2d7df6b4a49db7ded5
+    │   │   │   └─ ← [Return] 0xe0cad7972b0e921eaa3908c55013354ae240578285e3de2d7df6b4a49db7ded5
+    │   │   ├─ [748] ::windowDigest() [staticcall]
+    │   │   │   ├─ [582] ::windowDigest() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   │   └─ ← [Return] 0x696a6442d63a3227cd2b51e46f95dcd510277888d99786bbb699a58bcb2d1080
+    │   │   ├─ [426] ::windowMarker() [staticcall]
+    │   │   │   ├─ [260] ::windowMarker() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x2d7520e24015f30632a8cef2fbbb61dfde1bb4aa8af2a2814b241960328e29ef
+    │   │   │   └─ ← [Return] 0x2d7520e24015f30632a8cef2fbbb61dfde1bb4aa8af2a2814b241960328e29ef
+    │   │   ├─ [880] ::stagedCursor() [staticcall]
+    │   │   │   ├─ [714] ::stagedCursor() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845
+    │   │   │   └─ ← [Return] 0x463085c31470c6640e9f45d88a46eec446f49688e1954aeaff9551d0d88f4845
+    │   │   ├─ [682] ::8d7c04e7() [staticcall]
+    │   │   │   ├─ [516] ::8d7c04e7() [delegatecall]
+    │   │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   └─ ← [Return] 0x5c28cb6af4ae3adab9987101d142c929271447481d9c021c21e06dede0eeeeee
+    │   └─ ← [Return] 0x37f53Ed97FeFB4c289b24b55323bAEa099fd9734, true, 0xec49d0b0cc8a787198d84e5586890b45863f30ef68422a7234c0a3614231b135
+    ├─ [660] ::isSolved() [staticcall]
+    │   └─ ← [Return] true
+    └─ ← [Return]
+
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 3 gwei
+
+Estimated total gas used for script: 9770634
+
+Estimated amount required: 0.029311902 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /mnt/c/Users/thesk/Desktop/UPA/upside_Assignment8/challenges/upside-4-wraith-switchyard/poc/broadcast/Solve.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /mnt/c/Users/thesk/Desktop/UPA/upside_Assignment8/challenges/upside-4-wraith-switchyard/poc/cache/Solve.s.sol/31337/run-latest.json
+

@@ -1,0 +1,670 @@
+No files changed, compilation skipped
+Traces:
+  [6749659] Solve::run()
+    ├─ [0] VM::envUint("PRIVATE_KEY") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envAddress("CONTRACT_ADDRESS") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::addr(<pk>) [staticcall]
+    │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0
+    ├─ [0] VM::startBroadcast(<pk>)
+    │   └─ ← [Return]
+    ├─ [4435405] ::register()
+    │   ├─ [22460] ::registerLearner()
+    │   │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0
+    │   ├─ [4389785] ::initializeLearner()
+    │   │   ├─ [4274167] ::deploy(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2)
+    │   │   │   ├─ [1267124] → new AfterimageReturndata@0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba
+    │   │   │   │   └─ ← [Return] 6329 bytes of code
+    │   │   │   ├─ [226612] AfterimageReturndata::initialize(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2, : [0xAC1819E4724fd489C200a9735349d59C4897928d], : [0xc8f882D890923E5EF0726900e582e8b5ab28a7E4])
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   ├─ [1364839] → new AfterimageTransient@0xB185A94dc614155CFE389662a941c6E979C8B5AD
+    │   │   │   │   ├─ [80350] → new AfterimageHarness@0x9Eb2f8e2f178564C5D4Cf12444F8470256079E67
+    │   │   │   │   │   └─ ← [Return] 400 bytes of code
+    │   │   │   │   └─ ← [Return] 5922 bytes of code
+    │   │   │   ├─ [22678] AfterimageReturndata::linkShade(AfterimageTransient: [0xB185A94dc614155CFE389662a941c6E979C8B5AD])
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   ├─ [22412] AfterimageTransient::linkWake(AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba])
+    │   │   │   │   └─ ← [Stop]
+    │   │   │   ├─ [22432] ::bindLab(AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba])
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [22432] ::bindLab(AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba])
+    │   │   │   │   └─ ← [Return]
+    │   │   │   ├─ [1217930] → new AfterimageBundle@0xcFF0D5E1F4a0CD5fF54999163bD1D933710A68Ab
+    │   │   │   │   └─ ← [Return] 6080 bytes of code
+    │   │   │   └─ ← [Return] AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba], AfterimageTransient: [0xB185A94dc614155CFE389662a941c6E979C8B5AD], AfterimageBundle: [0xcFF0D5E1F4a0CD5fF54999163bD1D933710A68Ab]
+    │   │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2
+    │   └─ ← [Stop]
+    ├─ [1479150] → new AfterimageExploitUsher@0xC9746262b57a8aEa9998D1EC45b781A45f7c82D0
+    │   └─ ← [Return] 7388 bytes of code
+    ├─ [710305] AfterimageExploitUsher::execute(: [0x7001C71A0eB7547295297DbC57F830a6adf2B73c], 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0)
+    │   ├─ [385] ::returndataByLearner(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0) [staticcall]
+    │   │   └─ ← [Return] AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba]
+    │   ├─ [434] ::transientByLearner(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0) [staticcall]
+    │   │   └─ ← [Return] AfterimageTransient: [0xB185A94dc614155CFE389662a941c6E979C8B5AD]
+    │   ├─ [722] AfterimageReturndata::seed() [staticcall]
+    │   │   └─ ← [Return] 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2
+    │   ├─ [477] AfterimageTransient::seed() [staticcall]
+    │   │   └─ ← [Return] 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2
+    │   ├─ [2631] AfterimageTransient::nonce() [staticcall]
+    │   │   └─ ← [Return] 0
+    │   ├─ [88917] AfterimageTransient::tieRibbon(0x38d71cd7e51ad6dbc3700273fc25b1ea5c482d687a7b393184bad2f01cf1add1, 0x1a92e548a63d47e985c9e2d2fe1abe96c205df7f511dec49b7fc8d2c53cbb93f)
+    │   │   └─ ← [Stop]
+    │   ├─ [2326] AfterimageReturndata::oversizeProbeCount() [staticcall]
+    │   │   └─ ← [Return] 0
+    │   ├─ [71652] AfterimageReturndata::liftVeil(0xa45cb35f9e386a332f6a15066ae1763344e66937c4c7f6c3451c53014de33f7a, 0x23acc1383459a248ec102c5040cee14311a40fab0c4a702efad02d70d6aac2a5)
+    │   │   └─ ← [Stop]
+    │   ├─ [568] AfterimageReturndata::oversizeWords() [staticcall]
+    │   │   └─ ← [Return] 128
+    │   ├─ [700] AfterimageReturndata::veilGlyph() [staticcall]
+    │   │   └─ ← [Return] 0x145e6bf15cb9c398ed489fa086892da01cbd6a5631310d6f9b171158d54befd3
+    │   ├─ [142353] AfterimageReturndata::tasteWake(128, 0xaac0b19fb7267afb7fb29243f35fa5e7c25574a2f03c90039ca3d996c9d7f38f)
+    │   │   ├─ [596] ::fingerprint(128, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2) [staticcall]
+    │   │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   │   ├─ [53079] AfterimageReturndata::relayBounce(1, 128)
+    │   │   │   ├─ [50885] ::blobWords(128, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2)
+    │   │   │   │   └─ ← [Return] 0x238706992a25a698621913a21ad7eb53394631529ffa82bbde7797435ab67ecead9b8e06275e08a7201bea03b8d8ab26511472191990bf9e867f62967978b33a9f84b85e127072055aa6e0d5d14462f1ee6b9889e59305df37efb5615ff9552989f1107f8ce41971f5db6bd7b65ff0568a91aeecfc645a093c219c1ca258602d808b6df6b3eb1251c6001f55668170e281ea76c6d7259342a2b6a118f8c0ea954d8c83c5f5e3a565894a30c2241f0a25600c01d023168ebaa6634ac0c57db8efd4f9ddc3404ca4de5dddf6c5e3435d0c6c6dfdc45723b5cc7b51d3ff72929c9df726d253f66e1c15d5a944162e22ae0709420212bf6322995ee3dad6248cce70788eaffef08e0b187f3e4f2ca17ac33f71e3e6d99a04c36fe057ce42e127643f973d63407ab3f79b07bbd884077e2ab4870b1d73527245899274b348d60aa492c8659794e1751c6ac6ec6a53223063413276393db575cf69350edd29d0a160e1b49dc2de5c20da5eaef25da26e7f15edae484622aa40c151c6b9dfa9ce26c885033bf1813305ebd54524979947a5594ee50fd5d6e9d58c251430d8a5f60a23c318efad2890d592ed25f37f64b7f2cf4e7a0d5d0ec521386c476a415fc2c73c5bb08d9b5a29ddf9c931d95508803d53988a5903df4deb3bf7c15be1799d228aa8cfe1363931615ed4ef8bf94675ddad7a61087b0f1474a349eb1e1e970a8aeee657aa8fc05a11b7a585f05002ea612e8d6322231c2bba3fa1cbf2b459358d8d9b2ac9498c79c58789abe3725d4eb4051233a4d9f0957f3057735fc475d60ab167908261905fb1ec0265dafe1df0e72bc914f818c59471fb8d3a8b4027059a03897e7c349114a68e39de99adeed3f589af7a4cbe6fe626601637f94e752510b3a8ad001562fa4b7157ac68f797a64c1157aeefe41e672e87b3f457d22aef39bffa84479bfa8504b3dfcd7e76c268045134cacdde5bdff228cc982eacded9aadf2b503f0834f7c06087bda27b510bf04c76c9eacea8d5f254f9081cf6bd80567d83240915a02eb9cf072acb7170fe082052fe2d45f5b9e7a4705184224e02ce3ad576b5dd867dea093cb83c9b689fcf952f1b95a7824f0d980401084bd86a0d67ea7457643bc8123f227a594f48bc452b59fded0ef59ef3582e40b68e3d3087f783ccf6d68058bd51bbd5341e7e20b88ee84917b7fd0cfe7623533b467d66cda3e618dcb45af2545208f7b87adc2b6bd1ed08b3a5b33fb3011b5c50d260529e2773ebf91946f1c42325c71d2f0278b15a943064fafd0d2909e62ad5269c6f9029646235a62831029dd60b923741fcb758f39b97fecf9d56cababcbcdb4841346a2ba02cece08d652c56f0743a31ac4c9e799b9867cbf93ed4134ed3be5e32236f5587cc6b58a6eb9fc55f9004e87be777670f9bce4794a9d46a68a46288ccf63df30d684fdcbaab981f3ca237d1f4b0cf0090d57a4f3f277771cbe4d7e80b8162b2e9631b2bdea11229e6e23a16fb276f3171932249c03de2fd8fdcd9d855f9553240967467102e6e71fdad23e66312682af21cf85f1015c8e99f05e5432a5829d79327952e9e26470e193526a3766f813af3184a89e223918e6a2c365cbdf313ece5f5f10d7020f375f566975ba5c4b84d227a70f2ecb491e16372496885c34d8a396fff5dd4d0498a49c7e65392ad77cd184d8c770b0b1b907d8e6479e93a25663550ea73e933b43e5b0ddc6731a982aebff4ad7171f59939bd229a7b36dba82406a278ecc3643c8b021b97358e083304f721b950699414622d72e07780b1d1598b581a07777180b2f5af8054fec43b9175672775b8d1b73a97bf6499d05a60d0bd3f4463979a3b3728115ee138cd26991e825b2236cc833e6039502999a7412cda1d578fc8d706e0fbb9d8e1bc10d9da30fab65a10cfc012de11ae3e94b33effaf1509997cbc2bf9856677e9fd0ee77a091a8e31986879c44ad8a544c20ea45342be5ff5aa93f63363a57e5763c3e822fb2922c02bec4ee95cbd92002baf82024e2fed0f3c1aff45751ae9bf000bc89b041d31cb70f78f810e5cb59b692b2fd19f4eff4c5d4d8278190695e75f8c092098ded897395154eccea51fa9a4f628a85ed617c654e0010468454ea6eb63954b34ebb58f79eadf9df45ecf6fc617446d5b3d2f58b55b91a276d758a12d3cfe412ff4297d62b3c79998200971e72fb4524d4c391eb9ae7d1d6950dfd75663e099bb40c963bb1b374e229e375d6fd69e197a0febc4b4e632517afda5a1fb8416d52bdea81f3d4366c34bf34aec7826625d5911a10f7557bcc66313de07bbfbdac36a1fa629da7dcd517b42a4fa79d353062e4302458c6f0bd788cb6882d8fd92c531bfa1bdcad005385508f2d5c9b6656208f07c7fcdd455161557b38cf7199ca9548e972da593b148673798593c24764aaa1487c750d87832286495608b92b3ff108f62fef3a820800ad5f990ed1fcb8065e134e9fa77276ec5762a3fb18762aecf6a22095013266b659a3a890031f344a844bcf200e7ec8376ee76748b1928059b71d3bb8e918769570b6e5f6166633d4aff87908d09b2ad66e1006f42b6dfabd7a1c4fbb2deb1cb6d930ef9638effe99d002270a5feb9d8a88aa403b6f91f823e2586338cbd737029d3a5a20509d299a91ac7fd9cba0df9f142415c7e29397c8f8e58f68b085fd7a2a5a1bb685c63d1abdf530f2245a27c1096c18d21f1ed6e67437bc1aac56b94515989c9681bb704a91e7e3700710426d1ab358187b7af334568f4998298470f03e2bcea9e8c5ae4f8b079c505208e95a157059496e58b4fdf9b4b1aaf0aa98f0aad2d9a154519f396f9ea8e59701fa020aefd72569429e031cd21c39901633c34d8836c674970e0a2f4c88c66c965725bd2116d2a686e09a242b3a3fc6407a29ce4a65e00b67d7691b032ed737cb09160a5bbfdf93a0e9162ddad0de43e153322602838ef3cca7d48b95170cc58b7c1a15b10135ceb0069ca90bb61b36026c273d355b329d00be656cea8d4af11b2a3be258222dd841e8870f651b803a1b504ce260759904b0cb72edddbbfc772450228c1692f511691117a453bea9abf10809cff46d0491a386997cd7dc46c0ba926c2ef364ac31e0ab4be4c9b17716887f7ba5c3bf7a0d8d326b54945319ee477d800d9e8784abbb498a8abb188736d5b1ea6c21f089f95de83c6d758789f7e2825a8463eb180b9b21ce93df3e12b677efaef42073c772bcf5c89840b3124738dc147d1bb023e5b407bce2cd12a57aedd5e249b3d7eab5ed795684bf3aa2b27bc570702107f66c79d525a5d36534024f821bbe04e028b859cb968e5d8e2557ebb42ddb03cb0eb57bef65b45c7daa4104351e6ccab79695dc91c3ff51d569c573b49860702cffdb32cdefd8ed8467b9e281e7ce2909e26f1033fa71d69ba54617c3fc037778de6f327eb6453f98843eadc35713c6145ec478f9a973aab7423a4ebc98d98e00e96030b407e1f0de9302c1494e06a883c0bc5005ea7743d97527f09df2ded02661d1339812d017c1d5eb1073d86dd6259504b4aa67cb4c174dbb88c324e14b52921f94b67fa5204a7dac6c2fea0742a5ca164d4218d8657b28dca5180cbc80f3b597c2c12aba080f71aa18526f3f4e6538f216ad615846d3bc75efbad1158e83609c908466b7c0a8b050a1ecbc156d5008b62ba6754869d89fcc862f07e9ea22cadd3e65b60c395b44cae726317e3848684ab0d06a8ce976c5a73f7439cd19291459be37147c8f93051f4e64ec9ad08403eaaae5751101940f658b623766e9e8f11db50be64f42a94d935855f54e0f69f811ed68ce236981d12be1e22d9197b671aa6944f637347997a9ea474e1f92153fcf885f6808e7a4af7579d72b9337373fc6b94d1c83436f9e82b7f8bafaa29fbe6c7fdcc159ae5e9898e68a8c9ec873bd75dc86d8b20391c521b3f33f2e7e24d07a18fa2a3c738cfd29ac6791e2b32436c631335853067c4ff3c660b71013618f79aa96520fdeae7bf84f6b3388c7f487a17adc641dc84fbb8c917e10752437ea1a942c882d731703555c59702f644249f6d101dfbb82a3fadfa529926a7b688e1dbb985ad86f1df27bb68e760763c640cc08b6fe51e496be1dca0560ee4e33de3ed5d56d6e20ed95b5eb4f65e1254e33266489ef40612d1588f81332bbb468b63cb8052f7d98c69e5e8dddefcef4c1e252554d7d2a73c1a511fca8384e307b35804d6c7fd34728c2724b07a118bcf4979e7a4c3b3eba030ddf864fd378a48e6b2fdcbd43fba8a4af345056d02d9f5097037cf0b97ff4295041b57f059db1465c75ba99d679875863e15f9911936f25aa4164ee5a5a684ffa098769ddfa6c1f6b21336deb3b0aab618207cf9de2ba13e63dd4a01295e50c87e281f8b7fd64ded6920100c616c261dd948d472ac2489eada91a4cc144dba4e9aa9e99e5449fe62a99448ba8e0fdce5613ae3585460ff4a4c1589362fb4f6d378b45ecbcda323c2400357123be2174ec9d3e596259d5cbd6ab475db390ab9040884501ff88e56f41e1109f1cf7d67b9ac8e96fca1fa08b090daa13ec14b8cf48e651cebbc4cee4645cce9902b2ca2249e4c76c12451d06dfe3bd820fc8ce9fdc9081effa8770b6864c822b698775125ed375cc37b9c4e29bf264329b9159002b141abfcf9a1fc2253128ca41fc1ac2c55d17ff2fbb097a84c1f73785608c1b89ec17125713b5148ec7e90da01030464e22334176386b0d5e7ffc199aa4ec8a878f1fe3065bea9b59bafb09986606595dfe075f307a9eaaf212aa2104253be7a6b9226fe7a74f538bcc82186988dbf3473e89375e0971f699a45a4b3b5bcfb6a268801680db2c2be88701ae437e33a2bb0e06c09835b886cf48b4b9ab4baa69daaeeacfc94338a6428086a8248d6f3959de4e94ea03e2672464492d8eabeb64326b66faa31f06c6db6510149d0979ea80fdd9cd3d48006600449ce6a4051c9c4e1e85071d5719635c3805066f6421f1b5b6659fa58ffa4ec7b10f202167f8303c4427c1a7dfb6e1226af924e0a570037249f93dc8bdb40d0c167d3176a088482b6a74d56d378d11fcb833946855a934820147d53285efa45f6eb486508729827d68672e4203986ce994e3df08bd88017d55eb338a606d25313ce6d68bcaf1ac43e843cdaeb037cadf0e9ce578591f5cb120064acda0746ef1cd7ab1eb10f80cb24a26b11b4397ed4922722f5c42c75911a9716c82fcc381126d05f44e9aab4a53317991db61dd27ee588bd381ac3eda4d051446bbeecf4946a8c0bffdb3c8ba6fd994eeff0015510bdd3ed2712b8de4f055ee3c58e71216bbdff5a6eef5cbce624c8b6a7cdd852a472df4d99327a8ebf9d1a1d2fbe521aa8190d39b0bade44508225688089070224f8d227e1721623eab6151d94d5e79923dd9ca655fe2b5405c622d267e3b31f31312b410dfa6c04d57478193a1e6816b8840546ec96bf5bbd37fb3b5ea298d993709ca1f54771b51752bb127c50ea013174408f94d215a9ada7ce70bc1a0c58293ed4f73a199a941e84a7a2d3f0f863353ba857fa72a4c24b12cd816a5b78f07e9ae33628f1100cef7671f27f48b7f70ac092889d0a2b7ef06417fd98e8de17d3f7391dd7ff2f1ceb98dba81620404db26f7f32f3cc47a783c1646ad12c409260e659727b016477edecadfa875e0f8e1b01ce03556d29b0e483e763db04a8d081f1b010e9a4eb34009c8d3d233ed42943a29c4bd3e14d274e318a5fa575c4035b1e262cce
+    │   │   │   └─ ← [Revert] EvmError: Revert
+    │   │   └─ ← [Stop]
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x6cc4580888fb12471e761862ccc867f705f227c9d49781edcebaa4110e392865
+    │   ├─ [700] AfterimageReturndata::veilGlyph() [staticcall]
+    │   │   └─ ← [Return] 0x145e6bf15cb9c398ed489fa086892da01cbd6a5631310d6f9b171158d54befd3
+    │   ├─ [50926] AfterimageTransient::pressGlass(0xd3cb6c3387291a0ac693220a827d12737673174db8a867c6efb5bb765dee1fda)
+    │   │   ├─ [700] AfterimageReturndata::veilGlyph() [staticcall]
+    │   │   │   └─ ← [Return] 0x145e6bf15cb9c398ed489fa086892da01cbd6a5631310d6f9b171158d54befd3
+    │   │   ├─ [232] AfterimageHarness::openDraft()
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [385] AfterimageHarness::draftOpen() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [278] AfterimageHarness::clearDraft()
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x62e7977c6d4b181c77c44f861428712072baf02b1b471dd2fc7c16aa8b23c078
+    │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 1
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x62e7977c6d4b181c77c44f861428712072baf02b1b471dd2fc7c16aa8b23c078
+    │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 1
+    │   ├─ [631] AfterimageTransient::nonce() [staticcall]
+    │   │   └─ ← [Return] 2
+    │   ├─ [29207] AfterimageTransient::echoGlass(0xb6f08838ba41c62dacbe6f76d271a3eac60a7231791c4364421ec1cb45c331d3, 0x98c05ff798acb4b7b2da3f1ee1b198a154fae07474e6aa915325847335037a35)
+    │   │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   │   ├─ [341] AfterimageHarness::openThenAbort()
+    │   │   │   └─ ← [Revert] LOCKED_REVERT
+    │   │   ├─ [385] AfterimageHarness::draftOpen() [staticcall]
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Stop]
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0xc68193620ae1e755db174d9085ad4573eed05bea5e7cff5cc06ecbf3b9b8d94e
+    │   ├─ [832] AfterimageReturndata::wakeFingerprint() [staticcall]
+    │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 3
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0xc68193620ae1e755db174d9085ad4573eed05bea5e7cff5cc06ecbf3b9b8d94e
+    │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 3
+    │   ├─ [631] AfterimageTransient::nonce() [staticcall]
+    │   │   └─ ← [Return] 3
+    │   ├─ [29997] AfterimageTransient::pinLantern(0x9bfed4ebe2333d3089a5c7d66090f818074140db534672338b038863556be8b5, 0x54f0c770e57a32d5f5184c3008103654c4c03295c5b778d20c34b8717590967d)
+    │   │   ├─ [832] AfterimageReturndata::wakeFingerprint() [staticcall]
+    │   │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   │   ├─ [232] AfterimageHarness::openDraft()
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [385] AfterimageHarness::draftOpen() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [278] AfterimageHarness::clearDraft()
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return]
+    │   ├─ [304] AfterimageReturndata::expectedReturndataSize() [staticcall]
+    │   │   └─ ← [Return] 320
+    │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   ├─ [370] AfterimageReturndata::observedOversizeFingerprint() [staticcall]
+    │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x282f90be438537e2ca784fb392bc580b2633cc72f2eb64471f885dc78918c57d
+    │   ├─ [458] AfterimageReturndata::cap() [staticcall]
+    │   │   └─ ← [Return] 1024
+    │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 7
+    │   ├─ [2898] AfterimageReturndata::boundedCaptureCount() [staticcall]
+    │   │   └─ ← [Return] 0
+    │   ├─ [54813] AfterimageReturndata::windSpool(8, 0xd6c6129dab4a30ecc200307bb6ecce3058e3d7aae9dd6eeac98e44863d8e754e, 0x426e4b179456a42c12d2cdf8666612dafc3f5d92b7845b5c3d729822046ff8c9)
+    │   │   ├─ [755] AfterimageTransient::sawVelvet() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   │   └─ ← [Return] 0x282f90be438537e2ca784fb392bc580b2633cc72f2eb64471f885dc78918c57d
+    │   │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   │   └─ ← [Return] 7
+    │   │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   │   └─ ← [Return] 0x282f90be438537e2ca784fb392bc580b2633cc72f2eb64471f885dc78918c57d
+    │   │   └─ ← [Stop]
+    │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   └─ ← [Return] 0xf97692784a6bfbfe224ae47bba27562b1b017c89cfb4c2528f94ccddeb98ec26
+    │   ├─ [282] AfterimageReturndata::stagedCaptureWords() [staticcall]
+    │   │   └─ ← [Return] 8
+    │   ├─ [53228] AfterimageReturndata::sipSpool(0xe9a975f158b7c6679b7ced25e72ce3979176734057bd0f3ee2528ea3d3fbbbf6)
+    │   │   ├─ [4045] ::blobWords(8, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2)
+    │   │   │   └─ ← [Return] 0x238706992a25a698621913a21ad7eb53394631529ffa82bbde7797435ab67ecead9b8e06275e08a7201bea03b8d8ab26511472191990bf9e867f62967978b33a9f84b85e127072055aa6e0d5d14462f1ee6b9889e59305df37efb5615ff9552989f1107f8ce41971f5db6bd7b65ff0568a91aeecfc645a093c219c1ca258602d808b6df6b3eb1251c6001f55668170e281ea76c6d7259342a2b6a118f8c0ea954d8c83c5f5e3a565894a30c2241f0a25600c01d023168ebaa6634ac0c57db8efd4f9ddc3404ca4de5dddf6c5e3435d0c6c6dfdc45723b5cc7b51d3ff72929c9df726d253f66e1c15d5a944162e22ae0709420212bf6322995ee3dad6248cce70
+    │   │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000100238706992a25a698621913a21ad7eb53394631529ffa82bbde7797435ab67ecead9b8e06275e08a7201bea03b8d8ab26511472191990bf9e867f62967978b33a9f84b85e127072055aa6e0d5d14462f1ee6b9889e59305df37efb5615ff9552989f1107f8ce41971f5db6bd7b65ff0568a91aeecfc645a093c219c1ca258602d808b6df6b3eb1251c6001f55668170e281ea76c6d7259342a2b6a118f8c0ea954d8c83c5f5e3a565894a30c2241f0a25600c01d023168ebaa6634ac0c57db8efd4f9ddc3404ca4de5dddf6c5e3435d0c6c6dfdc45723b5cc7b51d3ff72929c9df726d253f66e1c15d5a944162e22ae0709420212bf6322995ee3dad6248cce70
+    │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   └─ ← [Return] 0xae69024fe72ef5a173684a9d9727810c3dd7e3ac3dde69a6c0d06ff8d8d95c1e
+    │   ├─ [502] AfterimageReturndata::stagedCopyHash() [staticcall]
+    │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   ├─ [961] AfterimageReturndata::stagedCopySize() [staticcall]
+    │   │   └─ ← [Return] 320
+    │   ├─ [543] AfterimageTransient::lanternMark() [staticcall]
+    │   │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    │   ├─ [92679] AfterimageReturndata::lacquerSpool(0x0a38bd4581d741b908c8b79b59de9a0350701c180bea80446dfd8d9038a67898)
+    │   │   ├─ [283] AfterimageTransient::lanternPinned() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [543] AfterimageTransient::lanternMark() [staticcall]
+    │   │   │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    │   │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   │   └─ ← [Return] 7
+    │   │   └─ ← [Stop]
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x282f90be438537e2ca784fb392bc580b2633cc72f2eb64471f885dc78918c57d
+    │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 7
+    │   ├─ [6328] AfterimageTransient::snuffLantern(0xa9aacfdd06ac71938cfb61f535853ae8d17efa790148c86fc7083dd4f3343c49)
+    │   │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    │   │   ├─ [405] AfterimageHarness::openThenSettle()
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [385] AfterimageHarness::draftOpen() [staticcall]
+    │   │   │   └─ ← [Return] false
+    │   │   └─ ← [Return]
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0xa29b37caf449240898543d12502fa037757c6f7c0bae6e121794b246ef7f8238
+    │   ├─ [854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    │   ├─ [386] AfterimageTransient::ribbonRoute() [staticcall]
+    │   │   └─ ← [Return] 0x41f9de049982283366e4c61225ce050b91ece970b52e3670368e070eded46943
+    │   ├─ [631] AfterimageTransient::nonce() [staticcall]
+    │   │   └─ ← [Return] 5
+    │   ├─ [31175] AfterimageTransient::nameNight(0x30b2dabbc7a465a9e0bea84fc1be3fc0fce8eddc02cae28049ece601eb711cb1)
+    │   │   ├─ [942] AfterimageReturndata::copiedReturndataHash() [staticcall]
+    │   │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   │   ├─ [854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   │   │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    │   │   ├─ [854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   │   │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    │   │   ├─ [942] AfterimageReturndata::copiedReturndataHash() [staticcall]
+    │   │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   │   ├─ [480] AfterimageReturndata::copiedReturndataSize() [staticcall]
+    │   │   │   └─ ← [Return] 320
+    │   │   └─ ← [Return]
+    │   └─ ← [Return]
+    ├─ [80922] ::solve()
+    │   ├─ [56016] AfterimageBundle::routeAnchor(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0) [staticcall]
+    │   │   ├─ [614] AfterimageReturndata::usher() [staticcall]
+    │   │   │   └─ ← [Return] AfterimageExploitUsher: [0xC9746262b57a8aEa9998D1EC45b781A45f7c82D0]
+    │   │   ├─ [833] AfterimageReturndata::learner() [staticcall]
+    │   │   │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0
+    │   │   ├─ [608] AfterimageTransient::learner() [staticcall]
+    │   │   │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0
+    │   │   ├─ [614] AfterimageReturndata::usher() [staticcall]
+    │   │   │   └─ ← [Return] AfterimageExploitUsher: [0xC9746262b57a8aEa9998D1EC45b781A45f7c82D0]
+    │   │   ├─ [364] AfterimageTransient::usher() [staticcall]
+    │   │   │   └─ ← [Return] AfterimageExploitUsher: [0xC9746262b57a8aEa9998D1EC45b781A45f7c82D0]
+    │   │   ├─ [790] AfterimageReturndata::shadeModule() [staticcall]
+    │   │   │   └─ ← [Return] AfterimageTransient: [0xB185A94dc614155CFE389662a941c6E979C8B5AD]
+    │   │   ├─ [756] AfterimageReturndata::sawCapRevert() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [326] AfterimageReturndata::oversizeProbeCount() [staticcall]
+    │   │   │   └─ ← [Return] 1
+    │   │   ├─ [898] AfterimageReturndata::boundedCaptureCount() [staticcall]
+    │   │   │   └─ ← [Return] 1
+    │   │   ├─ [370] AfterimageReturndata::observedOversizeFingerprint() [staticcall]
+    │   │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   │   ├─ [832] AfterimageReturndata::wakeFingerprint() [staticcall]
+    │   │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   │   ├─ [942] AfterimageReturndata::copiedReturndataHash() [staticcall]
+    │   │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   │   ├─ [348] AfterimageReturndata::spoolHash() [staticcall]
+    │   │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   │   ├─ [480] AfterimageReturndata::copiedReturndataSize() [staticcall]
+    │   │   │   └─ ← [Return] 320
+    │   │   ├─ [304] AfterimageReturndata::expectedReturndataSize() [staticcall]
+    │   │   │   └─ ← [Return] 320
+    │   │   ├─ [480] AfterimageReturndata::copiedReturndataSize() [staticcall]
+    │   │   │   └─ ← [Return] 320
+    │   │   ├─ [458] AfterimageReturndata::cap() [staticcall]
+    │   │   │   └─ ← [Return] 1024
+    │   │   ├─ [854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   │   │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    │   │   ├─ [700] AfterimageReturndata::veilGlyph() [staticcall]
+    │   │   │   └─ ← [Return] 0x145e6bf15cb9c398ed489fa086892da01cbd6a5631310d6f9b171158d54befd3
+    │   │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    │   │   ├─ [502] AfterimageReturndata::stagedCopyHash() [staticcall]
+    │   │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   │   ├─ [942] AfterimageReturndata::copiedReturndataHash() [staticcall]
+    │   │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   │   ├─ [480] AfterimageReturndata::copiedReturndataSize() [staticcall]
+    │   │   │   └─ ← [Return] 320
+    │   │   ├─ [854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   │   │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    │   │   ├─ [718] AfterimageTransient::wakeModule() [staticcall]
+    │   │   │   └─ ← [Return] AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba]
+    │   │   ├─ [631] AfterimageTransient::nonce() [staticcall]
+    │   │   │   └─ ← [Return] 6
+    │   │   ├─ [755] AfterimageTransient::sawVelvet() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [794] AfterimageTransient::heardEcho() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [283] AfterimageTransient::lanternPinned() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [733] AfterimageTransient::lanternSnuffed() [staticcall]
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   │   └─ ← [Return] 15
+    │   │   ├─ [499] AfterimageTransient::nightMark() [staticcall]
+    │   │   │   └─ ← [Return] 0xf576c866f3ea1ca2514f7b05bad8c0158308103ebcb1e4b4d98661078b849b98
+    │   │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   │   └─ ← [Return] 0x1f855470a3430f98e7c961001af7fec418fd9c9237bd033f15f3a73c22471c2a
+    │   │   ├─ [763] AfterimageTransient::glassMark() [staticcall]
+    │   │   │   └─ ← [Return] 0xefd3d717222a1e43d04ed0014fce7ed68196b7824057537ee7a7f76c5f9cbdf1
+    │   │   ├─ [521] AfterimageTransient::echoMark() [staticcall]
+    │   │   │   └─ ← [Return] 0xab9fcecb41f571c9cdabb38b6cbb44fc0dca2cfa6b497bceb6aea5be210312a5
+    │   │   ├─ [543] AfterimageTransient::lanternMark() [staticcall]
+    │   │   │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    │   │   ├─ [499] AfterimageTransient::nightMark() [staticcall]
+    │   │   │   └─ ← [Return] 0xf576c866f3ea1ca2514f7b05bad8c0158308103ebcb1e4b4d98661078b849b98
+    │   │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   │   └─ ← [Return] 15
+    │   │   ├─ [631] AfterimageTransient::nonce() [staticcall]
+    │   │   │   └─ ← [Return] 6
+    │   │   ├─ [612] AfterimageReturndata::ribbonRoute() [staticcall]
+    │   │   │   └─ ← [Return] 0xaf28949933d62eeffd4f129d7f777fb6afa7f00512ac7ba6c56465e324b0f0a1
+    │   │   ├─ [386] AfterimageTransient::ribbonRoute() [staticcall]
+    │   │   │   └─ ← [Return] 0x41f9de049982283366e4c61225ce050b91ece970b52e3670368e070eded46943
+    │   │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   │   ├─ [521] AfterimageTransient::echoMark() [staticcall]
+    │   │   │   └─ ← [Return] 0xab9fcecb41f571c9cdabb38b6cbb44fc0dca2cfa6b497bceb6aea5be210312a5
+    │   │   ├─ [543] AfterimageTransient::lanternMark() [staticcall]
+    │   │   │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    │   │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    │   │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   │   └─ ← [Return] 0x1f855470a3430f98e7c961001af7fec418fd9c9237bd033f15f3a73c22471c2a
+    │   │   ├─ [612] AfterimageReturndata::ribbonRoute() [staticcall]
+    │   │   │   └─ ← [Return] 0xaf28949933d62eeffd4f129d7f777fb6afa7f00512ac7ba6c56465e324b0f0a1
+    │   │   ├─ [386] AfterimageTransient::ribbonRoute() [staticcall]
+    │   │   │   └─ ← [Return] 0x41f9de049982283366e4c61225ce050b91ece970b52e3670368e070eded46943
+    │   │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   │   ├─ [521] AfterimageTransient::echoMark() [staticcall]
+    │   │   │   └─ ← [Return] 0xab9fcecb41f571c9cdabb38b6cbb44fc0dca2cfa6b497bceb6aea5be210312a5
+    │   │   ├─ [543] AfterimageTransient::lanternMark() [staticcall]
+    │   │   │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    │   │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    │   │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   │   └─ ← [Return] 0x1f855470a3430f98e7c961001af7fec418fd9c9237bd033f15f3a73c22471c2a
+    │   │   └─ ← [Return] 0x212827878207ad1cce7efa614586987f24cec356566b500634db162f2581fab9
+    │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0, true, 0xd61fd880df95e188255f752bef00820c15c9beb0a225c7ac280a300e62949691
+    ├─ [0] VM::stopBroadcast()
+    │   └─ ← [Return]
+    ├─ [660] ::isSolved() [staticcall]
+    │   └─ ← [Return] true
+    └─ ← [Return]
+
+
+Script ran successfully.
+
+## Setting up 1 EVM.
+==========================
+Simulated On-chain Traces:
+
+  [4435405] ::register()
+    ├─ [22460] ::registerLearner()
+    │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0
+    ├─ [4389785] ::initializeLearner()
+    │   ├─ [4274167] ::deploy(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2)
+    │   │   ├─ [1267124] → new AfterimageReturndata@0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba
+    │   │   │   └─ ← [Return] 6329 bytes of code
+    │   │   ├─ [226612] AfterimageReturndata::initialize(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2, : [0xAC1819E4724fd489C200a9735349d59C4897928d], : [0xc8f882D890923E5EF0726900e582e8b5ab28a7E4])
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [1364839] → new AfterimageTransient@0xB185A94dc614155CFE389662a941c6E979C8B5AD
+    │   │   │   ├─ [80350] → new AfterimageHarness@0x9Eb2f8e2f178564C5D4Cf12444F8470256079E67
+    │   │   │   │   └─ ← [Return] 400 bytes of code
+    │   │   │   └─ ← [Return] 5922 bytes of code
+    │   │   ├─ [22678] AfterimageReturndata::linkShade(AfterimageTransient: [0xB185A94dc614155CFE389662a941c6E979C8B5AD])
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [22412] AfterimageTransient::linkWake(AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba])
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [22432] ::bindLab(AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba])
+    │   │   │   └─ ← [Return]
+    │   │   ├─ [22432] ::bindLab(AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba])
+    │   │   │   └─ ← [Return]
+    │   │   ├─ [1217930] → new AfterimageBundle@0xcFF0D5E1F4a0CD5fF54999163bD1D933710A68Ab
+    │   │   │   └─ ← [Return] 6080 bytes of code
+    │   │   └─ ← [Return] AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba], AfterimageTransient: [0xB185A94dc614155CFE389662a941c6E979C8B5AD], AfterimageBundle: [0xcFF0D5E1F4a0CD5fF54999163bD1D933710A68Ab]
+    │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2
+    └─ ← [Stop]
+
+  [1479150] → new AfterimageExploitUsher@0xC9746262b57a8aEa9998D1EC45b781A45f7c82D0
+    └─ ← [Return] 7388 bytes of code
+
+  [765305] AfterimageExploitUsher::execute(: [0x7001C71A0eB7547295297DbC57F830a6adf2B73c], 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0)
+    ├─ [2385] ::returndataByLearner(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0) [staticcall]
+    │   └─ ← [Return] AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba]
+    ├─ [2434] ::transientByLearner(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0) [staticcall]
+    │   └─ ← [Return] AfterimageTransient: [0xB185A94dc614155CFE389662a941c6E979C8B5AD]
+    ├─ [2722] AfterimageReturndata::seed() [staticcall]
+    │   └─ ← [Return] 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2
+    ├─ [2477] AfterimageTransient::seed() [staticcall]
+    │   └─ ← [Return] 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2
+    ├─ [2631] AfterimageTransient::nonce() [staticcall]
+    │   └─ ← [Return] 0
+    ├─ [90917] AfterimageTransient::tieRibbon(0x38d71cd7e51ad6dbc3700273fc25b1ea5c482d687a7b393184bad2f01cf1add1, 0x1a92e548a63d47e985c9e2d2fe1abe96c205df7f511dec49b7fc8d2c53cbb93f)
+    │   └─ ← [Stop]
+    ├─ [2326] AfterimageReturndata::oversizeProbeCount() [staticcall]
+    │   └─ ← [Return] 0
+    ├─ [73652] AfterimageReturndata::liftVeil(0xa45cb35f9e386a332f6a15066ae1763344e66937c4c7f6c3451c53014de33f7a, 0x23acc1383459a248ec102c5040cee14311a40fab0c4a702efad02d70d6aac2a5)
+    │   └─ ← [Stop]
+    ├─ [2568] AfterimageReturndata::oversizeWords() [staticcall]
+    │   └─ ← [Return] 128
+    ├─ [700] AfterimageReturndata::veilGlyph() [staticcall]
+    │   └─ ← [Return] 0x145e6bf15cb9c398ed489fa086892da01cbd6a5631310d6f9b171158d54befd3
+    ├─ [154853] AfterimageReturndata::tasteWake(128, 0xaac0b19fb7267afb7fb29243f35fa5e7c25574a2f03c90039ca3d996c9d7f38f)
+    │   ├─ [2596] ::fingerprint(128, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2) [staticcall]
+    │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   ├─ [55079] AfterimageReturndata::relayBounce(1, 128)
+    │   │   ├─ [50885] ::blobWords(128, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2)
+    │   │   │   └─ ← [Return] 0x238706992a25a698621913a21ad7eb53394631529ffa82bbde7797435ab67ecead9b8e06275e08a7201bea03b8d8ab26511472191990bf9e867f62967978b33a9f84b85e127072055aa6e0d5d14462f1ee6b9889e59305df37efb5615ff9552989f1107f8ce41971f5db6bd7b65ff0568a91aeecfc645a093c219c1ca258602d808b6df6b3eb1251c6001f55668170e281ea76c6d7259342a2b6a118f8c0ea954d8c83c5f5e3a565894a30c2241f0a25600c01d023168ebaa6634ac0c57db8efd4f9ddc3404ca4de5dddf6c5e3435d0c6c6dfdc45723b5cc7b51d3ff72929c9df726d253f66e1c15d5a944162e22ae0709420212bf6322995ee3dad6248cce70788eaffef08e0b187f3e4f2ca17ac33f71e3e6d99a04c36fe057ce42e127643f973d63407ab3f79b07bbd884077e2ab4870b1d73527245899274b348d60aa492c8659794e1751c6ac6ec6a53223063413276393db575cf69350edd29d0a160e1b49dc2de5c20da5eaef25da26e7f15edae484622aa40c151c6b9dfa9ce26c885033bf1813305ebd54524979947a5594ee50fd5d6e9d58c251430d8a5f60a23c318efad2890d592ed25f37f64b7f2cf4e7a0d5d0ec521386c476a415fc2c73c5bb08d9b5a29ddf9c931d95508803d53988a5903df4deb3bf7c15be1799d228aa8cfe1363931615ed4ef8bf94675ddad7a61087b0f1474a349eb1e1e970a8aeee657aa8fc05a11b7a585f05002ea612e8d6322231c2bba3fa1cbf2b459358d8d9b2ac9498c79c58789abe3725d4eb4051233a4d9f0957f3057735fc475d60ab167908261905fb1ec0265dafe1df0e72bc914f818c59471fb8d3a8b4027059a03897e7c349114a68e39de99adeed3f589af7a4cbe6fe626601637f94e752510b3a8ad001562fa4b7157ac68f797a64c1157aeefe41e672e87b3f457d22aef39bffa84479bfa8504b3dfcd7e76c268045134cacdde5bdff228cc982eacded9aadf2b503f0834f7c06087bda27b510bf04c76c9eacea8d5f254f9081cf6bd80567d83240915a02eb9cf072acb7170fe082052fe2d45f5b9e7a4705184224e02ce3ad576b5dd867dea093cb83c9b689fcf952f1b95a7824f0d980401084bd86a0d67ea7457643bc8123f227a594f48bc452b59fded0ef59ef3582e40b68e3d3087f783ccf6d68058bd51bbd5341e7e20b88ee84917b7fd0cfe7623533b467d66cda3e618dcb45af2545208f7b87adc2b6bd1ed08b3a5b33fb3011b5c50d260529e2773ebf91946f1c42325c71d2f0278b15a943064fafd0d2909e62ad5269c6f9029646235a62831029dd60b923741fcb758f39b97fecf9d56cababcbcdb4841346a2ba02cece08d652c56f0743a31ac4c9e799b9867cbf93ed4134ed3be5e32236f5587cc6b58a6eb9fc55f9004e87be777670f9bce4794a9d46a68a46288ccf63df30d684fdcbaab981f3ca237d1f4b0cf0090d57a4f3f277771cbe4d7e80b8162b2e9631b2bdea11229e6e23a16fb276f3171932249c03de2fd8fdcd9d855f9553240967467102e6e71fdad23e66312682af21cf85f1015c8e99f05e5432a5829d79327952e9e26470e193526a3766f813af3184a89e223918e6a2c365cbdf313ece5f5f10d7020f375f566975ba5c4b84d227a70f2ecb491e16372496885c34d8a396fff5dd4d0498a49c7e65392ad77cd184d8c770b0b1b907d8e6479e93a25663550ea73e933b43e5b0ddc6731a982aebff4ad7171f59939bd229a7b36dba82406a278ecc3643c8b021b97358e083304f721b950699414622d72e07780b1d1598b581a07777180b2f5af8054fec43b9175672775b8d1b73a97bf6499d05a60d0bd3f4463979a3b3728115ee138cd26991e825b2236cc833e6039502999a7412cda1d578fc8d706e0fbb9d8e1bc10d9da30fab65a10cfc012de11ae3e94b33effaf1509997cbc2bf9856677e9fd0ee77a091a8e31986879c44ad8a544c20ea45342be5ff5aa93f63363a57e5763c3e822fb2922c02bec4ee95cbd92002baf82024e2fed0f3c1aff45751ae9bf000bc89b041d31cb70f78f810e5cb59b692b2fd19f4eff4c5d4d8278190695e75f8c092098ded897395154eccea51fa9a4f628a85ed617c654e0010468454ea6eb63954b34ebb58f79eadf9df45ecf6fc617446d5b3d2f58b55b91a276d758a12d3cfe412ff4297d62b3c79998200971e72fb4524d4c391eb9ae7d1d6950dfd75663e099bb40c963bb1b374e229e375d6fd69e197a0febc4b4e632517afda5a1fb8416d52bdea81f3d4366c34bf34aec7826625d5911a10f7557bcc66313de07bbfbdac36a1fa629da7dcd517b42a4fa79d353062e4302458c6f0bd788cb6882d8fd92c531bfa1bdcad005385508f2d5c9b6656208f07c7fcdd455161557b38cf7199ca9548e972da593b148673798593c24764aaa1487c750d87832286495608b92b3ff108f62fef3a820800ad5f990ed1fcb8065e134e9fa77276ec5762a3fb18762aecf6a22095013266b659a3a890031f344a844bcf200e7ec8376ee76748b1928059b71d3bb8e918769570b6e5f6166633d4aff87908d09b2ad66e1006f42b6dfabd7a1c4fbb2deb1cb6d930ef9638effe99d002270a5feb9d8a88aa403b6f91f823e2586338cbd737029d3a5a20509d299a91ac7fd9cba0df9f142415c7e29397c8f8e58f68b085fd7a2a5a1bb685c63d1abdf530f2245a27c1096c18d21f1ed6e67437bc1aac56b94515989c9681bb704a91e7e3700710426d1ab358187b7af334568f4998298470f03e2bcea9e8c5ae4f8b079c505208e95a157059496e58b4fdf9b4b1aaf0aa98f0aad2d9a154519f396f9ea8e59701fa020aefd72569429e031cd21c39901633c34d8836c674970e0a2f4c88c66c965725bd2116d2a686e09a242b3a3fc6407a29ce4a65e00b67d7691b032ed737cb09160a5bbfdf93a0e9162ddad0de43e153322602838ef3cca7d48b95170cc58b7c1a15b10135ceb0069ca90bb61b36026c273d355b329d00be656cea8d4af11b2a3be258222dd841e8870f651b803a1b504ce260759904b0cb72edddbbfc772450228c1692f511691117a453bea9abf10809cff46d0491a386997cd7dc46c0ba926c2ef364ac31e0ab4be4c9b17716887f7ba5c3bf7a0d8d326b54945319ee477d800d9e8784abbb498a8abb188736d5b1ea6c21f089f95de83c6d758789f7e2825a8463eb180b9b21ce93df3e12b677efaef42073c772bcf5c89840b3124738dc147d1bb023e5b407bce2cd12a57aedd5e249b3d7eab5ed795684bf3aa2b27bc570702107f66c79d525a5d36534024f821bbe04e028b859cb968e5d8e2557ebb42ddb03cb0eb57bef65b45c7daa4104351e6ccab79695dc91c3ff51d569c573b49860702cffdb32cdefd8ed8467b9e281e7ce2909e26f1033fa71d69ba54617c3fc037778de6f327eb6453f98843eadc35713c6145ec478f9a973aab7423a4ebc98d98e00e96030b407e1f0de9302c1494e06a883c0bc5005ea7743d97527f09df2ded02661d1339812d017c1d5eb1073d86dd6259504b4aa67cb4c174dbb88c324e14b52921f94b67fa5204a7dac6c2fea0742a5ca164d4218d8657b28dca5180cbc80f3b597c2c12aba080f71aa18526f3f4e6538f216ad615846d3bc75efbad1158e83609c908466b7c0a8b050a1ecbc156d5008b62ba6754869d89fcc862f07e9ea22cadd3e65b60c395b44cae726317e3848684ab0d06a8ce976c5a73f7439cd19291459be37147c8f93051f4e64ec9ad08403eaaae5751101940f658b623766e9e8f11db50be64f42a94d935855f54e0f69f811ed68ce236981d12be1e22d9197b671aa6944f637347997a9ea474e1f92153fcf885f6808e7a4af7579d72b9337373fc6b94d1c83436f9e82b7f8bafaa29fbe6c7fdcc159ae5e9898e68a8c9ec873bd75dc86d8b20391c521b3f33f2e7e24d07a18fa2a3c738cfd29ac6791e2b32436c631335853067c4ff3c660b71013618f79aa96520fdeae7bf84f6b3388c7f487a17adc641dc84fbb8c917e10752437ea1a942c882d731703555c59702f644249f6d101dfbb82a3fadfa529926a7b688e1dbb985ad86f1df27bb68e760763c640cc08b6fe51e496be1dca0560ee4e33de3ed5d56d6e20ed95b5eb4f65e1254e33266489ef40612d1588f81332bbb468b63cb8052f7d98c69e5e8dddefcef4c1e252554d7d2a73c1a511fca8384e307b35804d6c7fd34728c2724b07a118bcf4979e7a4c3b3eba030ddf864fd378a48e6b2fdcbd43fba8a4af345056d02d9f5097037cf0b97ff4295041b57f059db1465c75ba99d679875863e15f9911936f25aa4164ee5a5a684ffa098769ddfa6c1f6b21336deb3b0aab618207cf9de2ba13e63dd4a01295e50c87e281f8b7fd64ded6920100c616c261dd948d472ac2489eada91a4cc144dba4e9aa9e99e5449fe62a99448ba8e0fdce5613ae3585460ff4a4c1589362fb4f6d378b45ecbcda323c2400357123be2174ec9d3e596259d5cbd6ab475db390ab9040884501ff88e56f41e1109f1cf7d67b9ac8e96fca1fa08b090daa13ec14b8cf48e651cebbc4cee4645cce9902b2ca2249e4c76c12451d06dfe3bd820fc8ce9fdc9081effa8770b6864c822b698775125ed375cc37b9c4e29bf264329b9159002b141abfcf9a1fc2253128ca41fc1ac2c55d17ff2fbb097a84c1f73785608c1b89ec17125713b5148ec7e90da01030464e22334176386b0d5e7ffc199aa4ec8a878f1fe3065bea9b59bafb09986606595dfe075f307a9eaaf212aa2104253be7a6b9226fe7a74f538bcc82186988dbf3473e89375e0971f699a45a4b3b5bcfb6a268801680db2c2be88701ae437e33a2bb0e06c09835b886cf48b4b9ab4baa69daaeeacfc94338a6428086a8248d6f3959de4e94ea03e2672464492d8eabeb64326b66faa31f06c6db6510149d0979ea80fdd9cd3d48006600449ce6a4051c9c4e1e85071d5719635c3805066f6421f1b5b6659fa58ffa4ec7b10f202167f8303c4427c1a7dfb6e1226af924e0a570037249f93dc8bdb40d0c167d3176a088482b6a74d56d378d11fcb833946855a934820147d53285efa45f6eb486508729827d68672e4203986ce994e3df08bd88017d55eb338a606d25313ce6d68bcaf1ac43e843cdaeb037cadf0e9ce578591f5cb120064acda0746ef1cd7ab1eb10f80cb24a26b11b4397ed4922722f5c42c75911a9716c82fcc381126d05f44e9aab4a53317991db61dd27ee588bd381ac3eda4d051446bbeecf4946a8c0bffdb3c8ba6fd994eeff0015510bdd3ed2712b8de4f055ee3c58e71216bbdff5a6eef5cbce624c8b6a7cdd852a472df4d99327a8ebf9d1a1d2fbe521aa8190d39b0bade44508225688089070224f8d227e1721623eab6151d94d5e79923dd9ca655fe2b5405c622d267e3b31f31312b410dfa6c04d57478193a1e6816b8840546ec96bf5bbd37fb3b5ea298d993709ca1f54771b51752bb127c50ea013174408f94d215a9ada7ce70bc1a0c58293ed4f73a199a941e84a7a2d3f0f863353ba857fa72a4c24b12cd816a5b78f07e9ae33628f1100cef7671f27f48b7f70ac092889d0a2b7ef06417fd98e8de17d3f7391dd7ff2f1ceb98dba81620404db26f7f32f3cc47a783c1646ad12c409260e659727b016477edecadfa875e0f8e1b01ce03556d29b0e483e763db04a8d081f1b010e9a4eb34009c8d3d233ed42943a29c4bd3e14d274e318a5fa575c4035b1e262cce
+    │   │   └─ ← [Revert] EvmError: Revert
+    │   └─ ← [Stop]
+    ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   └─ ← [Return] 0x6cc4580888fb12471e761862ccc867f705f227c9d49781edcebaa4110e392865
+    ├─ [700] AfterimageReturndata::veilGlyph() [staticcall]
+    │   └─ ← [Return] 0x145e6bf15cb9c398ed489fa086892da01cbd6a5631310d6f9b171158d54befd3
+    ├─ [57426] AfterimageTransient::pressGlass(0xd3cb6c3387291a0ac693220a827d12737673174db8a867c6efb5bb765dee1fda)
+    │   ├─ [700] AfterimageReturndata::veilGlyph() [staticcall]
+    │   │   └─ ← [Return] 0x145e6bf15cb9c398ed489fa086892da01cbd6a5631310d6f9b171158d54befd3
+    │   ├─ [232] AfterimageHarness::openDraft()
+    │   │   └─ ← [Stop]
+    │   ├─ [385] AfterimageHarness::draftOpen() [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [278] AfterimageHarness::clearDraft()
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   └─ ← [Return] 0x62e7977c6d4b181c77c44f861428712072baf02b1b471dd2fc7c16aa8b23c078
+    ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   └─ ← [Return] 1
+    ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   └─ ← [Return] 0x62e7977c6d4b181c77c44f861428712072baf02b1b471dd2fc7c16aa8b23c078
+    ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   └─ ← [Return] 1
+    ├─ [631] AfterimageTransient::nonce() [staticcall]
+    │   └─ ← [Return] 2
+    ├─ [29207] AfterimageTransient::echoGlass(0xb6f08838ba41c62dacbe6f76d271a3eac60a7231791c4364421ec1cb45c331d3, 0x98c05ff798acb4b7b2da3f1ee1b198a154fae07474e6aa915325847335037a35)
+    │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   ├─ [341] AfterimageHarness::openThenAbort()
+    │   │   └─ ← [Revert] LOCKED_REVERT
+    │   ├─ [385] AfterimageHarness::draftOpen() [staticcall]
+    │   │   └─ ← [Return] false
+    │   └─ ← [Stop]
+    ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   └─ ← [Return] 0xc68193620ae1e755db174d9085ad4573eed05bea5e7cff5cc06ecbf3b9b8d94e
+    ├─ [832] AfterimageReturndata::wakeFingerprint() [staticcall]
+    │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   └─ ← [Return] 3
+    ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   └─ ← [Return] 0xc68193620ae1e755db174d9085ad4573eed05bea5e7cff5cc06ecbf3b9b8d94e
+    ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   └─ ← [Return] 3
+    ├─ [631] AfterimageTransient::nonce() [staticcall]
+    │   └─ ← [Return] 3
+    ├─ [29997] AfterimageTransient::pinLantern(0x9bfed4ebe2333d3089a5c7d66090f818074140db534672338b038863556be8b5, 0x54f0c770e57a32d5f5184c3008103654c4c03295c5b778d20c34b8717590967d)
+    │   ├─ [832] AfterimageReturndata::wakeFingerprint() [staticcall]
+    │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   ├─ [232] AfterimageHarness::openDraft()
+    │   │   └─ ← [Stop]
+    │   ├─ [385] AfterimageHarness::draftOpen() [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [278] AfterimageHarness::clearDraft()
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return]
+    ├─ [2304] AfterimageReturndata::expectedReturndataSize() [staticcall]
+    │   └─ ← [Return] 320
+    ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    ├─ [370] AfterimageReturndata::observedOversizeFingerprint() [staticcall]
+    │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   └─ ← [Return] 0x282f90be438537e2ca784fb392bc580b2633cc72f2eb64471f885dc78918c57d
+    ├─ [458] AfterimageReturndata::cap() [staticcall]
+    │   └─ ← [Return] 1024
+    ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   └─ ← [Return] 7
+    ├─ [2898] AfterimageReturndata::boundedCaptureCount() [staticcall]
+    │   └─ ← [Return] 0
+    ├─ [58813] AfterimageReturndata::windSpool(8, 0xd6c6129dab4a30ecc200307bb6ecce3058e3d7aae9dd6eeac98e44863d8e754e, 0x426e4b179456a42c12d2cdf8666612dafc3f5d92b7845b5c3d729822046ff8c9)
+    │   ├─ [755] AfterimageTransient::sawVelvet() [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x282f90be438537e2ca784fb392bc580b2633cc72f2eb64471f885dc78918c57d
+    │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 7
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x282f90be438537e2ca784fb392bc580b2633cc72f2eb64471f885dc78918c57d
+    │   └─ ← [Stop]
+    ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   └─ ← [Return] 0xf97692784a6bfbfe224ae47bba27562b1b017c89cfb4c2528f94ccddeb98ec26
+    ├─ [282] AfterimageReturndata::stagedCaptureWords() [staticcall]
+    │   └─ ← [Return] 8
+    ├─ [59728] AfterimageReturndata::sipSpool(0xe9a975f158b7c6679b7ced25e72ce3979176734057bd0f3ee2528ea3d3fbbbf6)
+    │   ├─ [6045] ::blobWords(8, 0x16a10b153882fa007a680f3c39750c12ca246895afd3a7951f36682d2849b0d2)
+    │   │   └─ ← [Return] 0x238706992a25a698621913a21ad7eb53394631529ffa82bbde7797435ab67ecead9b8e06275e08a7201bea03b8d8ab26511472191990bf9e867f62967978b33a9f84b85e127072055aa6e0d5d14462f1ee6b9889e59305df37efb5615ff9552989f1107f8ce41971f5db6bd7b65ff0568a91aeecfc645a093c219c1ca258602d808b6df6b3eb1251c6001f55668170e281ea76c6d7259342a2b6a118f8c0ea954d8c83c5f5e3a565894a30c2241f0a25600c01d023168ebaa6634ac0c57db8efd4f9ddc3404ca4de5dddf6c5e3435d0c6c6dfdc45723b5cc7b51d3ff72929c9df726d253f66e1c15d5a944162e22ae0709420212bf6322995ee3dad6248cce70
+    │   └─ ← [Return] 0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000100238706992a25a698621913a21ad7eb53394631529ffa82bbde7797435ab67ecead9b8e06275e08a7201bea03b8d8ab26511472191990bf9e867f62967978b33a9f84b85e127072055aa6e0d5d14462f1ee6b9889e59305df37efb5615ff9552989f1107f8ce41971f5db6bd7b65ff0568a91aeecfc645a093c219c1ca258602d808b6df6b3eb1251c6001f55668170e281ea76c6d7259342a2b6a118f8c0ea954d8c83c5f5e3a565894a30c2241f0a25600c01d023168ebaa6634ac0c57db8efd4f9ddc3404ca4de5dddf6c5e3435d0c6c6dfdc45723b5cc7b51d3ff72929c9df726d253f66e1c15d5a944162e22ae0709420212bf6322995ee3dad6248cce70
+    ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   └─ ← [Return] 0xae69024fe72ef5a173684a9d9727810c3dd7e3ac3dde69a6c0d06ff8d8d95c1e
+    ├─ [502] AfterimageReturndata::stagedCopyHash() [staticcall]
+    │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    ├─ [961] AfterimageReturndata::stagedCopySize() [staticcall]
+    │   └─ ← [Return] 320
+    ├─ [543] AfterimageTransient::lanternMark() [staticcall]
+    │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    ├─ [94679] AfterimageReturndata::lacquerSpool(0x0a38bd4581d741b908c8b79b59de9a0350701c180bea80446dfd8d9038a67898)
+    │   ├─ [283] AfterimageTransient::lanternPinned() [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [543] AfterimageTransient::lanternMark() [staticcall]
+    │   │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 7
+    │   └─ ← [Stop]
+    ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   └─ ← [Return] 0x282f90be438537e2ca784fb392bc580b2633cc72f2eb64471f885dc78918c57d
+    ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   └─ ← [Return] 7
+    ├─ [6328] AfterimageTransient::snuffLantern(0xa9aacfdd06ac71938cfb61f535853ae8d17efa790148c86fc7083dd4f3343c49)
+    │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    │   ├─ [405] AfterimageHarness::openThenSettle()
+    │   │   └─ ← [Stop]
+    │   ├─ [385] AfterimageHarness::draftOpen() [staticcall]
+    │   │   └─ ← [Return] false
+    │   └─ ← [Return]
+    ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   └─ ← [Return] 0xa29b37caf449240898543d12502fa037757c6f7c0bae6e121794b246ef7f8238
+    ├─ [854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    ├─ [386] AfterimageTransient::ribbonRoute() [staticcall]
+    │   └─ ← [Return] 0x41f9de049982283366e4c61225ce050b91ece970b52e3670368e070eded46943
+    ├─ [631] AfterimageTransient::nonce() [staticcall]
+    │   └─ ← [Return] 5
+    ├─ [31175] AfterimageTransient::nameNight(0x30b2dabbc7a465a9e0bea84fc1be3fc0fce8eddc02cae28049ece601eb711cb1)
+    │   ├─ [942] AfterimageReturndata::copiedReturndataHash() [staticcall]
+    │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   ├─ [854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    │   ├─ [854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    │   ├─ [942] AfterimageReturndata::copiedReturndataHash() [staticcall]
+    │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   ├─ [480] AfterimageReturndata::copiedReturndataSize() [staticcall]
+    │   │   └─ ← [Return] 320
+    │   └─ ← [Return]
+    └─ ← [Return]
+
+  [160922] ::solve()
+    ├─ [123516] AfterimageBundle::routeAnchor(0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0) [staticcall]
+    │   ├─ [2614] AfterimageReturndata::usher() [staticcall]
+    │   │   └─ ← [Return] AfterimageExploitUsher: [0xC9746262b57a8aEa9998D1EC45b781A45f7c82D0]
+    │   ├─ [2833] AfterimageReturndata::learner() [staticcall]
+    │   │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0
+    │   ├─ [2608] AfterimageTransient::learner() [staticcall]
+    │   │   └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0
+    │   ├─ [614] AfterimageReturndata::usher() [staticcall]
+    │   │   └─ ← [Return] AfterimageExploitUsher: [0xC9746262b57a8aEa9998D1EC45b781A45f7c82D0]
+    │   ├─ [2364] AfterimageTransient::usher() [staticcall]
+    │   │   └─ ← [Return] AfterimageExploitUsher: [0xC9746262b57a8aEa9998D1EC45b781A45f7c82D0]
+    │   ├─ [2790] AfterimageReturndata::shadeModule() [staticcall]
+    │   │   └─ ← [Return] AfterimageTransient: [0xB185A94dc614155CFE389662a941c6E979C8B5AD]
+    │   ├─ [2756] AfterimageReturndata::sawCapRevert() [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [2326] AfterimageReturndata::oversizeProbeCount() [staticcall]
+    │   │   └─ ← [Return] 1
+    │   ├─ [2898] AfterimageReturndata::boundedCaptureCount() [staticcall]
+    │   │   └─ ← [Return] 1
+    │   ├─ [2370] AfterimageReturndata::observedOversizeFingerprint() [staticcall]
+    │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   ├─ [2832] AfterimageReturndata::wakeFingerprint() [staticcall]
+    │   │   └─ ← [Return] 0x3830f690e892f956801431c9601ec390b51624569cc583ca72f434015e808661
+    │   ├─ [2942] AfterimageReturndata::copiedReturndataHash() [staticcall]
+    │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   ├─ [2348] AfterimageReturndata::spoolHash() [staticcall]
+    │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   ├─ [2480] AfterimageReturndata::copiedReturndataSize() [staticcall]
+    │   │   └─ ← [Return] 320
+    │   ├─ [2304] AfterimageReturndata::expectedReturndataSize() [staticcall]
+    │   │   └─ ← [Return] 320
+    │   ├─ [480] AfterimageReturndata::copiedReturndataSize() [staticcall]
+    │   │   └─ ← [Return] 320
+    │   ├─ [2458] AfterimageReturndata::cap() [staticcall]
+    │   │   └─ ← [Return] 1024
+    │   ├─ [2854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    │   ├─ [2700] AfterimageReturndata::veilGlyph() [staticcall]
+    │   │   └─ ← [Return] 0x145e6bf15cb9c398ed489fa086892da01cbd6a5631310d6f9b171158d54befd3
+    │   ├─ [2656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   ├─ [2678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    │   ├─ [2502] AfterimageReturndata::stagedCopyHash() [staticcall]
+    │   │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    │   ├─ [942] AfterimageReturndata::copiedReturndataHash() [staticcall]
+    │   │   └─ ← [Return] 0xf82294620e0a9f46e338a7cc3de97cf369fac2c9b825dabc61d418cbe70536e3
+    │   ├─ [480] AfterimageReturndata::copiedReturndataSize() [staticcall]
+    │   │   └─ ← [Return] 320
+    │   ├─ [854] AfterimageReturndata::lacquerMark() [staticcall]
+    │   │   └─ ← [Return] 0x448de196b2c40b5bd017566ae3a7f5febd4f21c455273883d51255ed7c600bb6
+    │   ├─ [2718] AfterimageTransient::wakeModule() [staticcall]
+    │   │   └─ ← [Return] AfterimageReturndata: [0x6dA522D80E3ceDF378d2FaA3A11B07209f8AF2ba]
+    │   ├─ [2631] AfterimageTransient::nonce() [staticcall]
+    │   │   └─ ← [Return] 6
+    │   ├─ [755] AfterimageTransient::sawVelvet() [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [794] AfterimageTransient::heardEcho() [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [283] AfterimageTransient::lanternPinned() [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [733] AfterimageTransient::lanternSnuffed() [staticcall]
+    │   │   └─ ← [Return] true
+    │   ├─ [2615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 15
+    │   ├─ [2499] AfterimageTransient::nightMark() [staticcall]
+    │   │   └─ ← [Return] 0xf576c866f3ea1ca2514f7b05bad8c0158308103ebcb1e4b4d98661078b849b98
+    │   ├─ [2430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x1f855470a3430f98e7c961001af7fec418fd9c9237bd033f15f3a73c22471c2a
+    │   ├─ [2763] AfterimageTransient::glassMark() [staticcall]
+    │   │   └─ ← [Return] 0xefd3d717222a1e43d04ed0014fce7ed68196b7824057537ee7a7f76c5f9cbdf1
+    │   ├─ [2521] AfterimageTransient::echoMark() [staticcall]
+    │   │   └─ ← [Return] 0xab9fcecb41f571c9cdabb38b6cbb44fc0dca2cfa6b497bceb6aea5be210312a5
+    │   ├─ [2543] AfterimageTransient::lanternMark() [staticcall]
+    │   │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    │   ├─ [499] AfterimageTransient::nightMark() [staticcall]
+    │   │   └─ ← [Return] 0xf576c866f3ea1ca2514f7b05bad8c0158308103ebcb1e4b4d98661078b849b98
+    │   ├─ [615] AfterimageTransient::successMask() [staticcall]
+    │   │   └─ ← [Return] 15
+    │   ├─ [631] AfterimageTransient::nonce() [staticcall]
+    │   │   └─ ← [Return] 6
+    │   ├─ [2612] AfterimageReturndata::ribbonRoute() [staticcall]
+    │   │   └─ ← [Return] 0xaf28949933d62eeffd4f129d7f777fb6afa7f00512ac7ba6c56465e324b0f0a1
+    │   ├─ [2386] AfterimageTransient::ribbonRoute() [staticcall]
+    │   │   └─ ← [Return] 0x41f9de049982283366e4c61225ce050b91ece970b52e3670368e070eded46943
+    │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   ├─ [521] AfterimageTransient::echoMark() [staticcall]
+    │   │   └─ ← [Return] 0xab9fcecb41f571c9cdabb38b6cbb44fc0dca2cfa6b497bceb6aea5be210312a5
+    │   ├─ [543] AfterimageTransient::lanternMark() [staticcall]
+    │   │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x1f855470a3430f98e7c961001af7fec418fd9c9237bd033f15f3a73c22471c2a
+    │   ├─ [612] AfterimageReturndata::ribbonRoute() [staticcall]
+    │   │   └─ ← [Return] 0xaf28949933d62eeffd4f129d7f777fb6afa7f00512ac7ba6c56465e324b0f0a1
+    │   ├─ [386] AfterimageTransient::ribbonRoute() [staticcall]
+    │   │   └─ ← [Return] 0x41f9de049982283366e4c61225ce050b91ece970b52e3670368e070eded46943
+    │   ├─ [656] AfterimageReturndata::surveyCommit() [staticcall]
+    │   │   └─ ← [Return] 0x0f5dae6830ff69b35b3730e11eccba3583a9383e33a7ea74860d5311ca0eaeaa
+    │   ├─ [521] AfterimageTransient::echoMark() [staticcall]
+    │   │   └─ ← [Return] 0xab9fcecb41f571c9cdabb38b6cbb44fc0dca2cfa6b497bceb6aea5be210312a5
+    │   ├─ [543] AfterimageTransient::lanternMark() [staticcall]
+    │   │   └─ ← [Return] 0x0fa3a51579465256d26b96551fd43f05ecf97fd41d978607c2a054b11e551462
+    │   ├─ [678] AfterimageReturndata::spoolGlyph() [staticcall]
+    │   │   └─ ← [Return] 0x4781a4f869dd2fb3f3d25556e625af0a04ec737f36feea2eac35cbb0452d4dc3
+    │   ├─ [430] AfterimageTransient::ribbonKnot() [staticcall]
+    │   │   └─ ← [Return] 0x1f855470a3430f98e7c961001af7fec418fd9c9237bd033f15f3a73c22471c2a
+    │   └─ ← [Return] 0x212827878207ad1cce7efa614586987f24cec356566b500634db162f2581fab9
+    └─ ← [Return] 0x523B01aF637292DEE4a5AD0Ba16DCE09065D36a0, true, 0xd61fd880df95e188255f752bef00820c15c9beb0a225c7ac280a300e62949691
+
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 3 gwei
+
+Estimated total gas used for script: 9572665
+
+Estimated amount required: 0.028717995 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /mnt/c/Users/thesk/Desktop/UPA/upside_Assignment8/challenges/upside-4-afterimage-transit/poc/broadcast/Solve.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /mnt/c/Users/thesk/Desktop/UPA/upside_Assignment8/challenges/upside-4-afterimage-transit/poc/cache/Solve.s.sol/31337/run-latest.json
+

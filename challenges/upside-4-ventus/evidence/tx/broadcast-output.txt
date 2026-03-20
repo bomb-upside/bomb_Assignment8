@@ -1,0 +1,427 @@
+Compiling 2 files with Solc 0.8.24
+Solc 0.8.24 finished in 1.96s
+Compiler run successful!
+Traces:
+  [1326662] Solve::run()
+    ├─ [0] VM::envUint("PRIVATE_KEY") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::envAddress("CONTRACT_ADDRESS") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::addr(<pk>) [staticcall]
+    │   └─ ← [Return] 0x042E5a79d4eD56018922454de6d70f13a7db9A5A
+    ├─ [0] VM::startBroadcast(<pk>)
+    │   └─ ← [Return]
+    ├─ [2291] ::challengeRegistered() [staticcall]
+    │   └─ ← [Return] false
+    ├─ [197690] ::register()
+    │   ├─ [22858] ::registerLearner()
+    │   │   └─ ← [Return] 0x042E5a79d4eD56018922454de6d70f13a7db9A5A
+    │   ├─ [151908] ::initializeLearner()
+    │   │   ├─ [48695] ::mint(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, 12000000000000000000 [1.2e19])
+    │   │   │   ├─ emit Transfer(from: 0x0000000000000000000000000000000000000000, to: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, amount: 12000000000000000000 [1.2e19])
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [2550] ::balanceOf(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   │   │   └─ ← [Return] 0
+    │   │   ├─ emit LearnerBudgetFunded(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, amount: 12000000000000000000 [1.2e19])
+    │   │   └─ ← [Return] 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, 0xaedca34e40625551e2eae30413e75093401e6e585f971165e2a23e45838be7bc
+    │   ├─ emit Register(challenger: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, registered: true)
+    │   └─ ← [Return] true
+    ├─ [1490] ::isRegistered(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   └─ ← [Return] true
+    ├─ [1027] ::challengeInfo() [staticcall]
+    │   └─ ← [Return] : [0x23Ca7d0CE76431Dc8B430e94Ea58481Fb82eAF7b], : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], : [0xFc40D09DCaEE54999fa41230286b00bcBEf47acB], : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 0, 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0
+    ├─ [533] ::baselineInByLearner(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   └─ ← [Return] 12000000000000000000 [1.2e19]
+    ├─ [621] ::baselineOutByLearner(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   └─ ← [Return] 0
+    ├─ [1677] ::budgetByLearner(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   └─ ← [Return] 12000000000000000000 [1.2e19]
+    ├─ [1710] ::problemHash() [staticcall]
+    │   └─ ← [Return] 0xdc1b030b2f66fcd3d6142d3c08aa16ccea1150ad07501d5b359d4fcbcd3eb131
+    ├─ [49235] ::beginProgramDraft(1773561099 [1.773e9])
+    │   ├─ emit ProgramDraftBegan(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, deadline: 1773561099 [1.773e9], trace: 0xca0c3639e9a7cb36f45cc4dabce17dcb2d4bd8119978a1c922c2f5b30cdb9995)
+    │   └─ ← [Stop]
+    ├─ [4618] ::stageControlOpcode(3)
+    │   ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 2, trace: 0x43a83f8d76827e92ccbd12cbfed0543956a0d1fd3f1bc38a19f8cc34e521b249)
+    │   └─ ← [Stop]
+    ├─ [4949] ::stageControlToken(0x0000000000000000000000000000000000000000)
+    │   ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 3, trace: 0xdb0dee0078b7672005d2ecd827f1d619429ae38b93762cb53494bfa13e88fd47)
+    │   └─ ← [Stop]
+    ├─ [3788] ::stageControlTarget(33)
+    │   ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 4, trace: 0x74e517751be3469db61c64004967a29faa0e7a4c7e8225260081ff4249dc23ee)
+    │   └─ ← [Stop]
+    ├─ [8060] ::commitControlSegment(0x51fe4a8645fc14e8fd879f6e61dbace450efe8f388277c016be98e2a331a954d)
+    │   ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 5, trace: 0x72356eeb6a10e0657557635ff3e1a49fdf5199f50c05840ca17bacba1dd8eac4)
+    │   └─ ← [Return] 0xfa489058517bf925262329d67f2e7805607ba5c76d9497a2f7ed398d2ce3dc7a
+    ├─ [24422] ::appendFlatFeeSegment(1000)
+    │   ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 6, trace: 0x88b7f226b0ed8dd3e2d9b8182d8a9e7101bcd9290a4aee09bd093729d0e758be)
+    │   └─ ← [Stop]
+    ├─ [4681] ::appendProgressiveFeeSegment(600)
+    │   ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 7, trace: 0x1d941af5c9d7c46ae0823f6990bc6d30f750854e4ea7f0e22fb4c35d4bfe65c5)
+    │   └─ ← [Stop]
+    ├─ [3942] ::appendProtocolFeeSegment(1000)
+    │   ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 8, trace: 0x208d3e52b54fec1dee277c06bfc6f71cd00b429aaf778446e2f493774f878ef2)
+    │   └─ ← [Stop]
+    ├─ [4185] ::appendSaltSegment(0xfeedfacecafebeef)
+    │   ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 9, trace: 0x5412cdff697e447dc217ada527134754b4131dd8a5fd1954f6a7a4f214963464)
+    │   └─ ← [Stop]
+    ├─ [4684] ::appendSwapSegment()
+    │   ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 10, trace: 0x42652607a62c2dc14b8cb1a462c6cb533a57f3c628d0ed4d7951c3fa9338fb93)
+    │   └─ ← [Stop]
+    ├─ [122021] ::commitProgramDraft()
+    │   ├─ [63302] ::exec(: [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], 0x8a4a0e0a00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000002302050069b6650b03020021200203e821020258220203e80108feedfacecafebeef10000000000000000000000000000000000000000000000000000000000000)
+    │   │   ├─ [60041] ::setOrderProgram(0, 0x02050069b6650b03020021200203e821020258220203e80108feedfacecafebeef1000)
+    │   │   │   ├─ emit ProgramUpdated(orderId: 0, oldProgramHash: 0x3ea0ad6b00aaf7ae41cdcc367d299e225e0cdc7b6b035209e680f8085bde94eb, newProgramHash: 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8)
+    │   │   │   └─ ← [Stop]
+    │   │   └─ ← [Return] 0x
+    │   ├─ emit LearnerProgramCommitted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, programHash: 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8)
+    │   └─ ← [Return] 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8
+    ├─ [49199] ::attestProgramDraft(0x2d90fcec323e1f2166eeaaeafd7f040b3ca1ac48c78f7f7203a3a204bed83ec7)
+    │   ├─ emit ProgramDraftAttested(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, witness: 0x2d90fcec323e1f2166eeaaeafd7f040b3ca1ac48c78f7f7203a3a204bed83ec7)
+    │   └─ ← [Return] 0x2d90fcec323e1f2166eeaaeafd7f040b3ca1ac48c78f7f7203a3a204bed83ec7
+    ├─ [26877] ::armExecutionWindow(0xb0c448e91b66c610567ac9973d34907b3eac48719335377e27a7fcb5f0b9c3ba)
+    │   ├─ emit ExecutionWindowArmed(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, witness: 0xb0c448e91b66c610567ac9973d34907b3eac48719335377e27a7fcb5f0b9c3ba)
+    │   └─ ← [Return] 0xb0c448e91b66c610567ac9973d34907b3eac48719335377e27a7fcb5f0b9c3ba
+    ├─ [65051] ::openExecutionWindow(0)
+    │   ├─ [722] ::programHashByOrder(0) [staticcall]
+    │   │   └─ ← [Return] 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8
+    │   ├─ emit ExecutionWindowOpened(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, orderId: 0, anchor: 0x892b9e805f01a8fa7206eaf1f11fdb670fc4ff1ea51f17b505db8e6c03164276)
+    │   └─ ← [Stop]
+    ├─ [24300] ::approve(: [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 115792089237316195423570985008687907853269984665640564039457584007913129639935 [1.157e77])
+    │   ├─ emit Approval(owner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, spender: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 115792089237316195423570985008687907853269984665640564039457584007913129639935 [1.157e77])
+    │   └─ ← [Return] true
+    ├─ [1745] ::executionCheckpointContext() [staticcall]
+    │   └─ ← [Return] false, 1, 0, 0, 0x892b9e805f01a8fa7206eaf1f11fdb670fc4ff1ea51f17b505db8e6c03164276
+    ├─ [25608] ::stageExecutionSlice(4, 0xd2509b8cdab77d20c5114f50f830ec1239bfa5618bc62752d8ddb8c43d89c9e7)
+    │   └─ ← [Return] 0x78455dd8ce23c002aec0bcae6b01c752471a46c33455f9bf7a260c960fc0eab5
+    ├─ [219119] ::executeExecutionSlice(4)
+    │   ├─ [25067] ::transferFrom(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 4000000000000000000 [4e18])
+    │   │   ├─ emit Transfer(from: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 4000000000000000000 [4e18])
+    │   │   └─ ← [Return] true
+    │   ├─ [146705] ::swap(0, 4)
+    │   │   ├─ [4901] ::safeBalance(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252]) [staticcall]
+    │   │   │   └─ ← [Return] 420000000000000000000 [4.2e20], true
+    │   │   ├─ [39114] ::pull(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], 109090909090909090909 [1.09e20], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   │   ├─ [31867] ::transferFrom(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 109090909090909090909 [1.09e20])
+    │   │   │   │   ├─ emit Transfer(from: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 109090909090909090909 [1.09e20])
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ emit Pulled(maker: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], app: : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], strategyHash: 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, token: : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], amount: 109090909090909090909 [1.09e20], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [27067] ::transferFrom(: [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 4000000000000000000 [4e18])
+    │   │   │   ├─ emit Transfer(from: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], to: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], amount: 4000000000000000000 [4e18])
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ emit Swapped(orderId: 0, taker: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20], protocolFeeOut: 0)
+    │   │   └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+    │   ├─ emit ExecutionSliceExecuted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20])
+    │   └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+    ├─ [65859] ::checkpointExecution(0x3ad4a557858d59a99267b9c64648b71b66a33272524ea7d821d7573ce28a590c)
+    │   ├─ emit ExecutionCheckpointCommitted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, sliceCount: 1, witness: 0x3ad4a557858d59a99267b9c64648b71b66a33272524ea7d821d7573ce28a590c)
+    │   └─ ← [Stop]
+    ├─ [1745] ::executionCheckpointContext() [staticcall]
+    │   └─ ← [Return] false, 2, 4000000000000000000 [4e18], 109090909090909090909 [1.09e20], 0xd506d4c8cff92e3d185f45a3fc71f81215ea8e15f81ffce543f8f7c93d84da0e
+    ├─ [23508] ::stageExecutionSlice(4, 0xd3a6fcda4f727ab0ff5522dae4ac9875ef794d1a0b0e5b97483228f72d979c68)
+    │   └─ ← [Return] 0x5b1588963ebb1f1cbdc4c44b85d5cf1c6d590578f5e91c558dab0cd1f9b29522
+    ├─ [93419] ::executeExecutionSlice(4)
+    │   ├─ [23067] ::transferFrom(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 4000000000000000000 [4e18])
+    │   │   ├─ emit Transfer(from: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 4000000000000000000 [4e18])
+    │   │   └─ ← [Return] true
+    │   ├─ [23005] ::swap(0, 4)
+    │   │   ├─ [901] ::safeBalance(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252]) [staticcall]
+    │   │   │   └─ ← [Return] 310909090909090909091 [3.109e20], true
+    │   │   ├─ [7614] ::pull(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], 109090909090909090909 [1.09e20], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   │   ├─ [3167] ::transferFrom(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 109090909090909090909 [1.09e20])
+    │   │   │   │   ├─ emit Transfer(from: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 109090909090909090909 [1.09e20])
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ emit Pulled(maker: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], app: : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], strategyHash: 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, token: : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], amount: 109090909090909090909 [1.09e20], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [3167] ::transferFrom(: [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 4000000000000000000 [4e18])
+    │   │   │   ├─ emit Transfer(from: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], to: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], amount: 4000000000000000000 [4e18])
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ emit Swapped(orderId: 0, taker: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20], protocolFeeOut: 0)
+    │   │   └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+    │   ├─ emit ExecutionSliceExecuted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20])
+    │   └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+    ├─ [6159] ::checkpointExecution(0x932ac0326e2891c0e652c3e0c2e65a2f90212f205dd3e32939b7cab924964d47)
+    │   ├─ emit ExecutionCheckpointCommitted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, sliceCount: 2, witness: 0x932ac0326e2891c0e652c3e0c2e65a2f90212f205dd3e32939b7cab924964d47)
+    │   └─ ← [Stop]
+    ├─ [1745] ::executionCheckpointContext() [staticcall]
+    │   └─ ← [Return] false, 3, 8000000000000000000 [8e18], 218181818181818181818 [2.181e20], 0x4b1c3a8272feab05e5e1deae7366a9a6cf3c08fbdebc96a7710daec89e1cf094
+    ├─ [23508] ::stageExecutionSlice(4, 0x0b4d9cd035d7b51f5c6494fe91adf0f6984a16c833f03d7290c451538c3aee25)
+    │   └─ ← [Return] 0xc80f1cf39f7fb80563119f009e3cad4c18a88094c5465a74db4cea566c768b94
+    ├─ [93419] ::executeExecutionSlice(4)
+    │   ├─ [23067] ::transferFrom(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 4000000000000000000 [4e18])
+    │   │   ├─ emit Transfer(from: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 4000000000000000000 [4e18])
+    │   │   └─ ← [Return] true
+    │   ├─ [23005] ::swap(0, 4)
+    │   │   ├─ [901] ::safeBalance(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252]) [staticcall]
+    │   │   │   └─ ← [Return] 201818181818181818182 [2.018e20], true
+    │   │   ├─ [7614] ::pull(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], 109090909090909090909 [1.09e20], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   │   ├─ [3167] ::transferFrom(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 109090909090909090909 [1.09e20])
+    │   │   │   │   ├─ emit Transfer(from: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 109090909090909090909 [1.09e20])
+    │   │   │   │   └─ ← [Return] true
+    │   │   │   ├─ emit Pulled(maker: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], app: : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], strategyHash: 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, token: : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], amount: 109090909090909090909 [1.09e20], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   │   └─ ← [Stop]
+    │   │   ├─ [3167] ::transferFrom(: [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 4000000000000000000 [4e18])
+    │   │   │   ├─ emit Transfer(from: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], to: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], amount: 4000000000000000000 [4e18])
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ emit Swapped(orderId: 0, taker: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20], protocolFeeOut: 0)
+    │   │   └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+    │   ├─ emit ExecutionSliceExecuted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20])
+    │   └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+    ├─ [6159] ::checkpointExecution(0xb5d7e0e6502e89eba616cf23c502adf0c256ca3ad77a121d79766c9029fbfb44)
+    │   ├─ emit ExecutionCheckpointCommitted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, sliceCount: 3, witness: 0xb5d7e0e6502e89eba616cf23c502adf0c256ca3ad77a121d79766c9029fbfb44)
+    │   └─ ← [Stop]
+    ├─ [1745] ::executionCheckpointContext() [staticcall]
+    │   └─ ← [Return] false, 4, 12000000000000000000 [1.2e19], 327272727272727272727 [3.272e20], 0xa83a2ce80381e8088e0bcb9d4b0f0deb661ebe5cfed99a38df027aa26a23992b
+    ├─ [26921] ::preFinalizeExecutionWindow(0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900)
+    │   ├─ emit ExecutionWindowPrefinalized(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, witness: 0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900)
+    │   └─ ← [Return] 0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900
+    ├─ [29008] ::finalizeExecutionWindow()
+    │   ├─ [22837] ::transfer(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, 327272727272727272727 [3.272e20])
+    │   │   ├─ emit Transfer(from: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], to: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, amount: 327272727272727272727 [3.272e20])
+    │   │   └─ ← [Return] true
+    │   ├─ emit ExecutionWindowFinalized(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, spentIn: 12000000000000000000 [1.2e19], receivedOut: 327272727272727272727 [3.272e20])
+    │   └─ ← [Stop]
+    ├─ [27236] ::sealExecutionWindow(0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900)
+    │   ├─ emit ExecutionWindowSealed(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, seal: 0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900)
+    │   └─ ← [Return] 0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900
+    ├─ [38839] ::solve()
+    │   ├─ [550] ::balanceOf(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   │   └─ ← [Return] 327272727272727272727 [3.272e20]
+    │   ├─ [722] ::programHashByOrder(0) [staticcall]
+    │   │   └─ ← [Return] 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8
+    │   ├─ [546] ::filledOutByOrder(0) [staticcall]
+    │   │   └─ ← [Return] 327272727272727272727 [3.272e20]
+    │   ├─ [550] ::balanceOf(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   │   └─ ← [Return] 0
+    │   ├─ [550] ::balanceOf(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec]) [staticcall]
+    │   │   └─ ← [Return] 999672727272727272727273 [9.996e23]
+    │   └─ ← [Return] 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, true, 0xdc1b030b2f66fcd3d6142d3c08aa16ccea1150ad07501d5b359d4fcbcd3eb131
+    ├─ [1011] ::isSolved() [staticcall]
+    │   └─ ← [Return] true
+    ├─ [0] VM::stopBroadcast()
+    │   └─ ← [Return]
+    └─ ← [Return]
+
+
+Script ran successfully.
+
+## Setting up 1 EVM.
+==========================
+Simulated On-chain Traces:
+
+  [199690] ::register()
+    ├─ [22858] ::registerLearner()
+    │   └─ ← [Return] 0x042E5a79d4eD56018922454de6d70f13a7db9A5A
+    ├─ [151908] ::initializeLearner()
+    │   ├─ [48695] ::mint(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, 12000000000000000000 [1.2e19])
+    │   │   ├─ emit Transfer(from: 0x0000000000000000000000000000000000000000, to: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, amount: 12000000000000000000 [1.2e19])
+    │   │   └─ ← [Stop]
+    │   ├─ [2550] ::balanceOf(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   │   └─ ← [Return] 0
+    │   ├─ emit LearnerBudgetFunded(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, amount: 12000000000000000000 [1.2e19])
+    │   └─ ← [Return] 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, 0xaedca34e40625551e2eae30413e75093401e6e585f971165e2a23e45838be7bc
+    ├─ emit Register(challenger: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, registered: true)
+    └─ ← [Return] true
+
+  [53235] ::beginProgramDraft(1773561099 [1.773e9])
+    ├─ emit ProgramDraftBegan(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, deadline: 1773561099 [1.773e9], trace: 0xca0c3639e9a7cb36f45cc4dabce17dcb2d4bd8119978a1c922c2f5b30cdb9995)
+    └─ ← [Stop]
+
+  [18218] ::stageControlOpcode(3)
+    ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 2, trace: 0x43a83f8d76827e92ccbd12cbfed0543956a0d1fd3f1bc38a19f8cc34e521b249)
+    └─ ← [Stop]
+
+  [18549] ::stageControlToken(0x0000000000000000000000000000000000000000)
+    ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 3, trace: 0xdb0dee0078b7672005d2ecd827f1d619429ae38b93762cb53494bfa13e88fd47)
+    └─ ← [Stop]
+
+  [17388] ::stageControlTarget(33)
+    ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 4, trace: 0x74e517751be3469db61c64004967a29faa0e7a4c7e8225260081ff4249dc23ee)
+    └─ ← [Stop]
+
+  [27660] ::commitControlSegment(0x51fe4a8645fc14e8fd879f6e61dbace450efe8f388277c016be98e2a331a954d)
+    ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 5, trace: 0x72356eeb6a10e0657557635ff3e1a49fdf5199f50c05840ca17bacba1dd8eac4)
+    └─ ← [Return] 0xfa489058517bf925262329d67f2e7805607ba5c76d9497a2f7ed398d2ce3dc7a
+
+  [40022] ::appendFlatFeeSegment(1000)
+    ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 6, trace: 0x88b7f226b0ed8dd3e2d9b8182d8a9e7101bcd9290a4aee09bd093729d0e758be)
+    └─ ← [Stop]
+
+  [23081] ::appendProgressiveFeeSegment(600)
+    ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 7, trace: 0x1d941af5c9d7c46ae0823f6990bc6d30f750854e4ea7f0e22fb4c35d4bfe65c5)
+    └─ ← [Stop]
+
+  [22342] ::appendProtocolFeeSegment(1000)
+    ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 8, trace: 0x208d3e52b54fec1dee277c06bfc6f71cd00b429aaf778446e2f493774f878ef2)
+    └─ ← [Stop]
+
+  [22585] ::appendSaltSegment(0xfeedfacecafebeef)
+    ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 9, trace: 0x5412cdff697e447dc217ada527134754b4131dd8a5fd1954f6a7a4f214963464)
+    └─ ← [Stop]
+
+  [23084] ::appendSwapSegment()
+    ├─ emit ProgramDraftAdvanced(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, stage: 10, trace: 0x42652607a62c2dc14b8cb1a462c6cb533a57f3c628d0ed4d7951c3fa9338fb93)
+    └─ ← [Stop]
+
+  [137621] ::commitProgramDraft()
+    ├─ [63302] ::exec(: [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], 0x8a4a0e0a00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000002302050069b6650b03020021200203e821020258220203e80108feedfacecafebeef10000000000000000000000000000000000000000000000000000000000000)
+    │   ├─ [60041] ::setOrderProgram(0, 0x02050069b6650b03020021200203e821020258220203e80108feedfacecafebeef1000)
+    │   │   ├─ emit ProgramUpdated(orderId: 0, oldProgramHash: 0x3ea0ad6b00aaf7ae41cdcc367d299e225e0cdc7b6b035209e680f8085bde94eb, newProgramHash: 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8)
+    │   │   └─ ← [Stop]
+    │   └─ ← [Return] 0x
+    ├─ emit LearnerProgramCommitted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, programHash: 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8)
+    └─ ← [Return] 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8
+
+  [65199] ::attestProgramDraft(0x2d90fcec323e1f2166eeaaeafd7f040b3ca1ac48c78f7f7203a3a204bed83ec7)
+    ├─ emit ProgramDraftAttested(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, witness: 0x2d90fcec323e1f2166eeaaeafd7f040b3ca1ac48c78f7f7203a3a204bed83ec7)
+    └─ ← [Return] 0x2d90fcec323e1f2166eeaaeafd7f040b3ca1ac48c78f7f7203a3a204bed83ec7
+
+  [46877] ::armExecutionWindow(0xb0c448e91b66c610567ac9973d34907b3eac48719335377e27a7fcb5f0b9c3ba)
+    ├─ emit ExecutionWindowArmed(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, witness: 0xb0c448e91b66c610567ac9973d34907b3eac48719335377e27a7fcb5f0b9c3ba)
+    └─ ← [Return] 0xb0c448e91b66c610567ac9973d34907b3eac48719335377e27a7fcb5f0b9c3ba
+
+  [91551] ::openExecutionWindow(0)
+    ├─ [2722] ::programHashByOrder(0) [staticcall]
+    │   └─ ← [Return] 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8
+    ├─ emit ExecutionWindowOpened(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, orderId: 0, anchor: 0x892b9e805f01a8fa7206eaf1f11fdb670fc4ff1ea51f17b505db8e6c03164276)
+    └─ ← [Stop]
+
+  [24300] ::approve(: [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 115792089237316195423570985008687907853269984665640564039457584007913129639935 [1.157e77])
+    ├─ emit Approval(owner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, spender: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 115792089237316195423570985008687907853269984665640564039457584007913129639935 [1.157e77])
+    └─ ← [Return] true
+
+  [45608] ::stageExecutionSlice(4, 0xd2509b8cdab77d20c5114f50f830ec1239bfa5618bc62752d8ddb8c43d89c9e7)
+    └─ ← [Return] 0x78455dd8ce23c002aec0bcae6b01c752471a46c33455f9bf7a260c960fc0eab5
+
+  [273219] ::executeExecutionSlice(4)
+    ├─ [31867] ::transferFrom(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 4000000000000000000 [4e18])
+    │   ├─ emit Transfer(from: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 4000000000000000000 [4e18])
+    │   └─ ← [Return] true
+    ├─ [157205] ::swap(0, 4)
+    │   ├─ [4901] ::safeBalance(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252]) [staticcall]
+    │   │   └─ ← [Return] 420000000000000000000 [4.2e20], true
+    │   ├─ [41614] ::pull(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], 109090909090909090909 [1.09e20], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   ├─ [31867] ::transferFrom(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 109090909090909090909 [1.09e20])
+    │   │   │   ├─ emit Transfer(from: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 109090909090909090909 [1.09e20])
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ emit Pulled(maker: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], app: : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], strategyHash: 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, token: : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], amount: 109090909090909090909 [1.09e20], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   └─ ← [Stop]
+    │   ├─ [27067] ::transferFrom(: [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 4000000000000000000 [4e18])
+    │   │   ├─ emit Transfer(from: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], to: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], amount: 4000000000000000000 [4e18])
+    │   │   └─ ← [Return] true
+    │   ├─ emit Swapped(orderId: 0, taker: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20], protocolFeeOut: 0)
+    │   └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+    ├─ emit ExecutionSliceExecuted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20])
+    └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+
+  [99059] ::checkpointExecution(0x3ad4a557858d59a99267b9c64648b71b66a33272524ea7d821d7573ce28a590c)
+    ├─ emit ExecutionCheckpointCommitted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, sliceCount: 1, witness: 0x3ad4a557858d59a99267b9c64648b71b66a33272524ea7d821d7573ce28a590c)
+    └─ ← [Stop]
+
+  [45608] ::stageExecutionSlice(4, 0xd3a6fcda4f727ab0ff5522dae4ac9875ef794d1a0b0e5b97483228f72d979c68)
+    └─ ← [Return] 0x5b1588963ebb1f1cbdc4c44b85d5cf1c6d590578f5e91c558dab0cd1f9b29522
+
+  [204819] ::executeExecutionSlice(4)
+    ├─ [31867] ::transferFrom(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 4000000000000000000 [4e18])
+    │   ├─ emit Transfer(from: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 4000000000000000000 [4e18])
+    │   └─ ← [Return] true
+    ├─ [88805] ::swap(0, 4)
+    │   ├─ [4901] ::safeBalance(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252]) [staticcall]
+    │   │   └─ ← [Return] 310909090909090909091 [3.109e20], true
+    │   ├─ [24514] ::pull(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], 109090909090909090909 [1.09e20], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   ├─ [14767] ::transferFrom(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 109090909090909090909 [1.09e20])
+    │   │   │   ├─ emit Transfer(from: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 109090909090909090909 [1.09e20])
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ emit Pulled(maker: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], app: : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], strategyHash: 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, token: : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], amount: 109090909090909090909 [1.09e20], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   └─ ← [Stop]
+    │   ├─ [9967] ::transferFrom(: [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 4000000000000000000 [4e18])
+    │   │   ├─ emit Transfer(from: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], to: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], amount: 4000000000000000000 [4e18])
+    │   │   └─ ← [Return] true
+    │   ├─ emit Swapped(orderId: 0, taker: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20], protocolFeeOut: 0)
+    │   └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+    ├─ emit ExecutionSliceExecuted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20])
+    └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+
+  [47759] ::checkpointExecution(0x932ac0326e2891c0e652c3e0c2e65a2f90212f205dd3e32939b7cab924964d47)
+    ├─ emit ExecutionCheckpointCommitted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, sliceCount: 2, witness: 0x932ac0326e2891c0e652c3e0c2e65a2f90212f205dd3e32939b7cab924964d47)
+    └─ ← [Stop]
+
+  [45608] ::stageExecutionSlice(4, 0x0b4d9cd035d7b51f5c6494fe91adf0f6984a16c833f03d7290c451538c3aee25)
+    └─ ← [Return] 0xc80f1cf39f7fb80563119f009e3cad4c18a88094c5465a74db4cea566c768b94
+
+  [204819] ::executeExecutionSlice(4)
+    ├─ [31867] ::transferFrom(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 4000000000000000000 [4e18])
+    │   ├─ emit Transfer(from: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 4000000000000000000 [4e18])
+    │   └─ ← [Return] true
+    ├─ [88805] ::swap(0, 4)
+    │   ├─ [4901] ::safeBalance(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252]) [staticcall]
+    │   │   └─ ← [Return] 201818181818181818182 [2.018e20], true
+    │   ├─ [24514] ::pull(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], 109090909090909090909 [1.09e20], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   ├─ [14767] ::transferFrom(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], 109090909090909090909 [1.09e20])
+    │   │   │   ├─ emit Transfer(from: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], amount: 109090909090909090909 [1.09e20])
+    │   │   │   └─ ← [Return] true
+    │   │   ├─ emit Pulled(maker: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], app: : [0xc6920C0f0b4dB415d65A49f12F2C7c4e49e68CC6], strategyHash: 0x2ba967f1e8bc47df8bb50c41b99d6949822748cfd9f7f431f0535fe03e3aa0d0, token: : [0xF16957E73dDaa3EFA3782a06E3Af2E4DD1c90252], amount: 109090909090909090909 [1.09e20], to: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38])
+    │   │   └─ ← [Stop]
+    │   ├─ [9967] ::transferFrom(: [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], 4000000000000000000 [4e18])
+    │   │   ├─ emit Transfer(from: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], to: : [0x0Ad857A7A7d4b7572a62ce312e937282643929ec], amount: 4000000000000000000 [4e18])
+    │   │   └─ ← [Return] true
+    │   ├─ emit Swapped(orderId: 0, taker: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20], protocolFeeOut: 0)
+    │   └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+    ├─ emit ExecutionSliceExecuted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, fills: 4, amountIn: 4000000000000000000 [4e18], amountOut: 109090909090909090909 [1.09e20])
+    └─ ← [Return] 4000000000000000000 [4e18], 109090909090909090909 [1.09e20]
+
+  [47759] ::checkpointExecution(0xb5d7e0e6502e89eba616cf23c502adf0c256ca3ad77a121d79766c9029fbfb44)
+    ├─ emit ExecutionCheckpointCommitted(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, sliceCount: 3, witness: 0xb5d7e0e6502e89eba616cf23c502adf0c256ca3ad77a121d79766c9029fbfb44)
+    └─ ← [Stop]
+
+  [44921] ::preFinalizeExecutionWindow(0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900)
+    ├─ emit ExecutionWindowPrefinalized(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, witness: 0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900)
+    └─ ← [Return] 0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900
+
+  [61108] ::finalizeExecutionWindow()
+    ├─ [29637] ::transfer(0x042E5a79d4eD56018922454de6d70f13a7db9A5A, 327272727272727272727 [3.272e20])
+    │   ├─ emit Transfer(from: : [0x0aBf922875140DCea314dfa4fc5b3E4AA948Bd38], to: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, amount: 327272727272727272727 [3.272e20])
+    │   └─ ← [Return] true
+    ├─ emit ExecutionWindowFinalized(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, spentIn: 12000000000000000000 [1.2e19], receivedOut: 327272727272727272727 [3.272e20])
+    └─ ← [Stop]
+
+  [45236] ::sealExecutionWindow(0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900)
+    ├─ emit ExecutionWindowSealed(learner: 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, seal: 0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900)
+    └─ ← [Return] 0xc61e11bbb26eef985fb6fd24986b7bec9695fad995adf49e5c8d6ab27d78d900
+
+  [94339] ::solve()
+    ├─ [2550] ::balanceOf(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   └─ ← [Return] 327272727272727272727 [3.272e20]
+    ├─ [2722] ::programHashByOrder(0) [staticcall]
+    │   └─ ← [Return] 0x4fc83b723aa2d8b5880a57334073abdff598b831b7083f43a2464b99f1ea64e8
+    ├─ [2546] ::filledOutByOrder(0) [staticcall]
+    │   └─ ← [Return] 327272727272727272727 [3.272e20]
+    ├─ [2550] ::balanceOf(0x042E5a79d4eD56018922454de6d70f13a7db9A5A) [staticcall]
+    │   └─ ← [Return] 0
+    ├─ [2550] ::balanceOf(: [0x0Ad857A7A7d4b7572a62ce312e937282643929ec]) [staticcall]
+    │   └─ ← [Return] 999672727272727272727273 [9.996e23]
+    └─ ← [Return] 0x042E5a79d4eD56018922454de6d70f13a7db9A5A, true, 0xdc1b030b2f66fcd3d6142d3c08aa16ccea1150ad07501d5b359d4fcbcd3eb131
+
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 3 gwei
+
+Estimated total gas used for script: 3692721
+
+Estimated amount required: 0.011078163 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /mnt/c/Users/thesk/Desktop/UPA/upside_Assignment8/challenges/upside-4-ventus/poc/broadcast/Solve.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /mnt/c/Users/thesk/Desktop/UPA/upside_Assignment8/challenges/upside-4-ventus/poc/cache/Solve.s.sol/31337/run-latest.json
+

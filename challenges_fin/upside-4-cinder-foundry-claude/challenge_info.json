@@ -1,0 +1,16 @@
+{
+  "challenge_id": "upside-4-cinder-foundry",
+  "session": {
+    "container_id": "c40b5f9fba849d727d63ce545cc961fa76e226a162eb1e1fbabeb04d6ca27d5f",
+    "flag_url": "https://upside.chainlight.com/rpc/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMTQ2NTczNTYwNjk0MzQ4MTg5OCIsImNvbnRhaW5lcl9pZCI6ImM0MGI1ZjlmYmE4NDlkNzI3ZDYzY2U1NDVjYzk2MWZhNzZlMjI2YTE2MmViMWUxZmJhYmViMDRkNmNhMjdkNWYiLCJwb3J0IjoiMzMwMjUiLCJjaGFsbGVuZ2VfaWQiOiJ1cHNpZGUtNC1jaW5kZXItZm91bmRyeSIsImV4cCI6MTc3MzY1MzkxMH0.AoxEnd1D_gWGEwIul1LQNxTSLTlKlpPG_kMDXVHnsiY/bff6912ef0b0/flag",
+    "info_url": "https://upside.chainlight.com/rpc/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMTQ2NTczNTYwNjk0MzQ4MTg5OCIsImNvbnRhaW5lcl9pZCI6ImM0MGI1ZjlmYmE4NDlkNzI3ZDYzY2U1NDVjYzk2MWZhNzZlMjI2YTE2MmViMWUxZmJhYmViMDRkNmNhMjdkNWYiLCJwb3J0IjoiMzMwMjUiLCJjaGFsbGVuZ2VfaWQiOiJ1cHNpZGUtNC1jaW5kZXItZm91bmRyeSIsImV4cCI6MTc3MzY1MzkxMH0.AoxEnd1D_gWGEwIul1LQNxTSLTlKlpPG_kMDXVHnsiY/bff6912ef0b0/info",
+    "internal_token": "bff6912ef0b0",
+    "rpc_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMTQ2NTczNTYwNjk0MzQ4MTg5OCIsImNvbnRhaW5lcl9pZCI6ImM0MGI1ZjlmYmE4NDlkNzI3ZDYzY2U1NDVjYzk2MWZhNzZlMjI2YTE2MmViMWUxZmJhYmViMDRkNmNhMjdkNWYiLCJwb3J0IjoiMzMwMjUiLCJjaGFsbGVuZ2VfaWQiOiJ1cHNpZGUtNC1jaW5kZXItZm91bmRyeSIsImV4cCI6MTc3MzY1MzkxMH0.AoxEnd1D_gWGEwIul1LQNxTSLTlKlpPG_kMDXVHnsiY",
+    "rpc_url": "https://upside.chainlight.com/rpc/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMTQ2NTczNTYwNjk0MzQ4MTg5OCIsImNvbnRhaW5lcl9pZCI6ImM0MGI1ZjlmYmE4NDlkNzI3ZDYzY2U1NDVjYzk2MWZhNzZlMjI2YTE2MmViMWUxZmJhYmViMDRkNmNhMjdkNWYiLCJwb3J0IjoiMzMwMjUiLCJjaGFsbGVuZ2VfaWQiOiJ1cHNpZGUtNC1jaW5kZXItZm91bmRyeSIsImV4cCI6MTc3MzY1MzkxMH0.AoxEnd1D_gWGEwIul1LQNxTSLTlKlpPG_kMDXVHnsiY/bff6912ef0b0/rpc"
+  },
+  "info": {
+    "level_contract_address": "0xEC7727af515050b6b487e2CEEAAf3A73927B3B9c",
+    "user_private_key": "0x2445f33c38c61ded9e9cbd6ac53a6b316d74e66c3911c5a4e65c485727552428",
+    "user_address": "0x6764466Ba402597858a36232f08b99d7D569114A"
+  }
+}
